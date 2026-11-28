@@ -65,6 +65,22 @@
   }
  },
  {
+  "key": "overseas|雞柳大人||",
+  "query": "鸡柳大人",
+  "reasons": [
+   "overseas_unverified"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "鸡柳大人",
+   "address": "13, Jalan Sultan, City Centre, 50000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, 馬來西亞",
+   "cid": "15012462515572602901",
+   "place_id": "ChIJjdTQDABJzDERFXiSVB77VtA",
+   "maps": "https://maps.google.com/?cid=15012462515572602901"
+  }
+ },
+ {
   "key": "taiwan|派克雞排|遼寧街這邊|遼寧街",
   "query": "派克雞排 遼寧街這邊 遼寧街",
   "reasons": [
@@ -129,19 +145,99 @@
   }
  },
  {
-  "key": "taiwan|來日方茶||遼寧街",
-  "query": "來日方茶 遼寧街",
+  "key": "taiwan|阿灶柏羊肉||羅東",
+  "query": "阿灶柏羊肉 羅東 羅東夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "阿灶伯當歸羊肉湯",
+   "address": "265宜蘭縣羅東鎮信義里",
+   "cid": "6688386665861791418",
+   "place_id": "ChIJPT_HnH7mZzQRur4mazzs0Vw",
+   "maps": "https://maps.google.com/?cid=6688386665861791418"
+  }
+ },
+ {
+  "key": "taiwan|正常湯包||宜蘭",
+  "query": "正常湯包 宜蘭 羅東",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "正常鮮肉小籠湯包 羅東店",
+   "address": "265宜蘭縣羅東鎮成功里南門路7號",
+   "cid": "17903049052770887191",
+   "place_id": "ChIJz8owjnzmZzQRF2bNUkJodPg",
+   "maps": "https://maps.google.com/?cid=17903049052770887191"
+  }
+ },
+ {
+  "key": "taiwan|貴族派|竹林店大同店公正店|宜蘭",
+  "query": "貴族派 竹林店、大同店、公正店 宜蘭 礁溪",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "貴族派礁溪店",
+   "address": "262宜蘭縣礁溪鄉德陽村礁溪路五段19號",
+   "cid": "3945185071026514580",
+   "place_id": "ChIJT8bXfwD7ZzQRlKq1a-scwDY",
+   "maps": "https://maps.google.com/?cid=3945185071026514580"
+  }
+ },
+ {
+  "key": "taiwan|玉品軒||宜蘭市",
+  "query": "玉品軒 宜蘭市",
   "reasons": [
    "not_food_type"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "來日方茶 - 台北遼寧店",
-   "address": "104臺北市中山區力行里遼寧街46號",
-   "cid": "12390707923382580698",
-   "place_id": "ChIJa3JtJTOrQjQR2jXWIDWj9Ks",
-   "maps": "https://maps.google.com/?cid=12390707923382580698"
+   "name": "玉品軒",
+   "address": "260宜蘭縣宜蘭市復興里復興路一段114號1 樓",
+   "cid": "4838117578045032754",
+   "place_id": "ChIJ75so0OnkZzQRMonyxE1yJEM",
+   "maps": "https://maps.google.com/?cid=4838117578045032754"
+  }
+ },
+ {
+  "key": "taiwan|玉圓堂||宜蘭市",
+  "query": "玉圓堂 宜蘭市",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "玉圓堂",
+   "address": "260宜蘭縣宜蘭市文化里復興路二段22號",
+   "cid": "12323344068202560465",
+   "place_id": "ChIJLThy6c_kZzQR0XshXiNQBas",
+   "maps": "https://maps.google.com/?cid=12323344068202560465"
+  }
+ },
+ {
+  "key": "taiwan|王品豆花||宜蘭市",
+  "query": "王品豆花 宜蘭市 宜蘭火車站",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "王品豆花",
+   "address": "260宜蘭縣宜蘭市新民里新民路121號",
+   "cid": "13433004733090635761",
+   "place_id": "ChIJIwigwdrkZzQR8R8CNqKea7o",
+   "maps": "https://maps.google.com/?cid=13433004733090635761"
   }
  }
 ]

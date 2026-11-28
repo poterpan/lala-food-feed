@@ -1099,6 +1099,18 @@ window.LALA_POSTS = {
    "text": "中山的金猪烤肉还不错吃呀\n好喜欢这种全程帮烤的烤肉\n点了三人套餐包含的辛拉面也好吃\n汤底比自己煮的更浓郁一点…"
   }
  ],
+ "5885513296328430102": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DewPlD3IJ_-",
+   "date": "2026-10-21",
+   "text": "去新北吃芝麻冰淇淋芋圆甘蔗冰\ndouble小料好爽啊！"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgSqvAxgdFN",
+   "date": "2026-11-28",
+   "text": "吃过"
+  }
+ ],
  "9511623134232537728": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Df7cIM_gW9R",
@@ -1193,13 +1205,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DeyxjSZgeo2",
    "date": "2026-10-22",
    "text": "昨天看到这家店的串文，今天就立马来喝\n芋头西米露还真的挺好喝的，还可以吃到芋头颗粒\n台风来临前好爽，什么店都不用排队，现在正在旁边吃牛肉面🤣"
-  }
- ],
- "5885513296328430102": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DewPlD3IJ_-",
-   "date": "2026-10-21",
-   "text": "去新北吃芝麻冰淇淋芋圆甘蔗冰\ndouble小料好爽啊！"
   }
  ],
  "3139272573148765455": [
@@ -1345,6 +1350,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dfw6jF2oFXe",
    "date": "2026-11-15",
    "text": "今天晚上在板桥车站吃的这个豆花还不错\n花生是那种花生糖酥和豆花好配哦"
+  }
+ ],
+ "16088604315061373736": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgSn2MYE3ac",
+   "date": "2026-11-28",
+   "text": "那边我去过三次\n暖男炸鸡不错吃"
   }
  ],
  "13322919635204029010": [
