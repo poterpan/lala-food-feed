@@ -36,6 +36,33 @@
      "type": "string"
     }
    },
+   "dishes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "name",
+      "opinion",
+      "n"
+     ],
+     "properties": {
+      "name": {
+       "type": "string"
+      },
+      "opinion": {
+       "enum": [
+        "recommend",
+        "mixed",
+        "mention",
+        "negative"
+       ]
+      },
+      "n": {
+       "type": "integer"
+      }
+     }
+    }
+   },
    "comment": {
     "type": "string"
    },

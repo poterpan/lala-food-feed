@@ -3,7 +3,7 @@
 從拉拉熊（[@zeke_6973](https://www.threads.com/@zeke_6973)）的 Threads 貼文、留言與收藏清單自動整理的店家資料。
 
 - 說明頁：https://poterpan.github.io/lala-food-feed/
-- 最後更新：2026-11-30 02:52（台灣時間）；更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）
+- 最後更新：2026-11-30 05:23（台灣時間）；更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）
 
 ## v1：標準格式（推薦）
 
@@ -50,6 +50,7 @@
 | `names_in_threads` | Threads 上出現過的寫法與次數 |
 | `stance` | 誰說了什麼：author:* 是拉拉熊，other_user:* 是網友 |
 | `items / quotes` | 必點品項、拉拉熊原話（逐字、已對照原文，附連結） |
+| `dishes` | 菜品與評價：recommend 推薦、negative 踩雷、mixed 有褒有貶、mention 只提到；n 是被提到幾次。店家層是拉拉熊說的，community.dishes 是網友說的 |
 | `post_urls` | 拉拉熊正式介紹這家店的貼文（lala/posts.js 另外也收他自己提到這家店的回覆） |
 | `related_post_urls` | 所有跟這家店有關的拉拉熊貼文／回覆，包含只有網友在他串底下提到的情況 |
 | `first_seen / last_seen / sources` | Threads 上第一次與最後一次提到的時間、所有原文連結 |

@@ -149,6 +149,33 @@
      "type": "string"
     }
    },
+   "dishes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "name",
+      "opinion",
+      "n"
+     ],
+     "properties": {
+      "name": {
+       "type": "string"
+      },
+      "opinion": {
+       "enum": [
+        "recommend",
+        "mixed",
+        "mention",
+        "negative"
+       ]
+      },
+      "n": {
+       "type": "integer"
+      }
+     }
+    }
+   },
    "quotes": {
     "type": "array",
     "items": {
@@ -239,6 +266,33 @@
       "type": "array",
       "items": {
        "type": "string"
+      }
+     },
+     "dishes": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "name",
+        "opinion",
+        "n"
+       ],
+       "properties": {
+        "name": {
+         "type": "string"
+        },
+        "opinion": {
+         "enum": [
+          "recommend",
+          "mixed",
+          "mention",
+          "negative"
+         ]
+        },
+        "n": {
+         "type": "integer"
+        }
+       }
       }
      }
     }
