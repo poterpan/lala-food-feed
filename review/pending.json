@@ -49,6 +49,22 @@
   }
  },
  {
+  "key": "taiwan|八寶冬粉||礁溪",
+  "query": "八寶冬粉 礁溪",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "玉仁八寶冬粉 2號店",
+   "address": "262宜蘭縣礁溪鄉德陽村中山路二段131號",
+   "cid": "13911594109295810633",
+   "place_id": "ChIJV_RVn4v7ZzQRSVj-tyLpD8E",
+   "maps": "https://maps.google.com/?cid=13911594109295810633"
+  }
+ },
+ {
   "key": "taiwan|派克雞排|宿舍旁邊|遼寧街",
   "query": "派克雞排 宿舍旁边 遼寧街 遼寧夜市",
   "reasons": [
@@ -78,6 +94,38 @@
    "cid": "15012462515572602901",
    "place_id": "ChIJjdTQDABJzDERFXiSVB77VtA",
    "maps": "https://maps.google.com/?cid=15012462515572602901"
+  }
+ },
+ {
+  "key": "taiwan|甘蔗媽媽||礁溪",
+  "query": "甘蔗妈妈 礁溪 羅東",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "甘蔗の媽媽台北長春店",
+   "address": "105臺北市松山區中正里長春路470號",
+   "cid": "210245271064471080",
+   "place_id": "ChIJr3iZsuerQjQRKOaAyfXw6gI",
+   "maps": "https://maps.google.com/?cid=210245271064471080"
+  }
+ },
+ {
+  "key": "taiwan|鵝肉城||遼寧街",
+  "query": "鵝肉城 遼寧街 遼寧夜市",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "鵝肉城活海鮮",
+   "address": "104臺北市中山區力行里遼寧街77號",
+   "cid": "9012471043113799965",
+   "place_id": "ChIJrbwlm96rQjQRHdFK4am6En0",
+   "maps": "https://maps.google.com/?cid=9012471043113799965"
   }
  },
  {
@@ -142,6 +190,54 @@
    "cid": null,
    "place_id": "amap:B0FFHRSDFN",
    "maps": "https://uri.amap.com/poidetail?poiid=B0FFHRSDFN&src=lala-food-feed"
+  }
+ },
+ {
+  "key": "taiwan|魏姐包心粉圓||礁溪",
+  "query": "魏姐包心粉圓 礁溪 羅東",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "魏姐包心粉圓 羅東夜市民權店",
+   "address": "265宜蘭縣羅東鎮中山里民權路103號",
+   "cid": "17315998346097039482",
+   "place_id": "ChIJ_edeZwvnZzQRephdbsDITvA",
+   "maps": "https://maps.google.com/?cid=17315998346097039482"
+  }
+ },
+ {
+  "key": "taiwan|玉仁八寶冬粉||礁溪",
+  "query": "玉仁八寶冬粉 礁溪 羅東",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "玉仁八寶冬粉 1號店",
+   "address": "262宜蘭縣礁溪鄉六結村中山路一段326號",
+   "cid": "16576836939083144918",
+   "place_id": "ChIJ-8GeaBv7ZzQR1t6fRV7BDOY",
+   "maps": "https://maps.google.com/?cid=16576836939083144918"
+  }
+ },
+ {
+  "key": "taiwan|來日方茶||遼寧街",
+  "query": "來日方茶 遼寧街",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "來日方茶 - 台北遼寧店",
+   "address": "104臺北市中山區力行里遼寧街46號",
+   "cid": "12390707923382580698",
+   "place_id": "ChIJa3JtJTOrQjQR2jXWIDWj9Ks",
+   "maps": "https://maps.google.com/?cid=12390707923382580698"
   }
  },
  {
@@ -238,6 +334,22 @@
    "cid": "13433004733090635761",
    "place_id": "ChIJIwigwdrkZzQR8R8CNqKea7o",
    "maps": "https://maps.google.com/?cid=13433004733090635761"
+  }
+ },
+ {
+  "key": "taiwan|貴族派||宜蘭",
+  "query": "貴族派 宜蘭 羅東",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "皇家貴族派雞排餐廳-羅東興東店",
+   "address": "265宜蘭縣羅東鎮中山里興東南路248號",
+   "cid": "12160201787538686452",
+   "place_id": "ChIJs2TTB-vnZzQR9EFQJxm3wag",
+   "maps": "https://maps.google.com/?cid=12160201787538686452"
   }
  }
 ]
