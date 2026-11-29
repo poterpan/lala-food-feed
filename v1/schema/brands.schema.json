@@ -66,6 +66,56 @@
    "comment": {
     "type": "string"
    },
+   "branch_count": {
+    "type": [
+     "integer",
+     "null"
+    ]
+   },
+   "branches": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "required": [
+      "id",
+      "name",
+      "lat",
+      "lng"
+     ],
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "cid": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "name": {
+       "type": "string"
+      },
+      "address": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "lat": {
+       "type": "number"
+      },
+      "lng": {
+       "type": "number"
+      },
+      "maps_url": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
    "saved_branch_cids": {
     "type": "array",
     "items": {

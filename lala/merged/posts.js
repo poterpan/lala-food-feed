@@ -503,11 +503,6 @@ window.LALA_POSTS = {
    "text": "巨大一碗冰+鸡排只要不到200块\n这个地瓜煮的超级软糯甜甜的超好吃"
   },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgKQXy8IFkq",
-   "date": "2026-11-25",
-   "text": "笔记"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgKh8LMIK0T",
    "date": "2026-11-25",
    "text": "我刚刚去吃句弱屋，笑死\n没想到它那么大一份！"
@@ -735,6 +730,33 @@ window.LALA_POSTS = {
    "text": "已排已吃"
   }
  ],
+ "9042420724587109494": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPtwC2IJ3x",
+   "date": "2026-11-27",
+   "text": "谁推荐的60+tea\n好好喝啊，超级香…\n我真心感觉台湾饮控人很爽\n随随便便都可以买到各种\n无糖也很好喝的茶饮"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPwo1CoPuH",
+   "date": "2026-11-27",
+   "text": "好喝的，这个纯茶真不错"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPzHnhoBD0",
+   "date": "2026-11-27",
+   "text": "还没有，急死了，我之后要开始一次喝两杯了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgQQ5b1k5vE",
+   "date": "2026-11-27",
+   "text": "1️⃣迷客夏 鲜奶系列\n芋头鲜奶/嫩仙草冻鲜奶都不错\n（冰的更好喝）\n\n2️⃣乌弄（可无糖，饮控）\n菊花茶（不过是季节产品，快下架了…）\n其他的也很好喝，推荐冬片仔\n\n3️⃣60+tea （可无糖，饮控）\n火乌龙+茶丸\n刚发现的，非常好喝的纯茶！\n唯一一家只喝过一次就推荐的\n\n4️⃣50岚\n推荐四季奶青、八冰绿、柠檬绿\n虽然但是，这个太大众了！\n\n5️⃣得正\n柠檬春乌龙/甘蔗春乌龙\n\n6️⃣甘蔗妈妈\n甘蔗鲜奶，这种搭配第一次见到啊！\n特别惊艳好喝，就是略甜"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgQSARuEy21",
+   "date": "2026-11-27",
+   "text": "笑死，我就去的那家店！\n但是第一次喝想着喝一个经典的"
+  }
+ ],
  "17579303080629790612": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Df1xHLDIHYU",
@@ -779,6 +801,23 @@ window.LALA_POSTS = {
    "text": "可以去店里买那个小小的也好吃，大的太大了我觉得"
   }
  ],
+ "15338468298515431934": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdjOeNsAS0s",
+   "date": "2026-09-21",
+   "text": "下次去吃，谢谢乌萨奇"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/De93gVWgb_-",
+   "date": "2026-10-26",
+   "text": "店小二卤肉饭真的很好吃吗\n我今天去新北的那家店\n下午3点还要至少15个人在排内用\n我就只能灰溜溜地走了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPyk7AINXl",
+   "date": "2026-11-27",
+   "text": "笑死，我知道这家\n超级无敌排啊"
+  }
+ ],
  "1247454145355116465": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgNNSziIOCq",
@@ -796,23 +835,6 @@ window.LALA_POSTS = {
    "text": "霸味三重总店，笑死\n因为我搜了一下还问了ai\n都说吃这家"
   }
  ],
- "9042420724587109494": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPtwC2IJ3x",
-   "date": "2026-11-27",
-   "text": "谁推荐的60+tea\n好好喝啊，超级香…\n我真心感觉台湾饮控人很爽\n随随便便都可以买到各种\n无糖也很好喝的茶饮"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgQQ5b1k5vE",
-   "date": "2026-11-27",
-   "text": "1️⃣迷客夏 鲜奶系列\n芋头鲜奶/嫩仙草冻鲜奶都不错\n（冰的更好喝）\n\n2️⃣乌弄（可无糖，饮控）\n菊花茶（不过是季节产品，快下架了…）\n其他的也很好喝，推荐冬片仔\n\n3️⃣60+tea （可无糖，饮控）\n火乌龙+茶丸\n刚发现的，非常好喝的纯茶！\n唯一一家只喝过一次就推荐的\n\n4️⃣50岚\n推荐四季奶青、八冰绿、柠檬绿\n虽然但是，这个太大众了！\n\n5️⃣得正\n柠檬春乌龙/甘蔗春乌龙\n\n6️⃣甘蔗妈妈\n甘蔗鲜奶，这种搭配第一次见到啊！\n特别惊艳好喝，就是略甜"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgQSARuEy21",
-   "date": "2026-11-27",
-   "text": "笑死，我就去的那家店！\n但是第一次喝想着喝一个经典的"
-  }
- ],
  "15718881600920456155": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfPH0aSAUIZ",
@@ -828,18 +850,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfPJNlXgbOl",
    "date": "2026-11-02",
    "text": "肯定是天使鸡排。我感觉派克的壳太硬了"
-  }
- ],
- "15338468298515431934": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdjOeNsAS0s",
-   "date": "2026-09-21",
-   "text": "下次去吃，谢谢乌萨奇"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/De93gVWgb_-",
-   "date": "2026-10-26",
-   "text": "店小二卤肉饭真的很好吃吗\n我今天去新北的那家店\n下午3点还要至少15个人在排内用\n我就只能灰溜溜地走了"
   }
  ],
  "12673933957849692846": [
@@ -862,6 +872,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgSZATfk8Uh",
    "date": "2026-11-28",
    "text": "吃过哈哈哈"
+  }
+ ],
+ "17784600101090889227": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPqPv1oP2k",
+   "date": "2026-11-27",
+   "text": "今天下课来新店简单吃点"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPytWiIB3R",
+   "date": "2026-11-27",
+   "text": "第一家我六点快七点到居然还可以直接坐\n后面我刚进去就开始排队"
   }
  ],
  "4167633776798905020": [
@@ -915,21 +937,9 @@ window.LALA_POSTS = {
    "text": "这三家真的必吃"
   },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgQOdPUk1Xt",
+   "url": "https://www.threads.com/@zeke_6973/post/DgPKNsEoDxz",
    "date": "2026-11-27",
-   "text": "这个我觉得真的是我吃的最喜欢的"
-  }
- ],
- "17784600101090889227": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPqPv1oP2k",
-   "date": "2026-11-27",
-   "text": "今天下课来新店简单吃点"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPytWiIB3R",
-   "date": "2026-11-27",
-   "text": "第一家我六点快七点到居然还可以直接坐\n后面我刚进去就开始排队"
+   "text": "杨家手工水饺吃过了吗哈哈哈"
   }
  ],
  "368495835923584201": [
@@ -937,6 +947,30 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Df1xHLDIHYU",
    "date": "2026-11-17",
    "text": "一路吃到北投了~~\n陈季的甜不辣和鱿鱼都好好吃，很有咬劲\n鸡腿更是很香很嫩啊！\n旁边的红茶店大杯的真的巨大一杯…\n感觉只有这种大杯符合我大杯的标准哈哈哈"
+  }
+ ],
+ "7658981771169583428": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUOGuloOgL",
+   "date": "2026-11-29",
+   "text": "对，还挺好吃的，就是要排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUQ5mSoKlf",
+   "date": "2026-11-29",
+   "text": "超级排，开门6分钟就到了排30分钟"
+  }
+ ],
+ "6446975018571545130": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgKMGzXIFp3",
+   "date": "2026-11-25",
+   "text": "看很多人推天一香\n我发现我刚来的时候就吃过\n笑死"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgKS2CsIF-p",
+   "date": "2026-11-25",
+   "text": "笑死，这个我第一次来的时候吃过"
   }
  ],
  "11202105771563939112": [
@@ -1000,18 +1034,16 @@ window.LALA_POSTS = {
    "text": "乌弄菊花茶加椰果一分糖微冰\n我的白月光\n后天一到12月就要下架了\n想喝还没喝的抓紧时间"
   }
  ],
- "7658981771169583428": [
+ "11985476481880983213": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUOGuloOgL",
+   "url": "https://www.threads.com/@zeke_6973/post/DgU4mCMIH9Z",
    "date": "2026-11-29",
-   "text": "对，还挺好吃的，就是要排"
-  }
- ],
- "6446975018571545130": [
+   "text": "奕顺轩现做的面包真的很好吃，难怪那么多人"
+  },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgKS2CsIF-p",
-   "date": "2026-11-25",
-   "text": "笑死，这个我第一次来的时候吃过"
+   "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
+   "date": "2026-11-29",
+   "text": "1️⃣贵族派鸡排真蛮好吃的\n裹粉很轻薄的一家店\n点好多才325块\n2️⃣这个真的好吃\n古早味，简单的美味\n3️⃣一串心\n宜兰专属，不多说了\n可以买一个尝尝，类似豆皮寿司\n4️⃣5️⃣奕顺轩\n菠萝面包好吃的要死\n很劲道很酥皮，大菠萝有内馅\n这个卷也还可以\n但是没有好吃到翻山过海来吃的程度\n就是可以想象到的味道\n6️⃣这个三星葱猪肉串很好吃啊\n但是不知道是不是那个摊主不会烤\n全都烤的黑黑的\n但是烤焦了也很好吃\n你们找一家看起来比较专业的老板吃\n我觉得三星葱类的应该都好吃\n这个葱香香的没有很重的葱味\n7️⃣心心念念的烤玉米美味的\n对你们可能有一点点咸了\n但是还不错的\n8️⃣这个柠檬味的烧仙草第一次吃\n就是68块钱价格责任内做的最好的了\n还不错对得起价格"
   }
  ],
  "207776848065512137": [
@@ -1098,6 +1130,13 @@ window.LALA_POSTS = {
    "text": "老板说马上要结束了哈哈哈，芒果酸酸甜甜的，不是纯甜"
   }
  ],
+ "9511623134232537728": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Df7cIM_gW9R",
+   "date": "2026-11-19",
+   "text": "吃过了哈哈哈"
+  }
+ ],
  "11496941030989048276": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfT7IKwICJf",
@@ -1108,18 +1147,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfUKO66IIvG",
    "date": "2026-11-04",
    "text": "我在思考要不要买一盒星巴克阿里山乌龙茶\n带回去做伴手礼\n因为好像就台湾买得到\n还有没有更好的选择哈哈哈"
-  }
- ],
- "11985476481880983213": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgU4mCMIH9Z",
-   "date": "2026-11-29",
-   "text": "奕顺轩现做的面包真的很好吃，难怪那么多人"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
-   "date": "2026-11-29",
-   "text": "1️⃣贵族派鸡排真蛮好吃的\n裹粉很轻薄的一家店\n点好多才325块\n2️⃣这个真的好吃\n古早味，简单的美味\n3️⃣一串心\n宜兰专属，不多说了\n可以买一个尝尝，类似豆皮寿司\n4️⃣5️⃣奕顺轩\n菠萝面包好吃的要死\n很劲道很酥皮，大菠萝有内馅\n这个卷也还可以\n但是没有好吃到翻山过海来吃的程度\n就是可以想象到的味道\n6️⃣这个三星葱猪肉串很好吃啊\n但是不知道是不是那个摊主不会烤\n全都烤的黑黑的\n但是烤焦了也很好吃\n你们找一家看起来比较专业的老板吃\n我觉得三星葱类的应该都好吃\n这个葱香香的没有很重的葱味\n7️⃣心心念念的烤玉米美味的\n对你们可能有一点点咸了\n但是还不错的\n8️⃣这个柠檬味的烧仙草第一次吃\n就是68块钱价格责任内做的最好的了\n还不错对得起价格"
   }
  ],
  "3420131550126576899": [
@@ -1180,18 +1207,18 @@ window.LALA_POSTS = {
    "text": "世新大学景美夜市的这家炸鸡完全不输joliibee\n外面的脆皮薄厚刚刚好，鸡肉里面也是有腌制过的味道，超级嫩，cp值超高"
   }
  ],
+ "12133919174880601226": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUweeUoGOE",
+   "date": "2026-11-29",
+   "text": "这个之前我们宿舍有代购买来，吃过了哈哈哈"
+  }
+ ],
  "11643719049567786305": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Df4klWwoFud",
    "date": "2026-11-18",
    "text": "中山的金猪烤肉还不错吃呀\n好喜欢这种全程帮烤的烤肉\n点了三人套餐包含的辛拉面也好吃\n汤底比自己煮的更浓郁一点…"
-  }
- ],
- "9511623134232537728": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Df7cIM_gW9R",
-   "date": "2026-11-19",
-   "text": "吃过了哈哈哈"
   }
  ],
  "10966147063888458068": [
@@ -1213,11 +1240,25 @@ window.LALA_POSTS = {
    "text": "这个盐酥鸡很好吃"
   }
  ],
+ "15815193535489451926": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUNTPpoP11",
+   "date": "2026-11-29",
+   "text": "1️⃣鸭肉饭好吃，梅干菜饭更是好吃\n可以两个混合一下很美味\n2️⃣原本要去的店休了，吃了另外一家，也不错吃\n3️⃣葱油饼旁边的花生卷冰淇淋\n好幸运拿到花生最多的那个吧\n这个还蛮好吃的，而且只要50\n4️⃣八宝冬粉，太清淡了，是好吃的\n皮蛋豆腐还不错\n5️⃣葱油饼，我个人感觉有点油\n没有通化夜市的那家好吃\n但是这只要50块欸，原谅了"
+  }
+ ],
  "15219605942573086718": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgH_H-uoPyY",
    "date": "2026-11-24",
    "text": "季缘这个还不错喝，但是我还是更喜欢无糖茶，对不起"
+  }
+ ],
+ "2182843687451876530": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgP0JkCoE5L",
+   "date": "2026-11-27",
+   "text": "川渝小吃坊和福大好吃\n有一个古茂宜咖啡在我名单里\n还没吃过"
   }
  ],
  "12971087597827476909": [
@@ -1237,11 +1278,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgNOHmPIMET",
    "date": "2026-11-26",
    "text": "不是门口的，是往里面一点的一家，叫同一家牛排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgQOWpRE3_4",
-   "date": "2026-11-27",
-   "text": "这个真的好好吃，而且老板也很好"
   }
  ],
  "17177491256556889740": [
@@ -1275,18 +1311,11 @@ window.LALA_POSTS = {
    "text": "1️⃣贵族派鸡排真蛮好吃的\n裹粉很轻薄的一家店\n点好多才325块\n2️⃣这个真的好吃\n古早味，简单的美味\n3️⃣一串心\n宜兰专属，不多说了\n可以买一个尝尝，类似豆皮寿司\n4️⃣5️⃣奕顺轩\n菠萝面包好吃的要死\n很劲道很酥皮，大菠萝有内馅\n这个卷也还可以\n但是没有好吃到翻山过海来吃的程度\n就是可以想象到的味道\n6️⃣这个三星葱猪肉串很好吃啊\n但是不知道是不是那个摊主不会烤\n全都烤的黑黑的\n但是烤焦了也很好吃\n你们找一家看起来比较专业的老板吃\n我觉得三星葱类的应该都好吃\n这个葱香香的没有很重的葱味\n7️⃣心心念念的烤玉米美味的\n对你们可能有一点点咸了\n但是还不错的\n8️⃣这个柠檬味的烧仙草第一次吃\n就是68块钱价格责任内做的最好的了\n还不错对得起价格"
   }
  ],
- "9250458014920757701": [
+ "12381283617554219835": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgO5CeeIPP0",
-   "date": "2026-11-27",
-   "text": "吃过，肯定吃过啊"
-  }
- ],
- "12133919174880601226": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUweeUoGOE",
-   "date": "2026-11-29",
-   "text": "这个之前我们宿舍有代购买来，吃过了哈哈哈"
+   "url": "https://www.threads.com/@zeke_6973/post/DfUSS7YgZ21",
+   "date": "2026-11-04",
+   "text": "难怪那么多高中生在吃\n还可以免费加饭加酱\n但是没有想象中的好吃到爆\n大安还是吃curry lab Tokyo吧哈哈哈"
   }
  ],
  "11924104110035498762": [
@@ -1343,13 +1372,6 @@ window.LALA_POSTS = {
    "text": "有吃"
   }
  ],
- "2182843687451876530": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgP0JkCoE5L",
-   "date": "2026-11-27",
-   "text": "川渝小吃坊和福大好吃\n有一个古茂宜咖啡在我名单里\n还没吃过"
-  }
- ],
  "9886338519292144785": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeyrgVFoMSR",
@@ -1385,6 +1407,13 @@ window.LALA_POSTS = {
    "text": "旗津附近一家还蛮不错吃的锅烧意面\n点了一个咖喱牛奶的，汤底很浓郁\n意面是那种微微炸过的口感，我第一次吃到！\n美中不足就是饭点可能需要等候…"
   }
  ],
+ "9250458014920757701": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgO5CeeIPP0",
+   "date": "2026-11-27",
+   "text": "吃过，肯定吃过啊"
+  }
+ ],
  "10554950736262836907": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dfcpn7hgfNv",
@@ -1397,13 +1426,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DeyxjSZgeo2",
    "date": "2026-10-22",
    "text": "昨天看到这家店的串文，今天就立马来喝\n芋头西米露还真的挺好喝的，还可以吃到芋头颗粒\n台风来临前好爽，什么店都不用排队，现在正在旁边吃牛肉面🤣"
-  }
- ],
- "1202090940914747063": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUPk99oI4C",
-   "date": "2026-11-29",
-   "text": "蒸香小籠湯包"
   }
  ],
  "7998446367725342638": [
@@ -1675,6 +1697,13 @@ window.LALA_POSTS = {
    "text": "我也觉得"
   }
  ],
+ "1478576240692833592": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgSVNr5k68d",
+   "date": "2026-11-28",
+   "text": "乌弄、迷客夏、得正"
+  }
+ ],
  "11601093992669460662": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUm8IOIAW8",
@@ -1768,6 +1797,13 @@ window.LALA_POSTS = {
    "text": "那家也在我收藏单里哈哈哈"
   }
  ],
+ "12636747565643100852": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DeWplbuAUe9",
+   "date": "2026-10-11",
+   "text": "我要吃"
+  }
+ ],
  "7747765916332952201": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfU1UCMgQTn",
@@ -1817,6 +1853,13 @@ window.LALA_POSTS = {
    "text": "留己吃"
   }
  ],
+ "9940388562666567484": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DfwtDd5oHD3",
+   "date": "2026-11-15",
+   "text": "这家 https://maps.app.goo.gl/1uMgPjufGVxU5fFy6?g_st=ic"
+  }
+ ],
  "11345826532432704784": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgLESvsgf1X",
@@ -1831,18 +1874,18 @@ window.LALA_POSTS = {
    "text": "好想去，昨天吃太饱了没去"
   }
  ],
+ "1202090940914747063": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUPk99oI4C",
+   "date": "2026-11-29",
+   "text": "蒸香小籠湯包"
+  }
+ ],
  "14973782733119474079": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgRSHN1kwyW",
    "date": "2026-11-28",
    "text": "这句话成功让我笔记了"
-  }
- ],
- "12636747565643100852": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DeWplbuAUe9",
-   "date": "2026-10-11",
-   "text": "我要吃"
   }
  ],
  "17637500245999112361": [
@@ -1873,11 +1916,11 @@ window.LALA_POSTS = {
    "text": "笑死，还好我今天吃饱了打算下次再吃\n路过阿华热炒倒是有开门欸"
   }
  ],
- "1478576240692833592": [
+ "4078413131011695575": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgSVNr5k68d",
-   "date": "2026-11-28",
-   "text": "乌弄、迷客夏、得正"
+   "url": "https://www.threads.com/@zeke_6973/post/DgTtaXAAb1L",
+   "date": "2026-11-29",
+   "text": "采纳"
   }
  ],
  "11762039475601713902": [

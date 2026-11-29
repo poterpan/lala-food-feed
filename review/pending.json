@@ -1,53 +1,5 @@
 [
  {
-  "key": "overseas|繼光香香雞||大陸",
-  "query": "繼光香香雞 大陸",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "繼光香香雞-台北捷運店",
-   "address": "100009台北市中正区黎明里忠孝西路一段49號販售店地下一層8-4號",
-   "cid": "16951296616210824452",
-   "place_id": "ChIJP3zLeACpQjQRBP2G63UaP-s",
-   "maps": "https://maps.google.com/?cid=16951296616210824452"
-  }
- },
- {
-  "key": "taiwan|十一香||國父紀念館附近",
-  "query": "十一香 國父紀念館附近",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "十一香牛肉麵（景美店）",
-   "address": "116臺北市文山區景華里景美街5巷2之1號",
-   "cid": "16341536244857936202",
-   "place_id": "ChIJNTMDSnOrQjQRSpntLqLMyOI",
-   "maps": "https://maps.google.com/?cid=16341536244857936202"
-  }
- },
- {
-  "key": "taiwan|蜜蜜西門町||西門町",
-  "query": "蜜蜜西门町 西門町",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "羊騷殿-台北西門町店",
-   "address": "108臺北市萬華區萬壽里中華路一段138號2樓",
-   "cid": "8831307996701003287",
-   "place_id": "ChIJb1nwWrCpQjQRFw5uLdUbj3o",
-   "maps": "https://maps.google.com/?cid=8831307996701003287"
-  }
- },
- {
   "key": "taiwan|鼎泰豐||新店",
   "query": "鼎泰豐 新店 景美",
   "reasons": [
@@ -64,212 +16,35 @@
   }
  },
  {
-  "key": "taiwan|美而美早餐||南深路",
-  "query": "美而美早餐 南深路",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "美而美早餐",
-   "address": "115臺北市南港區中研里研究院路二段78號",
-   "cid": "2377350482637772616",
-   "place_id": "ChIJgyaOOUWrQjQRSFc6EKsL_iA",
-   "maps": "https://maps.google.com/?cid=2377350482637772616"
-  }
- },
- {
-  "key": "overseas|蜜雪冰城||",
-  "query": "蜜雪冰城",
-  "reasons": [
-   "overseas_unverified"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "蜜雪冰城（澳門）",
-   "address": "澳門公局新市東街1-7號佳富商業中心",
-   "cid": "3999944070563979607",
-   "place_id": "ChIJG0DnQAB7ATQRV2Flh_Cngjc",
-   "maps": "https://maps.google.com/?cid=3999944070563979607"
-  }
- },
- {
-  "key": "overseas|一點點||",
-  "query": "一点点",
-  "reasons": [
-   "medium_score",
-   "not_food_type"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "一點點微光基地 A Spotlight",
-   "address": "115臺北市南港區萬福里同德路60號2樓",
-   "cid": "10631932706795522044",
-   "place_id": "ChIJ7XNE8NmrQjQR_IdnaHc2jJM",
-   "maps": "https://maps.google.com/?cid=10631932706795522044"
-  }
- },
- {
-  "key": "taiwan|流氓鹹酥雞||林森北路",
-  "query": "流氓鹹酥雞 林森北路",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "流氓雞排",
-   "address": "242新北市新莊區仁愛里福壽街43號",
-   "cid": "15986835872487384221",
-   "place_id": "ChIJGx1m32KoQjQRnSQVLoam3N0",
-   "maps": "https://maps.google.com/?cid=15986835872487384221"
-  }
- },
- {
-  "key": "taiwan|朱富貴||台灣",
-  "query": "朱富贵 台湾",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "富貴香有限公司",
-   "address": "350012苗栗縣竹南鎮大埔里大埔9鄰127之6號",
-   "cid": "13611343620059118914",
-   "place_id": "ChIJnWm906m0aTQRQj1nDeg05bw",
-   "maps": "https://maps.google.com/?cid=13611343620059118914"
-  }
- },
- {
-  "key": "taiwan|西安風味小吃||花蓮",
-  "query": "西安风味小吃 花蓮",
-  "reasons": [
-   "decision_target_changed"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": null,
-   "address": null,
-   "cid": null,
-   "place_id": null,
-   "maps": null
-  }
- },
- {
-  "key": "overseas|雞柳大人||福建",
-  "query": "鸡柳大人 福建",
+  "key": "taiwan|烏弄||新店",
+  "query": "乌弄 新店",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": true,
   "candidate": {
-   "name": "鸡柳大人",
-   "address": "13, Jalan Sultan, City Centre, 50000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, 馬來西亞",
-   "cid": "15012462515572602901",
-   "place_id": "ChIJjdTQDABJzDERFXiSVB77VtA",
-   "maps": "https://maps.google.com/?cid=15012462515572602901"
+   "name": "烏弄原生茶飲(台北公館店)",
+   "address": "10091臺北市中正區水源里羅斯福路四段90巷2-1號",
+   "cid": "7754962606621351201",
+   "place_id": "ChIJe9O8rxypQjQRIV0aNmcpn2s",
+   "maps": "https://maps.google.com/?cid=7754962606621351201"
   }
  },
  {
-  "key": "overseas|朱富貴||福建",
-  "query": "朱富貴 福建",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "富貴魚鄉",
-   "address": "中國福建省福州市鼓楼区福新路75号（帝苑歌城对面） 邮政编码: 350001",
-   "cid": "15077451891356545633",
-   "place_id": "ChIJ1XbhVUNRQDQRYTJZhpzePdE",
-   "maps": "https://maps.google.com/?cid=15077451891356545633"
-  }
- },
- {
-  "key": "overseas|加餐||廈門",
-  "query": "加餐 厦门火车站",
+  "key": "taiwan|玉仁八寶冬粉||羅東",
+  "query": "玉仁八寶冬粉 羅東",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": true,
   "candidate": {
-   "name": "加餐海鲜自助(宝龙一城店)",
-   "address": "福建省厦门市思明区金山路1号宝龙一城L3(岭兜地铁站1A口步行100米)",
-   "cid": null,
-   "place_id": "amap:B0FFJM9Y3Z",
-   "maps": "https://uri.amap.com/poidetail?poiid=B0FFJM9Y3Z&src=lala-food-feed"
-  }
- },
- {
-  "key": "overseas|雞柳大人||",
-  "query": "鸡柳大人",
-  "reasons": [
-   "overseas_unverified"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "鸡柳大人",
-   "address": "13, Jalan Sultan, City Centre, 50000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, 馬來西亞",
-   "cid": "15012462515572602901",
-   "place_id": "ChIJjdTQDABJzDERFXiSVB77VtA",
-   "maps": "https://maps.google.com/?cid=15012462515572602901"
-  }
- },
- {
-  "key": "overseas|上官栗子四果湯||福州",
-  "query": "上官栗子四果汤 三坊七巷",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "上官栗子·四果汤(下藤路店)",
-   "address": "福建省福州市仓山区下藤路134号(上藤地铁站C东南口步行390米)",
-   "cid": null,
-   "place_id": "amap:B0J1492DNX",
-   "maps": "https://uri.amap.com/poidetail?poiid=B0J1492DNX&src=lala-food-feed"
-  }
- },
- {
-  "key": "taiwan|鵝肉城||遼寧街",
-  "query": "鵝肉城 遼寧街 遼寧夜市",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "鵝肉城活海鮮",
-   "address": "104臺北市中山區力行里遼寧街77號",
-   "cid": "9012471043113799965",
-   "place_id": "ChIJrbwlm96rQjQRHdFK4am6En0",
-   "maps": "https://maps.google.com/?cid=9012471043113799965"
-  }
- },
- {
-  "key": "overseas|杏花吳記||潮汕",
-  "query": "杏花吴记 潮汕",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "杏花鮮活牛肉店",
-   "address": "中國广东省汕头市金平区潮汕路9M9J+798 邮政编码: 515021",
-   "cid": "15624273231153288878",
-   "place_id": "ChIJMW71EHXbETQRrlaJCLmR1Ng",
-   "maps": "https://maps.google.com/?cid=15624273231153288878"
+   "name": "玉仁八寶冬粉 1號店",
+   "address": "262宜蘭縣礁溪鄉六結村中山路一段326號",
+   "cid": "16576836939083144918",
+   "place_id": "ChIJ-8GeaBv7ZzQR1t6fRV7BDOY",
+   "maps": "https://maps.google.com/?cid=16576836939083144918"
   }
  },
  {
@@ -289,99 +64,83 @@
   }
  },
  {
-  "key": "taiwan|十巷||大安",
-  "query": "十巷 大安",
+  "key": "taiwan|文德||內湖",
+  "query": "文德 內湖 文德",
   "reasons": [
-   "medium_score"
+   "not_food_type"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "十巷咖哩",
-   "address": "104臺北市中山區恆安里雙城街10巷25-1號",
-   "cid": "13804380331441189213",
-   "place_id": "ChIJqQiO7kSpQjQRXfHwz8UCk78",
-   "maps": "https://maps.google.com/?cid=13804380331441189213"
+   "name": "文德",
+   "address": "114台灣臺北市內湖區",
+   "cid": "1009090149462759511",
+   "place_id": "ChIJYXlQvYmsQjQRV9gSASUCAQ4",
+   "maps": "https://maps.google.com/?cid=1009090149462759511"
   }
  },
  {
-  "key": "taiwan|天府面家||台北",
-  "query": "天府面家 台北",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "天府麵庄",
-   "address": "106臺北市大安區正聲里光復南路290巷51號",
-   "cid": "10650660645749456038",
-   "place_id": "ChIJj-bPIcarQjQRpvwgfW2_zpM",
-   "maps": "https://maps.google.com/?cid=10650660645749456038"
-  }
- },
- {
-  "key": "taiwan|新滷派滷味||台北",
-  "query": "新卤派卤味 台北",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "新滷派（鴻金寶店）",
-   "address": "242新北市新莊區八德里民安路188巷5號鴻金寶大門口右邊攤位第一間 新滷派",
-   "cid": "4816388388893618586",
-   "place_id": "ChIJr2goq2CnQjQRmvFRrLg_10I",
-   "maps": "https://maps.google.com/?cid=4816388388893618586"
-  }
- },
- {
-  "key": "taiwan|漱波肉飯||",
-  "query": "漱波肉飯",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "西湖東坡肉飯",
-   "address": "242新北市新莊區雙鳳里新北大道七段768號號",
-   "cid": "5271930825750926553",
-   "place_id": "ChIJmzYYSo-nQjQR2dRQdSepKUk",
-   "maps": "https://maps.google.com/?cid=5271930825750926553"
-  }
- },
- {
-  "key": "overseas|比哥雞排||石鼓路",
-  "query": "比哥鸡排 石鼓路",
+  "key": "taiwan|米樂||世新後門",
+  "query": "米樂 世新後門",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "比哥鸡排(文灶宝龙天地店)",
-   "address": "福建省厦门市思明区湖滨中路76号B114-1(文灶宝龙天地地铁6号口旁楼梯走下来右拐再右拐)",
-   "cid": null,
-   "place_id": "amap:B0K0MXRE4F",
-   "maps": "https://uri.amap.com/poidetail?poiid=B0K0MXRE4F&src=lala-food-feed"
+   "name": "米樂早餐店",
+   "address": "116臺北市文山區華興里試院路58-2號",
+   "cid": "9250458014920757701",
+   "place_id": "ChIJa5epZQiqQjQRxVEEtY06YIA",
+   "maps": "https://maps.google.com/?cid=9250458014920757701"
   }
  },
  {
-  "key": "overseas|夢林夕大排檔||廈門",
-  "query": "梦林夕大排档",
+  "key": "overseas|茶顏悅色||廈門",
+  "query": "茶颜 厦门火车站",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "茶颜酒色",
+   "address": "福建省厦门市同安区二环南路662号之32号",
+   "cid": null,
+   "place_id": "amap:B0JAAMBBCQ",
+   "maps": "https://uri.amap.com/poidetail?poiid=B0JAAMBBCQ&src=lala-food-feed"
+  }
+ },
+ {
+  "key": "taiwan|參外||新店",
+  "query": "参外 新店",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "林夕烧酒档(没有分店)",
-   "address": "福建省厦门市思明区后埭溪路105-101号(文灶地铁站2号口步行370米)",
-   "cid": null,
-   "place_id": "amap:B0FFHS2P8O",
-   "maps": "https://uri.amap.com/poidetail?poiid=B0FFHS2P8O&src=lala-food-feed"
+   "name": "叁外",
+   "address": "231新北市新店區明德里民族路37號",
+   "cid": "10234394401330172058",
+   "place_id": "ChIJYZeD7FQBaDQRmhCI3nvfB44",
+   "maps": "https://maps.google.com/?cid=10234394401330172058"
+  }
+ },
+ {
+  "key": "taiwan|萬歲麻辣燙||中山",
+  "query": "萬歲麻辣燙 中山",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "萬歲豚骨麻辣",
+   "address": "11669臺北市文山區景行里景後街194號",
+   "cid": "9974245764724312370",
+   "place_id": "ChIJBU1EzyGrQjQRMknWXK2ja4o",
+   "maps": "https://maps.google.com/?cid=9974245764724312370"
   }
  },
  {
@@ -398,38 +157,6 @@
    "cid": "9689396001680084694",
    "place_id": "ChIJ2VC_liupQjQR1k47sFOmd4Y",
    "maps": "https://maps.google.com/?cid=9689396001680084694"
-  }
- },
- {
-  "key": "taiwan|無名肉圓||景美夜市",
-  "query": "無名肉圓 景美夜市 夜市中尾段",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "無名肉圓",
-   "address": "241新北市三重區永福里下竹圍街5號",
-   "cid": "14678386961569271754",
-   "place_id": "ChIJ7WPIYYGpQjQRys8PECwbtMs",
-   "maps": "https://maps.google.com/?cid=14678386961569271754"
-  }
- },
- {
-  "key": "taiwan|亞尼克盲盒||",
-  "query": "亞尼克盲盒",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "亞尼克YTM中山站",
-   "address": "10491臺北市中山區民安里南京西路16號",
-   "cid": "4022152455159624835",
-   "place_id": "ChIJAxxAv4SpQjQRgzRBAlmO0Tc",
-   "maps": "https://maps.google.com/?cid=4022152455159624835"
   }
  },
  {
@@ -450,6 +177,38 @@
   }
  },
  {
+  "key": "taiwan|肉肉燒肉專門店||",
+  "query": "肉肉燒肉專門店",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "肉肉燒肉大里店",
+   "address": "412臺中市大里區內新里中興路二段482號",
+   "cid": "6613736165103251746",
+   "place_id": "ChIJkWLWDK49aTQRIjEiRwC2yFs",
+   "maps": "https://maps.google.com/?cid=6613736165103251746"
+  }
+ },
+ {
+  "key": "taiwan|廟口天一香滷肉飯||基隆",
+  "query": "廟口天一香滷肉飯 基隆 廟口",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "天一香肉焿順",
+   "address": "200基隆市仁愛區玉田里仁三路27-1號",
+   "cid": "6446975018571545130",
+   "place_id": "ChIJKybdGT5OXTQRKjrGMZ9BeFk",
+   "maps": "https://maps.google.com/?cid=6446975018571545130"
+  }
+ },
+ {
   "key": "taiwan|花好月圓||台灣",
   "query": "花好月圓 台灣",
   "reasons": [
@@ -466,83 +225,99 @@
   }
  },
  {
-  "key": "taiwan|老街尾巴||",
-  "query": "老街尾巴",
+  "key": "taiwan|好的傳統小店||新店",
+  "query": "好的傳統小店 新店",
   "reasons": [
-   "medium_score"
+   "weak_name"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "淡水老街文化阿給",
-   "address": "251新北市淡水區草東里中正路138號",
-   "cid": "15158865328908717132",
-   "place_id": "ChIJ01IjiVClQjQRTMyWl7MbX9I",
-   "maps": "https://maps.google.com/?cid=15158865328908717132"
+   "name": "傳統小市場",
+   "address": "號, No. 6-3永安街56巷永安里新店區新北市231",
+   "cid": "7487901681857284584",
+   "place_id": "ChIJGdD7tw0CaDQR6EknNOhe6mc",
+   "maps": "https://maps.google.com/?cid=7487901681857284584"
   }
  },
  {
-  "key": "taiwan|貴族派|竹林店|礁溪",
-  "query": "貴族派 竹林店 礁溪 羅東",
+  "key": "taiwan|正常湯包||羅東",
+  "query": "正常湯包 羅東",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "皇家貴族派竹林店（現場繁忙時不接電話訂單，請直接來現場）",
-   "address": "265宜蘭縣羅東鎮竹林里復興路二段176號",
-   "cid": "15967430058392085349",
-   "place_id": "ChIJRdQ4FH7mZzQRZeNa_gm1l90",
-   "maps": "https://maps.google.com/?cid=15967430058392085349"
+   "name": "正常鮮肉小籠湯包 羅東店",
+   "address": "265宜蘭縣羅東鎮成功里南門路7號",
+   "cid": "17903049052770887191",
+   "place_id": "ChIJz8owjnzmZzQRF2bNUkJodPg",
+   "maps": "https://maps.google.com/?cid=17903049052770887191"
   }
  },
  {
-  "key": "taiwan|礁溪蔥油餅||宜興路",
-  "query": "礁溪蔥油餅 宜興路",
+  "key": "taiwan|林場蒜味肉羹||羅東",
+  "query": "林場蒜味肉羹 羅東",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "宜蘭礁溪阿暖蔥油餅",
-   "address": "203基隆市中山區西康里復興路108號",
-   "cid": "10964202315041650916",
-   "place_id": "ChIJR05BVwBPXTQR5LiSKeqrKJg",
-   "maps": "https://maps.google.com/?cid=10964202315041650916"
+   "name": "林場肉羹",
+   "address": "265宜蘭縣羅東鎮信義里中正北路109號",
+   "cid": "12307795973350315904",
+   "place_id": "ChIJR41cctblZzQRgFeHbzoTzqo",
+   "maps": "https://maps.google.com/?cid=12307795973350315904"
   }
  },
  {
-  "key": "taiwan|東門橋下蔥油餅||宜蘭",
-  "query": "東門橋下蔥油餅 宜蘭 東門橋",
+  "key": "taiwan|貴族派|竹林店大同店公正店|宜蘭",
+  "query": "貴族派 竹林店、大同店、公正店 宜蘭 竹林店",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "彭記蔥油餅",
-   "address": "260宜蘭縣宜蘭市聖後街",
-   "cid": "11977497838383165327",
-   "place_id": "ChIJPyoewN3kZzQRj2_WEtOeOKY",
-   "maps": "https://maps.google.com/?cid=11977497838383165327"
+   "name": "皇家貴族派雞排餐廳-羅東興東店",
+   "address": "265宜蘭縣羅東鎮中山里興東南路248號",
+   "cid": "12160201787538686452",
+   "place_id": "cid:12160201787538686452",
+   "maps": "https://maps.google.com/?cid=12160201787538686452"
   }
  },
  {
-  "key": "taiwan|幕鈺華蔥油餅||羅東",
-  "query": "幕鈺華蔥油餅 羅東 站前路",
+  "key": "taiwan|香廚臭豆腐||宜蘭",
+  "query": "香廚臭豆腐 宜蘭",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "金珠蔥油餅-羅東店",
-   "address": "265宜蘭縣羅東鎮漢民里中山路四段83號",
-   "cid": "4699972928414904288",
-   "place_id": "ChIJfVHRN4bmZzQR4G8fFHqoOUE",
-   "maps": "https://maps.google.com/?cid=4699972928414904288"
+   "name": "香廚米粉羹",
+   "address": "265宜蘭縣羅東鎮國華里北成路一段122號",
+   "cid": "3091003716492449850",
+   "place_id": "ChIJbTUrK4TmZzQROtjx2IBz5So",
+   "maps": "https://maps.google.com/?cid=3091003716492449850"
+  }
+ },
+ {
+  "key": "taiwan|黃家魚丸米粉||礁溪",
+  "query": "黃家魚丸米粉 礁溪",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "黃家魚丸米粉專賣店",
+   "address": "264宜蘭縣員山鄉員山村員山路一段289號",
+   "cid": "17399598024345314420",
+   "place_id": "ChIJ0zRMV4PkZzQRdOSwUzfKd_E",
+   "maps": "https://maps.google.com/?cid=17399598024345314420"
   }
  }
 ]
