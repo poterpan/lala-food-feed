@@ -82,6 +82,11 @@ window.LALA_POSTS = {
    "text": "今天终于吃到了麒麟！\n限量的叉烧饭也是特别美味\n汤头偏浓郁偏咸，我下次来应该会选清淡口味🤤"
   },
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DeZBvFmoLRY",
+   "date": "2026-10-12",
+   "text": "今天就排15分钟欸"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/Dedo2ZFIEdQ",
    "date": "2026-10-14",
    "text": "我感觉麒麟的叉烧饭更是美味"
@@ -273,11 +278,6 @@ window.LALA_POSTS = {
    "text": "谁推荐的60+tea\n好好喝啊，超级香…\n我真心感觉台湾饮控人很爽\n随随便便都可以买到各种\n无糖也很好喝的茶饮"
   },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPwo1CoPuH",
-   "date": "2026-11-27",
-   "text": "好喝的，这个纯茶真不错"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgQQ5b1k5vE",
    "date": "2026-11-27",
    "text": "1️⃣迷客夏 鲜奶系列\n芋头鲜奶/嫩仙草冻鲜奶都不错\n（冰的更好喝）\n\n2️⃣乌弄（可无糖，饮控）\n菊花茶（不过是季节产品，快下架了…）\n其他的也很好喝，推荐冬片仔\n\n3️⃣60+tea （可无糖，饮控）\n火乌龙+茶丸\n刚发现的，非常好喝的纯茶！\n唯一一家只喝过一次就推荐的\n\n4️⃣50岚\n推荐四季奶青、八冰绿、柠檬绿\n虽然但是，这个太大众了！\n\n5️⃣得正\n柠檬春乌龙/甘蔗春乌龙\n\n6️⃣甘蔗妈妈\n甘蔗鲜奶，这种搭配第一次见到啊！\n特别惊艳好喝，就是略甜"
@@ -289,6 +289,11 @@ window.LALA_POSTS = {
   }
  ],
  "17328940969545409368": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dd6guqqAcZs",
+   "date": "2026-09-30",
+   "text": "打卡四家世新大学景美夜市好店\n1️⃣阿华热炒+十字路口鸡腿\n鸡腿依旧好吃到舍不得吞下去，阿华热炒是好吃的湿炒，但是店里太热太热了真的吃不到什么味道了都！可以外带一下\n2️⃣杨记水饺\n饺子比较小，可以点高丽菜/韭菜的馅，选择5/10/15个拼口味。皮非常软韧的啊，馅料也很嫩很鲜甜，一吃就是纯手工的，酱油是甜甜的酱油，调料自己加的我不爱\n3️⃣小六越南\n吃完发现我是真的不爱越南口味，这家店很正宗呀，那个凉拌菜酸酸甜甜的很开胃。因为我不太喜欢越南菜不评价了"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgNiV2DgZ-S",
    "date": "2026-11-26",
@@ -474,6 +479,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgNOf97oGOi",
    "date": "2026-11-26",
    "text": "nonono，肯定要吃三重总店的啊"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNRfNGoLUb",
+   "date": "2026-11-26",
+   "text": "霸味三重总店，笑死\n因为我搜了一下还问了ai\n都说吃这家"
   }
  ],
  "10516715856781796735": [
@@ -1044,6 +1054,13 @@ window.LALA_POSTS = {
    "text": "✅麦当劳"
   }
  ],
+ "11643719049567786305": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Df4klWwoFud",
+   "date": "2026-11-18",
+   "text": "中山的金猪烤肉还不错吃呀\n好喜欢这种全程帮烤的烤肉\n点了三人套餐包含的辛拉面也好吃\n汤底比自己煮的更浓郁一点…"
+  }
+ ],
  "7461393670493520752": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Df44ByygWy1",
@@ -1117,18 +1134,18 @@ window.LALA_POSTS = {
    "text": "其实是去喝我的爱店乌弄，顺路买的"
   }
  ],
- "6158393611968113640": [
+ "12093444966777838082": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dfrs9g4gaGG",
    "date": "2026-11-13",
    "text": "靠我尖锐的美食嗅觉发现的\n来台湾吃的第一家白月光咸水鸡\n之后吃的哪一家都比不上这家…\n鸡肉非常之Q弹嫩滑\n调味是偏辛辣胡椒口的，胡椒味超级香…\n有刚好路过蓝线永春站4口的可以来吃看看\n（最后两张图是位置标明）"
   }
  ],
- "1096671480355390381": [
+ "6158393611968113640": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DfojnlsoG0J",
-   "date": "2026-11-12",
-   "text": "胖老爹杏鲍菇真的很好吃"
+   "url": "https://www.threads.com/@zeke_6973/post/Dfrs9g4gaGG",
+   "date": "2026-11-13",
+   "text": "靠我尖锐的美食嗅觉发现的\n来台湾吃的第一家白月光咸水鸡\n之后吃的哪一家都比不上这家…\n鸡肉非常之Q弹嫩滑\n调味是偏辛辣胡椒口的，胡椒味超级香…\n有刚好路过蓝线永春站4口的可以来吃看看\n（最后两张图是位置标明）"
   }
  ],
  "3482488932888708341": [
@@ -1264,6 +1281,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfkNnkEgWDg",
    "date": "2026-11-10",
    "text": "超好吃，每家都是会回访的水准🤣"
+  }
+ ],
+ "2202206345197129963": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DfkFFjmAfRg",
+   "date": "2026-11-10",
+   "text": "笑死，你们家已吃"
   }
  ],
  "12745323496759954582": [
@@ -1553,6 +1577,13 @@ window.LALA_POSTS = {
    "text": "我要吃"
   }
  ],
+ "4747954634749156613": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DeW5eRNgXX1",
+   "date": "2026-10-11",
+   "text": "对，我可以感受出来这碗是好吃的，我平常一点鱼味都吃不了，这个我觉得还可以哈哈哈哈"
+  }
+ ],
  "3139272573148765455": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeJly9rgeER",
@@ -1581,6 +1612,13 @@ window.LALA_POSTS = {
    "text": "因为下雨没有去市中心玩，在深坑街简单吃一餐也超幸福啊！牛肉炒面才100台，黑猪肉煎饺5个50台，不错吃"
   }
  ],
+ "3153630272792140271": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DeBn38boGRY",
+   "date": "2026-10-03",
+   "text": "一兰拉面台北店一直都好多人啊，今天来吃看看味道有没有比较特别～"
+  }
+ ],
  "13913722697353002051": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeB8UOoAQpi",
@@ -1589,6 +1627,16 @@ window.LALA_POSTS = {
   }
  ],
  "16924871813805623339": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
+   "date": "2026-09-16",
+   "text": "嚴肅記下"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
+   "date": "2026-09-16",
+   "text": "碼住"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
    "date": "2026-09-18",
