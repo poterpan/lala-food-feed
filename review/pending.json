@@ -1,5 +1,21 @@
 [
  {
+  "key": "taiwan|奕順軒||羅東",
+  "query": "奕顺轩 羅東 宜蘭",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 5,
+  "by_author": true,
+  "candidate": {
+   "name": "奕順軒 羅東民權店",
+   "address": "265宜蘭縣羅東鎮賢文里民權路160號",
+   "cid": "11985476481880983213",
+   "place_id": "ChIJee-s4n3mZzQRrYZQxlv3VKY",
+   "maps": "https://maps.google.com/?cid=11985476481880983213"
+  }
+ },
+ {
   "key": "taiwan|小潘鳳梨酥||新店",
   "query": "小潘鳳梨酥 新店 景美",
   "reasons": [
@@ -46,22 +62,6 @@
    "cid": "15343153049001671197",
    "place_id": "ChIJMSELpY6pQjQRHToyFGjU7dQ",
    "maps": "https://maps.google.com/?cid=15343153049001671197"
-  }
- },
- {
-  "key": "taiwan|八寶冬粉||礁溪",
-  "query": "八寶冬粉 礁溪",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "玉仁八寶冬粉 2號店",
-   "address": "262宜蘭縣礁溪鄉德陽村中山路二段131號",
-   "cid": "13911594109295810633",
-   "place_id": "ChIJV_RVn4v7ZzQRSVj-tyLpD8E",
-   "maps": "https://maps.google.com/?cid=13911594109295810633"
   }
  },
  {
@@ -193,35 +193,19 @@
   }
  },
  {
-  "key": "taiwan|魏姐包心粉圓||礁溪",
-  "query": "魏姐包心粉圓 礁溪 羅東",
+  "key": "taiwan|皇家貴族派|竹林店|羅東",
+  "query": "皇家貴族派 竹林店 羅東 宜蘭",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "魏姐包心粉圓 羅東夜市民權店",
-   "address": "265宜蘭縣羅東鎮中山里民權路103號",
-   "cid": "17315998346097039482",
-   "place_id": "ChIJ_edeZwvnZzQRephdbsDITvA",
-   "maps": "https://maps.google.com/?cid=17315998346097039482"
-  }
- },
- {
-  "key": "taiwan|玉仁八寶冬粉||礁溪",
-  "query": "玉仁八寶冬粉 礁溪 羅東",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "玉仁八寶冬粉 1號店",
-   "address": "262宜蘭縣礁溪鄉六結村中山路一段326號",
-   "cid": "16576836939083144918",
-   "place_id": "ChIJ-8GeaBv7ZzQR1t6fRV7BDOY",
-   "maps": "https://maps.google.com/?cid=16576836939083144918"
+   "name": "皇家貴族派竹林店（現場繁忙時不接電話訂單，請直接來現場）",
+   "address": "265宜蘭縣羅東鎮竹林里復興路二段176號",
+   "cid": "15967430058392085349",
+   "place_id": "ChIJRdQ4FH7mZzQRZeNa_gm1l90",
+   "maps": "https://maps.google.com/?cid=15967430058392085349"
   }
  },
  {
@@ -257,35 +241,67 @@
   }
  },
  {
-  "key": "taiwan|正常湯包||宜蘭",
-  "query": "正常湯包 宜蘭 羅東",
+  "key": "taiwan|正常湯包||羅東",
+  "query": "正常湯包 羅東 夜市",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "正常鮮肉小籠湯包 羅東店",
-   "address": "265宜蘭縣羅東鎮成功里南門路7號",
-   "cid": "17903049052770887191",
-   "place_id": "ChIJz8owjnzmZzQRF2bNUkJodPg",
-   "maps": "https://maps.google.com/?cid=17903049052770887191"
+   "name": "嚐味鮮湯包-羅東夜市",
+   "address": "265宜蘭縣羅東鎮民權路1108號攤位",
+   "cid": "4510291668720941779",
+   "place_id": "ChIJE6Om8rbnZzQR0_qDS2DGlz4",
+   "maps": "https://maps.google.com/?cid=4510291668720941779"
   }
  },
  {
-  "key": "taiwan|貴族派|竹林店大同店公正店|宜蘭",
-  "query": "貴族派 竹林店、大同店、公正店 宜蘭 礁溪",
+  "key": "taiwan|林場蒜味肉羹||羅東",
+  "query": "林場蒜味肉羹 羅東 夜市",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "貴族派礁溪店",
-   "address": "262宜蘭縣礁溪鄉德陽村礁溪路五段19號",
-   "cid": "3945185071026514580",
-   "place_id": "ChIJT8bXfwD7ZzQRlKq1a-scwDY",
-   "maps": "https://maps.google.com/?cid=3945185071026514580"
+   "name": "林場肉羹",
+   "address": "265宜蘭縣羅東鎮信義里中正北路109號",
+   "cid": "12307795973350315904",
+   "place_id": "ChIJR41cctblZzQRgFeHbzoTzqo",
+   "maps": "https://maps.google.com/?cid=12307795973350315904"
+  }
+ },
+ {
+  "key": "taiwan|肉羹番||羅東",
+  "query": "肉羹番 羅東 夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "北門蒜味肉羹",
+   "address": "265宜蘭縣羅東鎮開明里中正路32號",
+   "cid": "5929800370789239171",
+   "place_id": "cid:5929800370789239171",
+   "maps": "https://maps.google.com/?cid=5929800370789239171"
+  }
+ },
+ {
+  "key": "taiwan|貴族派|竹林店|礁溪",
+  "query": "貴族派 竹林店 礁溪 羅東",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "皇家貴族派竹林店（現場繁忙時不接電話訂單，請直接來現場）",
+   "address": "265宜蘭縣羅東鎮竹林里復興路二段176號",
+   "cid": "15967430058392085349",
+   "place_id": "ChIJRdQ4FH7mZzQRZeNa_gm1l90",
+   "maps": "https://maps.google.com/?cid=15967430058392085349"
   }
  },
  {
@@ -321,8 +337,8 @@
   }
  },
  {
-  "key": "taiwan|王品豆花||宜蘭市",
-  "query": "王品豆花 宜蘭市 宜蘭火車站",
+  "key": "taiwan|王品豆花||宜蘭火車站",
+  "query": "王品豆花 宜蘭火車站",
   "reasons": [
    "not_food_type"
   ],
@@ -334,6 +350,70 @@
    "cid": "13433004733090635761",
    "place_id": "ChIJIwigwdrkZzQR8R8CNqKea7o",
    "maps": "https://maps.google.com/?cid=13433004733090635761"
+  }
+ },
+ {
+  "key": "taiwan|礁溪蔥油餅||宜蘭",
+  "query": "礁溪蔥油餅 宜蘭 宜興路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "第一站蔥油餅",
+   "address": "262宜兰县礁溪乡礁溪路六段和公園北路 T字路口 紅綠燈旁邊",
+   "cid": "3733461893032900369",
+   "place_id": "ChIJMVudmjn6ZzQREfeunM_rzzM",
+   "maps": "https://maps.google.com/?cid=3733461893032900369"
+  }
+ },
+ {
+  "key": "taiwan|東門橋下蔥油餅||宜蘭",
+  "query": "東門橋下蔥油餅 宜蘭 東門橋",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "彭記蔥油餅",
+   "address": "260宜蘭縣宜蘭市聖後街",
+   "cid": "11977497838383165327",
+   "place_id": "ChIJPyoewN3kZzQRj2_WEtOeOKY",
+   "maps": "https://maps.google.com/?cid=11977497838383165327"
+  }
+ },
+ {
+  "key": "taiwan|千金蔥油餅||宜蘭",
+  "query": "千金蔥油餅 宜蘭 泰山路",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "千金蔥油餅",
+   "address": "260宜蘭縣宜蘭市民權路二段酒廠側門旁",
+   "cid": "16629631403568366993",
+   "place_id": "ChIJY-tA_dzkZzQRkYVfa6dRyOY",
+   "maps": "https://maps.google.com/?cid=16629631403568366993"
+  }
+ },
+ {
+  "key": "taiwan|幕鈺華蔥油餅||羅東",
+  "query": "幕鈺華蔥油餅 羅東 站前路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "金珠蔥油餅-羅東店",
+   "address": "265宜蘭縣羅東鎮漢民里中山路四段83號",
+   "cid": "4699972928414904288",
+   "place_id": "ChIJfVHRN4bmZzQR4G8fFHqoOUE",
+   "maps": "https://maps.google.com/?cid=4699972928414904288"
   }
  },
  {

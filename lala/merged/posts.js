@@ -416,6 +416,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgLIoU2AXVm",
    "date": "2026-11-25",
    "text": "吃过哈哈哈"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgU_Z6hoCq2",
+   "date": "2026-11-29",
+   "text": "我感觉池音麒麟都做的还不错"
   }
  ],
  "10460725085699448610": [
@@ -445,6 +450,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgLFxD4gd-R",
    "date": "2026-11-25",
    "text": "竣师傅\nCurry Lab. Tokyo 大安店\n池音 雞白湯ラーメン"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgU_Z6hoCq2",
+   "date": "2026-11-29",
+   "text": "我感觉池音麒麟都做的还不错"
   }
  ],
  "13036630902482771915": [
@@ -766,16 +776,26 @@ window.LALA_POSTS = {
    "text": "https://www.threads.com/share/BBlCqMJ2nG\n这家是我最喜欢的~\nCurry Lab. Tokyo 大安店\n可以试看看，老板兄妹人很好）"
   }
  ],
- "11985476481880983213": [
+ "11202105771563939112": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgU4mCMIH9Z",
-   "date": "2026-11-29",
-   "text": "奕顺轩现做的面包真的很好吃，难怪那么多人"
+   "url": "https://www.threads.com/@zeke_6973/post/DgCn824oJiJ",
+   "date": "2026-11-22",
+   "text": "这个冰火汤圆真的超级好吃呀！！\n第一次吃到这种搭配，一点也不甜腻\n吃完汤圆的冰还可以加柠檬汁和桂花蜜\n变成酸酸甜甜的冰"
   },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
+   "url": "https://www.threads.com/@zeke_6973/post/DgCom51IIbP",
+   "date": "2026-11-22",
+   "text": "御品园～"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgF-nb3AUdD",
+   "date": "2026-11-23",
+   "text": "御品元"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgVOlyygfyi",
    "date": "2026-11-29",
-   "text": "1️⃣贵族派鸡排真蛮好吃的\n裹粉很轻薄的一家店\n点好多才325块\n2️⃣这个真的好吃\n古早味，简单的美味\n3️⃣一串心\n宜兰专属，不多说了\n可以买一个尝尝，类似豆皮寿司\n4️⃣5️⃣奕顺轩\n菠萝面包好吃的要死\n很劲道很酥皮，大菠萝有内馅\n这个卷也还可以\n但是没有好吃到翻山过海来吃的程度\n就是可以想象到的味道\n6️⃣这个三星葱猪肉串很好吃啊\n但是不知道是不是那个摊主不会烤\n全都烤的黑黑的\n但是烤焦了也很好吃\n你们找一家看起来比较专业的老板吃\n我觉得三星葱类的应该都好吃\n这个葱香香的没有很重的葱味\n7️⃣心心念念的烤玉米美味的\n对你们可能有一点点咸了\n但是还不错的\n8️⃣这个柠檬味的烧仙草第一次吃\n就是68块钱价格责任内做的最好的了\n还不错对得起价格"
+   "text": "御品元"
   }
  ],
  "9042420724587109494": [
@@ -810,23 +830,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgC-wKkIP_y",
    "date": "2026-11-22",
    "text": "哈哈哈对好好吃"
-  }
- ],
- "11202105771563939112": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgCn824oJiJ",
-   "date": "2026-11-22",
-   "text": "这个冰火汤圆真的超级好吃呀！！\n第一次吃到这种搭配，一点也不甜腻\n吃完汤圆的冰还可以加柠檬汁和桂花蜜\n变成酸酸甜甜的冰"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgCom51IIbP",
-   "date": "2026-11-22",
-   "text": "御品园～"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgF-nb3AUdD",
-   "date": "2026-11-23",
-   "text": "御品元"
   }
  ],
  "11545651800171637844": [
@@ -873,6 +876,23 @@ window.LALA_POSTS = {
    "text": "这个我觉得真的是我吃的最喜欢的"
   }
  ],
+ "12923090827669382434": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgSMIlhk6Ka",
+   "date": "2026-11-28",
+   "text": "笑死，乌弄比较小众吧！"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgSVNr5k68d",
+   "date": "2026-11-28",
+   "text": "乌弄、迷客夏、得正"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgSY79sk49f",
+   "date": "2026-11-28",
+   "text": "乌弄菊花茶加椰果一分糖微冰\n我的白月光\n后天一到12月就要下架了\n想喝还没喝的抓紧时间"
+  }
+ ],
  "15167923438729704615": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DdtJj65oKza",
@@ -895,7 +915,7 @@ window.LALA_POSTS = {
    "text": "超好笑，我是不是又吃错店了\n这貌似不是三重的五灯奖，吃成连锁五灯奖了\n上次吃金峰卤肉饭吃成西门金峰卤肉饭\n（叠甲：没有说这些店不好吃的意思）"
   }
  ],
- "12133919174880601226": [
+ "15156500421485843641": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgU2uxVoAwm",
    "date": "2026-11-29",
@@ -922,6 +942,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgLICOmgZ97",
    "date": "2026-11-25",
    "text": "金孫韓廚 義大利麵 (中山店)\n这个还可以，但是cp值不高，漂亮饭\n晴天去很漂亮，拍拍照"
+  }
+ ],
+ "17784600101090889227": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPqPv1oP2k",
+   "date": "2026-11-27",
+   "text": "今天下课来新店简单吃点"
   }
  ],
  "7658981771169583428": [
@@ -1037,13 +1064,6 @@ window.LALA_POSTS = {
    "text": "哇塞，那我回去也要吃！"
   }
  ],
- "17784600101090889227": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPqPv1oP2k",
-   "date": "2026-11-27",
-   "text": "今天下课来新店简单吃点"
-  }
- ],
  "1048405376045569528": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DegvUVtgbZy",
@@ -1133,6 +1153,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfeZZQHINcw",
    "date": "2026-11-08",
    "text": "来打卡观光客店～\n水果和炼乳和刨冰很般配\n但是水果没有特别好吃（除了香蕉）\n台北好像没有这种类型的冰\n来吃个新鲜感啦哈哈哈"
+  }
+ ],
+ "12160201787538686452": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUt84UoAez",
+   "date": "2026-11-29",
+   "text": "羅東这个红豆汤圆真的很好吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
+   "date": "2026-11-29",
+   "text": "1️⃣贵族派鸡排真蛮好吃的\n裹粉很轻薄的一家店\n点好多才325块\n2️⃣这个真的好吃\n古早味，简单的美味\n3️⃣一串心\n宜兰专属，不多说了\n可以买一个尝尝，类似豆皮寿司\n4️⃣5️⃣奕顺轩\n菠萝面包好吃的要死\n很劲道很酥皮，大菠萝有内馅\n这个卷也还可以\n但是没有好吃到翻山过海来吃的程度\n就是可以想象到的味道\n6️⃣这个三星葱猪肉串很好吃啊\n但是不知道是不是那个摊主不会烤\n全都烤的黑黑的\n但是烤焦了也很好吃\n你们找一家看起来比较专业的老板吃\n我觉得三星葱类的应该都好吃\n这个葱香香的没有很重的葱味\n7️⃣心心念念的烤玉米美味的\n对你们可能有一点点咸了\n但是还不错的\n8️⃣这个柠檬味的烧仙草第一次吃\n就是68块钱价格责任内做的最好的了\n还不错对得起价格"
   }
  ],
  "11643719049567786305": [
@@ -1234,23 +1266,18 @@ window.LALA_POSTS = {
    "text": "其实是去喝我的爱店乌弄，顺路买的"
   }
  ],
+ "16576836939083144918": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
+   "date": "2026-11-29",
+   "text": "笑死，我看别人点的模仿的，肉羹的还不错"
+  }
+ ],
  "17547649838957110203": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/De_vhjiAVUA",
    "date": "2026-10-27",
    "text": "老饕是什么意思？"
-  }
- ],
- "12160201787538686452": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUt84UoAez",
-   "date": "2026-11-29",
-   "text": "羅東这个红豆汤圆真的很好吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
-   "date": "2026-11-29",
-   "text": "1️⃣贵族派鸡排真蛮好吃的\n裹粉很轻薄的一家店\n点好多才325块\n2️⃣这个真的好吃\n古早味，简单的美味\n3️⃣一串心\n宜兰专属，不多说了\n可以买一个尝尝，类似豆皮寿司\n4️⃣5️⃣奕顺轩\n菠萝面包好吃的要死\n很劲道很酥皮，大菠萝有内馅\n这个卷也还可以\n但是没有好吃到翻山过海来吃的程度\n就是可以想象到的味道\n6️⃣这个三星葱猪肉串很好吃啊\n但是不知道是不是那个摊主不会烤\n全都烤的黑黑的\n但是烤焦了也很好吃\n你们找一家看起来比较专业的老板吃\n我觉得三星葱类的应该都好吃\n这个葱香香的没有很重的葱味\n7️⃣心心念念的烤玉米美味的\n对你们可能有一点点咸了\n但是还不错的\n8️⃣这个柠檬味的烧仙草第一次吃\n就是68块钱价格责任内做的最好的了\n还不错对得起价格"
   }
  ],
  "10554950736262836907": [
@@ -1547,18 +1574,6 @@ window.LALA_POSTS = {
    "text": "完全正确"
   }
  ],
- "12923090827669382434": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgSMIlhk6Ka",
-   "date": "2026-11-28",
-   "text": "笑死，乌弄比较小众吧！"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgSVNr5k68d",
-   "date": "2026-11-28",
-   "text": "乌弄、迷客夏、得正"
-  }
- ],
  "13565338943483935584": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgLv78UAWTk",
@@ -1626,6 +1641,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgMJvPCoFsz",
    "date": "2026-11-26",
    "text": "鈞拉麵\n這里恬冰菓室\n拾梯甜日式舒芙蕾\n这几家有人推，我还没吃过"
+  }
+ ],
+ "1202090940914747063": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUPk99oI4C",
+   "date": "2026-11-29",
+   "text": "蒸香小籠湯包"
   }
  ],
  "16990795618530835403": [
