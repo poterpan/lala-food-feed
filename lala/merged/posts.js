@@ -1568,6 +1568,13 @@ window.LALA_POSTS = {
    "text": "笑死，马上去吃了"
   }
  ],
+ "14973782733119474079": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgRSHN1kwyW",
+   "date": "2026-11-28",
+   "text": "这句话成功让我笔记了"
+  }
+ ],
  "12923090827669382434": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgSMIlhk6Ka",
