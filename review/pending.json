@@ -16,6 +16,22 @@
   }
  },
  {
+  "key": "taiwan|公館雪腐冰||公館",
+  "query": "公館雪腐冰 公館",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "Mr. 雪腐 公館店",
+   "address": "100臺北市中正區文盛里羅斯福路三段244巷21號",
+   "cid": "1048405376045569528",
+   "place_id": "ChIJm6NFboypQjQR-FXOgyKvjA4",
+   "maps": "https://maps.google.com/?cid=1048405376045569528"
+  }
+ },
+ {
   "key": "taiwan|烏弄||新店",
   "query": "乌弄 新店",
   "reasons": [
@@ -45,6 +61,38 @@
    "cid": "16576836939083144918",
    "place_id": "ChIJ-8GeaBv7ZzQR1t6fRV7BDOY",
    "maps": "https://maps.google.com/?cid=16576836939083144918"
+  }
+ },
+ {
+  "key": "taiwan|鼎泰豐|a13店|市政府",
+  "query": "鼎泰丰 A13店 市政府",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "鼎泰豐 A13店",
+   "address": "110臺北市信義區西村里松仁路58號1F",
+   "cid": "7294456140752511044",
+   "place_id": "ChIJwQWwVe6rQjQRRGA4WzYdO2U",
+   "maps": "https://maps.google.com/?cid=7294456140752511044"
+  }
+ },
+ {
+  "key": "overseas|壽司郎||廈門",
+  "query": "壽司郎",
+  "reasons": [
+   "amap_not_one_chain"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "寿司郎(SM厦门店)",
+   "address": "福建省厦门市湖里区湖里区筼筜街道嘉禾路468号、仙岳路1351号SM生活广场一期5层574商铺",
+   "cid": null,
+   "place_id": "amap:B0K2HOLIYK",
+   "maps": "https://uri.amap.com/poidetail?poiid=B0K2HOLIYK&src=lala-food-feed"
   }
  },
  {
@@ -318,6 +366,38 @@
    "cid": "17399598024345314420",
    "place_id": "ChIJ0zRMV4PkZzQRdOSwUzfKd_E",
    "maps": "https://maps.google.com/?cid=17399598024345314420"
+  }
+ },
+ {
+  "key": "taiwan|五燈獎||市政府",
+  "query": "五燈獎 市政府 基隆",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "五燈獎豬腳飯",
+   "address": "241新北市三重區正德里正義北路38號",
+   "cid": "7390618790061298717",
+   "place_id": "cid:7390618790061298717",
+   "maps": "https://maps.google.com/?cid=7390618790061298717"
+  }
+ },
+ {
+  "key": "taiwan|店小二||永康街",
+  "query": "店小二 永康街",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "店小二魯肉飯",
+   "address": "No. 27, No. 27號大同北路重新里三重區新北市241",
+   "cid": "15338468298515431934",
+   "place_id": "ChIJD2RRah-pQjQR_kGam6Yv3dQ",
+   "maps": "https://maps.google.com/?cid=15338468298515431934"
   }
  }
 ]

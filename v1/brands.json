@@ -2,17 +2,17 @@
  {
   "brand": "麥當勞",
   "names_in_threads": {
-   "麥當勞": 58,
-   "麦当劳": 13
+   "麥當勞": 62,
+   "麦当劳": 14
   },
   "stance": {
    "author:recommend": 8,
-   "other_user:question": 7,
-   "other_user:mention": 17,
+   "other_user:question": 8,
+   "other_user:mention": 18,
    "other_user:recommend": 18,
-   "author:mention": 14,
+   "author:mention": 16,
    "other_user:negative": 6,
-   "author:mixed": 1
+   "author:mixed": 2
   },
   "experience": "visited",
   "author_recommends": true,
@@ -33,6 +33,11 @@
     "n": 2
    },
    {
+    "name": "汉堡",
+    "opinion": "recommend",
+    "n": 2
+   },
+   {
     "name": "無敵滿福雙層豬肉夾薯餅",
     "opinion": "recommend",
     "n": 1
@@ -48,7 +53,7 @@
     "n": 1
    },
    {
-    "name": "汉堡",
+    "name": "早餐無敵滿福雙層豬肉加蛋堡夾薯餅",
     "opinion": "recommend",
     "n": 1
    },
@@ -61,20 +66,16 @@
     "name": "無敵滿福雙層豬肉堡加蛋",
     "opinion": "mention",
     "n": 1
-   },
-   {
-    "name": "四件套",
-    "opinion": "mention",
-    "n": 1
    }
   ],
   "comment": "連麥當勞都這麼好吃",
   "saved_branch_cids": [],
   "first_seen": "2026-09-17T11:14:49Z",
-  "last_seen": "2026-11-27T17:31:58Z",
-  "mentions": 71,
+  "last_seen": "2026-11-30T14:00:26Z",
+  "mentions": 76,
   "sources": [
    "https://www.threads.com/@0626.hao/post/DdZBJedD1kS",
+   "https://www.threads.com/@bpxmhdr.zip/post/DgXPdvNFB4m",
    "https://www.threads.com/@cat.cat.cat.030/post/DdwhvIdiV3m",
    "https://www.threads.com/@chen_012005/post/DfqgAK_E8zf",
    "https://www.threads.com/@coconut.yen/post/DfgtKwumezA",
@@ -99,6 +100,7 @@
    "https://www.threads.com/@louiswu0708/post/DgMCSsegRdz",
    "https://www.threads.com/@lyr._.ouo/post/DgMCP99k1hB",
    "https://www.threads.com/@ma3mamama4ma3/post/DfYsLlyo_PW",
+   "https://www.threads.com/@momo.meme0118/post/DgXDPhDgbC-",
    "https://www.threads.com/@mooqi_is_good/post/DgMHUW4E8uJ",
    "https://www.threads.com/@ncclhehe/post/Ddaan0NGeGL",
    "https://www.threads.com/@ordinarypeople_777/post/DdZEj5Rksnj",
@@ -142,9 +144,119 @@
    "https://www.threads.com/@zeke_6973/post/DgL_2QeIFA4",
    "https://www.threads.com/@zeke_6973/post/DgL_9S5oA_S",
    "https://www.threads.com/@zeke_6973/post/DgLy2PSgQ6_",
+   "https://www.threads.com/@zeke_6973/post/DgXC4CuIMA8",
+   "https://www.threads.com/@zeke_6973/post/DgXDO97IF7A",
+   "https://www.threads.com/@zeke_6973/post/DgXkdcMINp2",
    "https://www.threads.com/@zhykk_54106/post/DgNlLQ2I0Xz",
    "https://www.threads.com/@zmc20022001/post/Deg8Lt1FKcD",
    "https://www.threads.com/@zxc001124/post/Df6KBcmozU0"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
+  "brand": "迷客夏",
+  "names_in_threads": {
+   "迷客夏": 32
+  },
+  "stance": {
+   "author:recommend": 12,
+   "other_user:recommend": 10,
+   "other_user:negative": 1,
+   "other_user:mixed": 2,
+   "author:mention": 4,
+   "other_user:mention": 2,
+   "other_user:question": 1
+  },
+  "experience": "visited",
+  "author_recommends": true,
+  "items": [
+   "芋头鲜奶",
+   "仙草鲜奶",
+   "甘蔗类",
+   "芋头",
+   "嫩仙草冻奶",
+   "鲜奶系列",
+   "嫩仙草冻鲜奶"
+  ],
+  "dishes": [
+   {
+    "name": "仙草鲜奶",
+    "opinion": "recommend",
+    "n": 3
+   },
+   {
+    "name": "芋头",
+    "opinion": "recommend",
+    "n": 3
+   },
+   {
+    "name": "芋头鲜奶",
+    "opinion": "recommend",
+    "n": 2
+   },
+   {
+    "name": "鲜奶系列",
+    "opinion": "recommend",
+    "n": 2
+   },
+   {
+    "name": "甘蔗类",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "嫩仙草冻奶",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "嫩仙草冻鲜奶",
+    "opinion": "recommend",
+    "n": 1
+   }
+  ],
+  "comment": "这个更好喝，迷客夏这杯一生推",
+  "saved_branch_cids": [
+   "10125488561352514194",
+   "1478576240692833592"
+  ],
+  "first_seen": "2026-10-22T10:31:32Z",
+  "last_seen": "2026-11-30T14:04:35Z",
+  "mentions": 32,
+  "sources": [
+   "https://www.threads.com/@11sxh_st.16/post/DfSYP6pGMv2",
+   "https://www.threads.com/@ch9r1i6/post/DgKHeqwEyyt",
+   "https://www.threads.com/@ffff_owo/post/DgQSMOXE9Dv",
+   "https://www.threads.com/@herry_0814/post/DfSbtIEk9yH",
+   "https://www.threads.com/@hongming1219/post/DgQRbjxkpCd",
+   "https://www.threads.com/@jie077_/post/DfTGoyAD5_n",
+   "https://www.threads.com/@lesyeuxdeshisa/post/DgKSHTtOySm",
+   "https://www.threads.com/@lyr_chz__/post/DfTPIirjzNb",
+   "https://www.threads.com/@minato.520_/post/DfO-AEcGY2d",
+   "https://www.threads.com/@rainfox2k3/post/DfSJhRBia-H",
+   "https://www.threads.com/@sx.res/post/DfUXqMdGZxn",
+   "https://www.threads.com/@tanutanu0925/post/DfU1plIkwgB",
+   "https://www.threads.com/@tearch.tw/post/DgJZA8eErZ_",
+   "https://www.threads.com/@weendy5300/post/DgIfMpgmVJJ",
+   "https://www.threads.com/@wwynhennn/post/DgLRXUQEwIj",
+   "https://www.threads.com/@yyyyy._.0322/post/DgRBmEQGvOa",
+   "https://www.threads.com/@zeke_6973/post/DeyxjSZgeo2",
+   "https://www.threads.com/@zeke_6973/post/DfCFVMloJyS",
+   "https://www.threads.com/@zeke_6973/post/DfSIKJagVos",
+   "https://www.threads.com/@zeke_6973/post/DfSYZjsAcoI",
+   "https://www.threads.com/@zeke_6973/post/DfU18SiAV4b",
+   "https://www.threads.com/@zeke_6973/post/DgFfrKhIN4l",
+   "https://www.threads.com/@zeke_6973/post/DgFqo0RoO4-",
+   "https://www.threads.com/@zeke_6973/post/DgH3ExRIP-3",
+   "https://www.threads.com/@zeke_6973/post/DgH50nUoIm2",
+   "https://www.threads.com/@zeke_6973/post/DgHyS_poBzs",
+   "https://www.threads.com/@zeke_6973/post/DgMHZqpIP-i",
+   "https://www.threads.com/@zeke_6973/post/DgQQ5b1k5vE",
+   "https://www.threads.com/@zeke_6973/post/DgQSEZok2ES",
+   "https://www.threads.com/@zeke_6973/post/DgQSXGXE5zG",
+   "https://www.threads.com/@zeke_6973/post/DgRbKhJkzQR",
+   "https://www.threads.com/@zeke_6973/post/DgXk737IF-X"
   ],
   "branch_count": null,
   "branches": []
@@ -227,112 +339,6 @@
    "https://www.threads.com/@zeke_6973/post/DgLF4G8AZcK",
    "https://www.threads.com/@zeke_6973/post/DgSjNQlk726",
    "https://www.threads.com/@zeke_6973/post/DgSjWJgk_vC"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
-  "brand": "迷客夏",
-  "names_in_threads": {
-   "迷客夏": 31
-  },
-  "stance": {
-   "author:recommend": 11,
-   "other_user:recommend": 10,
-   "other_user:negative": 1,
-   "other_user:mixed": 2,
-   "author:mention": 4,
-   "other_user:mention": 2,
-   "other_user:question": 1
-  },
-  "experience": "visited",
-  "author_recommends": true,
-  "items": [
-   "芋头鲜奶",
-   "仙草鲜奶",
-   "甘蔗类",
-   "芋头",
-   "嫩仙草冻奶",
-   "鲜奶系列",
-   "嫩仙草冻鲜奶"
-  ],
-  "dishes": [
-   {
-    "name": "仙草鲜奶",
-    "opinion": "recommend",
-    "n": 3
-   },
-   {
-    "name": "芋头",
-    "opinion": "recommend",
-    "n": 3
-   },
-   {
-    "name": "芋头鲜奶",
-    "opinion": "recommend",
-    "n": 2
-   },
-   {
-    "name": "鲜奶系列",
-    "opinion": "recommend",
-    "n": 2
-   },
-   {
-    "name": "甘蔗类",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "嫩仙草冻奶",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "嫩仙草冻鲜奶",
-    "opinion": "recommend",
-    "n": 1
-   }
-  ],
-  "comment": "这个更好喝，迷客夏这杯一生推",
-  "saved_branch_cids": [
-   "10125488561352514194",
-   "1478576240692833592"
-  ],
-  "first_seen": "2026-10-22T10:31:32Z",
-  "last_seen": "2026-11-28T04:43:46Z",
-  "mentions": 31,
-  "sources": [
-   "https://www.threads.com/@11sxh_st.16/post/DfSYP6pGMv2",
-   "https://www.threads.com/@ch9r1i6/post/DgKHeqwEyyt",
-   "https://www.threads.com/@ffff_owo/post/DgQSMOXE9Dv",
-   "https://www.threads.com/@herry_0814/post/DfSbtIEk9yH",
-   "https://www.threads.com/@hongming1219/post/DgQRbjxkpCd",
-   "https://www.threads.com/@jie077_/post/DfTGoyAD5_n",
-   "https://www.threads.com/@lesyeuxdeshisa/post/DgKSHTtOySm",
-   "https://www.threads.com/@lyr_chz__/post/DfTPIirjzNb",
-   "https://www.threads.com/@minato.520_/post/DfO-AEcGY2d",
-   "https://www.threads.com/@rainfox2k3/post/DfSJhRBia-H",
-   "https://www.threads.com/@sx.res/post/DfUXqMdGZxn",
-   "https://www.threads.com/@tanutanu0925/post/DfU1plIkwgB",
-   "https://www.threads.com/@tearch.tw/post/DgJZA8eErZ_",
-   "https://www.threads.com/@weendy5300/post/DgIfMpgmVJJ",
-   "https://www.threads.com/@wwynhennn/post/DgLRXUQEwIj",
-   "https://www.threads.com/@yyyyy._.0322/post/DgRBmEQGvOa",
-   "https://www.threads.com/@zeke_6973/post/DeyxjSZgeo2",
-   "https://www.threads.com/@zeke_6973/post/DfCFVMloJyS",
-   "https://www.threads.com/@zeke_6973/post/DfSIKJagVos",
-   "https://www.threads.com/@zeke_6973/post/DfSYZjsAcoI",
-   "https://www.threads.com/@zeke_6973/post/DfU18SiAV4b",
-   "https://www.threads.com/@zeke_6973/post/DgFfrKhIN4l",
-   "https://www.threads.com/@zeke_6973/post/DgFqo0RoO4-",
-   "https://www.threads.com/@zeke_6973/post/DgH3ExRIP-3",
-   "https://www.threads.com/@zeke_6973/post/DgH50nUoIm2",
-   "https://www.threads.com/@zeke_6973/post/DgHyS_poBzs",
-   "https://www.threads.com/@zeke_6973/post/DgMHZqpIP-i",
-   "https://www.threads.com/@zeke_6973/post/DgQQ5b1k5vE",
-   "https://www.threads.com/@zeke_6973/post/DgQSEZok2ES",
-   "https://www.threads.com/@zeke_6973/post/DgQSXGXE5zG",
-   "https://www.threads.com/@zeke_6973/post/DgRbKhJkzQR"
   ],
   "branch_count": null,
   "branches": []
@@ -497,6 +503,83 @@
   "branches": []
  },
  {
+  "brand": "摩斯",
+  "names_in_threads": {
+   "摩斯漢堡": 10,
+   "摩斯": 9,
+   "摩斯汉堡": 2
+  },
+  "stance": {
+   "other_user:recommend": 12,
+   "author:recommend": 1,
+   "author:negative": 3,
+   "other_user:negative": 2,
+   "other_user:question": 1,
+   "author:question": 1,
+   "author:mention": 1
+  },
+  "experience": "visited",
+  "author_recommends": false,
+  "items": [
+   "红茶",
+   "鸡块",
+   "米汉堡",
+   "汉堡"
+  ],
+  "dishes": [
+   {
+    "name": "红茶",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "鸡块",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "汉堡",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "米汉堡",
+    "opinion": "negative",
+    "n": 1
+   }
+  ],
+  "comment": "这个我吃过，好吃",
+  "saved_branch_cids": [],
+  "first_seen": "2026-09-17T13:40:04Z",
+  "last_seen": "2026-11-30T09:10:10Z",
+  "mentions": 21,
+  "sources": [
+   "https://www.threads.com/@0626.hao/post/DdZBJedD1kS",
+   "https://www.threads.com/@4greent______loopeeheilan/post/Degi582IBQR",
+   "https://www.threads.com/@9ball_movie/post/DgK2c19EpPY",
+   "https://www.threads.com/@bingbingder487/post/Deg9VPsnZlG",
+   "https://www.threads.com/@bobson.lee.666/post/Dej47ZNj8x_",
+   "https://www.threads.com/@dabaisha0811/post/DdaO91bkg17",
+   "https://www.threads.com/@gfbnades/post/DegbvgOiW4s",
+   "https://www.threads.com/@momo.meme0118/post/DgXDPhDgbC-",
+   "https://www.threads.com/@mrlucas1220/post/DegdHoTIGMW",
+   "https://www.threads.com/@peimiao0510/post/DegtBflH5HC",
+   "https://www.threads.com/@respectme01/post/DdY_TlmkgNk",
+   "https://www.threads.com/@sunny032990/post/DdaXxPUD1dP",
+   "https://www.threads.com/@xavier_ofter/post/DdZICy8k-iF",
+   "https://www.threads.com/@xavier_ofter/post/DdZJSIDk7Ew",
+   "https://www.threads.com/@zeke_6973/post/DdY_cuFAZ_E",
+   "https://www.threads.com/@zeke_6973/post/DdZIltHAclC",
+   "https://www.threads.com/@zeke_6973/post/DdZJaylAVL3",
+   "https://www.threads.com/@zeke_6973/post/DdaX3ojAYHa",
+   "https://www.threads.com/@zeke_6973/post/DegadBxIPwF",
+   "https://www.threads.com/@zeke_6973/post/DegfnRooIXc",
+   "https://www.threads.com/@zmc20022001/post/Deg8OvJlB8i"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "甘蔗妈妈",
   "names_in_threads": {
    "甘蔗妈妈": 11,
@@ -566,81 +649,6 @@
    "https://www.threads.com/@zeke_6973/post/DgQSVdCE58l",
    "https://www.threads.com/@zeke_6973/post/DgQS_RTEy0A",
    "https://www.threads.com/@zeke_6973/post/DgRSN2nk0H-"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
-  "brand": "摩斯",
-  "names_in_threads": {
-   "摩斯漢堡": 10,
-   "摩斯": 8,
-   "摩斯汉堡": 2
-  },
-  "stance": {
-   "other_user:recommend": 12,
-   "author:recommend": 1,
-   "author:negative": 3,
-   "other_user:negative": 2,
-   "author:question": 1,
-   "author:mention": 1
-  },
-  "experience": "visited",
-  "author_recommends": false,
-  "items": [
-   "红茶",
-   "鸡块",
-   "米汉堡",
-   "汉堡"
-  ],
-  "dishes": [
-   {
-    "name": "红茶",
-    "opinion": "mention",
-    "n": 1
-   },
-   {
-    "name": "鸡块",
-    "opinion": "mention",
-    "n": 1
-   },
-   {
-    "name": "汉堡",
-    "opinion": "mention",
-    "n": 1
-   },
-   {
-    "name": "米汉堡",
-    "opinion": "negative",
-    "n": 1
-   }
-  ],
-  "comment": "这个我吃过，好吃",
-  "saved_branch_cids": [],
-  "first_seen": "2026-09-17T13:40:04Z",
-  "last_seen": "2026-11-25T15:27:31Z",
-  "mentions": 20,
-  "sources": [
-   "https://www.threads.com/@0626.hao/post/DdZBJedD1kS",
-   "https://www.threads.com/@4greent______loopeeheilan/post/Degi582IBQR",
-   "https://www.threads.com/@9ball_movie/post/DgK2c19EpPY",
-   "https://www.threads.com/@bingbingder487/post/Deg9VPsnZlG",
-   "https://www.threads.com/@bobson.lee.666/post/Dej47ZNj8x_",
-   "https://www.threads.com/@dabaisha0811/post/DdaO91bkg17",
-   "https://www.threads.com/@gfbnades/post/DegbvgOiW4s",
-   "https://www.threads.com/@mrlucas1220/post/DegdHoTIGMW",
-   "https://www.threads.com/@peimiao0510/post/DegtBflH5HC",
-   "https://www.threads.com/@respectme01/post/DdY_TlmkgNk",
-   "https://www.threads.com/@sunny032990/post/DdaXxPUD1dP",
-   "https://www.threads.com/@xavier_ofter/post/DdZICy8k-iF",
-   "https://www.threads.com/@xavier_ofter/post/DdZJSIDk7Ew",
-   "https://www.threads.com/@zeke_6973/post/DdY_cuFAZ_E",
-   "https://www.threads.com/@zeke_6973/post/DdZIltHAclC",
-   "https://www.threads.com/@zeke_6973/post/DdZJaylAVL3",
-   "https://www.threads.com/@zeke_6973/post/DdaX3ojAYHa",
-   "https://www.threads.com/@zeke_6973/post/DegadBxIPwF",
-   "https://www.threads.com/@zeke_6973/post/DegfnRooIXc",
-   "https://www.threads.com/@zmc20022001/post/Deg8OvJlB8i"
   ],
   "branch_count": null,
   "branches": []
@@ -1022,6 +1030,57 @@
   "branches": []
  },
  {
+  "brand": "壽司郎",
+  "names_in_threads": {
+   "寿司郎": 8,
+   "壽司郎": 3
+  },
+  "stance": {
+   "other_user:question": 5,
+   "author:mention": 3,
+   "other_user:recommend": 2,
+   "author:recommend": 1
+  },
+  "experience": "visited",
+  "author_recommends": true,
+  "items": [
+   "蟹柳",
+   "炸虾"
+  ],
+  "dishes": [
+   {
+    "name": "蟹柳",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "炸虾",
+    "opinion": "mention",
+    "n": 1
+   }
+  ],
+  "comment": "每周末都要去吃寿司郎",
+  "saved_branch_cids": [],
+  "first_seen": "2026-10-21T12:13:19Z",
+  "last_seen": "2026-11-30T09:24:02Z",
+  "mentions": 11,
+  "sources": [
+   "https://www.threads.com/@an3xu_n/post/De_hJ1wm1B3",
+   "https://www.threads.com/@decembery118_/post/DewYZ5fEkaK",
+   "https://www.threads.com/@june10.10/post/Df9URM8o5_m",
+   "https://www.threads.com/@kath_2re_c0lddd/post/De9IDIaE3vq",
+   "https://www.threads.com/@leto.bao/post/DfuUXMfk1qH",
+   "https://www.threads.com/@treeholeforwho/post/DgXE1CWGM3g",
+   "https://www.threads.com/@zeke_6973/post/De06T5uIOg5",
+   "https://www.threads.com/@zeke_6973/post/De3hYFPoDPa",
+   "https://www.threads.com/@zeke_6973/post/DfW_u23ATb1",
+   "https://www.threads.com/@zeke_6973/post/DfXDBr1gVCv",
+   "https://www.threads.com/@ztsc09187575970/post/DfXCwg8AYoH"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "錢都",
   "names_in_threads": {
    "錢都": 10,
@@ -1115,56 +1174,6 @@
    "https://www.threads.com/@zeke_6973/post/DgSkLCnkwtM"
   ],
   "branch_count": 23,
-  "branches": []
- },
- {
-  "brand": "壽司郎",
-  "names_in_threads": {
-   "寿司郎": 8,
-   "壽司郎": 2
-  },
-  "stance": {
-   "other_user:question": 4,
-   "author:mention": 3,
-   "other_user:recommend": 2,
-   "author:recommend": 1
-  },
-  "experience": "visited",
-  "author_recommends": true,
-  "items": [
-   "蟹柳",
-   "炸虾"
-  ],
-  "dishes": [
-   {
-    "name": "蟹柳",
-    "opinion": "mention",
-    "n": 1
-   },
-   {
-    "name": "炸虾",
-    "opinion": "mention",
-    "n": 1
-   }
-  ],
-  "comment": "每周末都要去吃寿司郎",
-  "saved_branch_cids": [],
-  "first_seen": "2026-10-21T12:13:19Z",
-  "last_seen": "2026-11-20T09:18:42Z",
-  "mentions": 10,
-  "sources": [
-   "https://www.threads.com/@an3xu_n/post/De_hJ1wm1B3",
-   "https://www.threads.com/@decembery118_/post/DewYZ5fEkaK",
-   "https://www.threads.com/@june10.10/post/Df9URM8o5_m",
-   "https://www.threads.com/@kath_2re_c0lddd/post/De9IDIaE3vq",
-   "https://www.threads.com/@leto.bao/post/DfuUXMfk1qH",
-   "https://www.threads.com/@zeke_6973/post/De06T5uIOg5",
-   "https://www.threads.com/@zeke_6973/post/De3hYFPoDPa",
-   "https://www.threads.com/@zeke_6973/post/DfW_u23ATb1",
-   "https://www.threads.com/@zeke_6973/post/DfXDBr1gVCv",
-   "https://www.threads.com/@ztsc09187575970/post/DfXCwg8AYoH"
-  ],
-  "branch_count": null,
   "branches": []
  },
  {
@@ -1932,6 +1941,45 @@
   "branches": []
  },
  {
+  "brand": "五燈獎",
+  "names_in_threads": {
+   "五燈獎": 5
+  },
+  "stance": {
+   "other_user:question": 2,
+   "author:mention": 2,
+   "author:question": 1
+  },
+  "experience": "visited",
+  "author_recommends": false,
+  "items": [
+   "猪脚饭"
+  ],
+  "dishes": [
+   {
+    "name": "猪脚饭",
+    "opinion": "mention",
+    "n": 1
+   }
+  ],
+  "saved_branch_cids": [
+   "10836693710884008407",
+   "7390618790061298717"
+  ],
+  "first_seen": "2026-11-25T10:59:17Z",
+  "last_seen": "2026-11-30T13:59:11Z",
+  "mentions": 5,
+  "sources": [
+   "https://www.threads.com/@flywithana787/post/DgKXwXBEswc",
+   "https://www.threads.com/@wdj1981/post/DgXU4LdoJA7",
+   "https://www.threads.com/@zeke_6973/post/DgKjzxVoF8m",
+   "https://www.threads.com/@zeke_6973/post/DgXi2zKINVx",
+   "https://www.threads.com/@zeke_6973/post/DgXkUPpoH8r"
+  ],
+  "branch_count": 6,
+  "branches": []
+ },
+ {
   "brand": "洪瑞珍",
   "names_in_threads": {
    "洪瑞珍": 4
@@ -2180,6 +2228,52 @@
   ],
   "branch_count": null,
   "branches": []
+ },
+ {
+  "brand": "阿爸的芋圓",
+  "names_in_threads": {
+   "阿爸的芋圓": 4
+  },
+  "stance": {
+   "other_user:recommend": 1,
+   "author:mention": 2,
+   "other_user:question": 1
+  },
+  "experience": "visited",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-10-29T12:58:03Z",
+  "last_seen": "2026-11-30T14:03:22Z",
+  "mentions": 4,
+  "sources": [
+   "https://www.threads.com/@bo2026113/post/DfFD4kFEyNr",
+   "https://www.threads.com/@ninigrowgrow6969/post/DgXT85uIFlC",
+   "https://www.threads.com/@zeke_6973/post/DfFEHmUASUR",
+   "https://www.threads.com/@zeke_6973/post/DgXky6roFGE"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "5885513296328430102",
+    "cid": "5885513296328430102",
+    "name": "阿爸の芋圓 樂華店",
+    "address": "234新北市永和區協和里保平路18巷1號",
+    "lat": 25.0076477,
+    "lng": 121.51233649999999,
+    "maps_url": "https://maps.google.com/?cid=5885513296328430102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "2228519890200013467",
+    "cid": "2228519890200013467",
+    "name": "阿爸の芋圓 興南店",
+    "address": "235新北市中和區興南里信義街7號",
+    "lat": 24.989743200000003,
+    "lng": 121.5110029,
+    "maps_url": "https://maps.google.com/?cid=2228519890200013467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "拉亞",
@@ -3661,49 +3755,6 @@
   "branches": []
  },
  {
-  "brand": "阿爸的芋圓",
-  "names_in_threads": {
-   "阿爸的芋圓": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "author:mention": 1
-  },
-  "experience": "visited",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-10-29T12:58:03Z",
-  "last_seen": "2026-10-29T13:00:06Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@bo2026113/post/DfFD4kFEyNr",
-   "https://www.threads.com/@zeke_6973/post/DfFEHmUASUR"
-  ],
-  "branch_count": 2,
-  "branches": [
-   {
-    "id": "5885513296328430102",
-    "cid": "5885513296328430102",
-    "name": "阿爸の芋圓 樂華店",
-    "address": "234新北市永和區協和里保平路18巷1號",
-    "lat": 25.0076477,
-    "lng": 121.51233649999999,
-    "maps_url": "https://maps.google.com/?cid=5885513296328430102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "2228519890200013467",
-    "cid": "2228519890200013467",
-    "name": "阿爸の芋圓 興南店",
-    "address": "235新北市中和區興南里信義街7號",
-    "lat": 24.989743200000003,
-    "lng": 121.5110029,
-    "maps_url": "https://maps.google.com/?cid=2228519890200013467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
   "brand": "清原",
   "names_in_threads": {
    "清原": 2
@@ -4213,33 +4264,6 @@
    "https://www.threads.com/@zeke_6973/post/DgO7uhnoMIt"
   ],
   "branch_count": 10,
-  "branches": []
- },
- {
-  "brand": "五燈獎",
-  "names_in_threads": {
-   "五燈獎": 2
-  },
-  "stance": {
-   "other_user:question": 1,
-   "author:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [
-   "10836693710884008407",
-   "7390618790061298717"
-  ],
-  "first_seen": "2026-11-25T10:59:17Z",
-  "last_seen": "2026-11-25T12:44:37Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@flywithana787/post/DgKXwXBEswc",
-   "https://www.threads.com/@zeke_6973/post/DgKjzxVoF8m"
-  ],
-  "branch_count": 6,
   "branches": []
  },
  {
