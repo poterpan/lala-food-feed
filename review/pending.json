@@ -112,6 +112,86 @@
   }
  },
  {
+  "key": "taiwan|三姐妹||廟口",
+  "query": "三姐妹 廟口",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "三姐妹水餃鍋貼",
+   "address": "200基隆市仁愛區玉田里愛三路98巷13號",
+   "cid": "17650407727305247643",
+   "place_id": "ChIJM9DWQD5OXTQRm8vW5k_Y8vQ",
+   "maps": "https://maps.google.com/?cid=17650407727305247643"
+  }
+ },
+ {
+  "key": "taiwan|李鵠鳳梨酥||基隆",
+  "query": "李鵠鳳梨酥 基隆",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "李鵠餅店",
+   "address": "200基隆市仁愛區仁德里仁三路90號",
+   "cid": "6080319592934552177",
+   "place_id": "ChIJ0zHhjhVOXTQRcTK2cXSiYVQ",
+   "maps": "https://maps.google.com/?cid=6080319592934552177"
+  }
+ },
+ {
+  "key": "taiwan|陳記||基隆",
+  "query": "陳記 基隆 基隆廟口",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "陳記泡泡冰創始店",
+   "address": "200基隆市仁愛區玉田里仁三路25號廟口第41號攤",
+   "cid": "10026756520879491346",
+   "place_id": "ChIJQTzkixVOXTQREolahO4xJos",
+   "maps": "https://maps.google.com/?cid=10026756520879491346"
+  }
+ },
+ {
+  "key": "taiwan|輪的鋪||基隆廟口",
+  "query": "轮的鋪 基隆廟口",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "輪の鋪紅豆餅",
+   "address": "200基隆市仁愛區玉田里愛四路47號",
+   "cid": "1310399258802949714",
+   "place_id": "ChIJ6R7psj9OXTQRUo7i3i55LxI",
+   "maps": "https://maps.google.com/?cid=1310399258802949714"
+  }
+ },
+ {
+  "key": "taiwan|大麵||對面",
+  "query": "大麵 對面",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "大麵章",
+   "address": "260宜蘭縣宜蘭市大新里新民路24號",
+   "cid": "10243687714921514286",
+   "place_id": "cid:10243687714921514286",
+   "maps": "https://maps.google.com/?cid=10243687714921514286"
+  }
+ },
+ {
   "key": "taiwan|文德||內湖",
   "query": "文德 內湖 文德",
   "reasons": [
@@ -128,6 +208,38 @@
   }
  },
  {
+  "key": "taiwan|士林及品||士林",
+  "query": "士林及品 士林 台北",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "及品鍋貼水餃專賣店",
+   "address": "111臺北市士林區福佳里美崙街93號",
+   "cid": "4939516745448700874",
+   "place_id": "ChIJ-3ozs6faDRQRyjuQLk-wjEQ",
+   "maps": "https://maps.google.com/?cid=4939516745448700874"
+  }
+ },
+ {
+  "key": "taiwan|龍門客棧||基隆",
+  "query": "龍門客棧 基隆 廟口",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "龍門客棧麵店",
+   "address": "202基隆市中正區港通里中正路28號",
+   "cid": "128550455715425703",
+   "place_id": "ChIJ64toZEBOXTQRp-2hWPWzyAE",
+   "maps": "https://maps.google.com/?cid=128550455715425703"
+  }
+ },
+ {
   "key": "taiwan|米樂||世新後門",
   "query": "米樂 世新後門",
   "reasons": [
@@ -141,6 +253,22 @@
    "cid": "9250458014920757701",
    "place_id": "ChIJa5epZQiqQjQRxVEEtY06YIA",
    "maps": "https://maps.google.com/?cid=9250458014920757701"
+  }
+ },
+ {
+  "key": "taiwan|可不可熟成紅茶||花蓮",
+  "query": "可不可 花蓮",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "可不可熟成茶行-花蓮中華店",
+   "address": "970花蓮縣花蓮市主商里中華路31號",
+   "cid": "14604504488741842233",
+   "place_id": "ChIJuVw4ILKfaDQROS0OXHSfrco",
+   "maps": "https://maps.google.com/?cid=14604504488741842233"
   }
  },
  {

@@ -848,6 +848,18 @@ window.LALA_POSTS = {
    "text": "笑死，我知道这家\n超级无敌排啊"
   }
  ],
+ "7658981771169583428": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUOGuloOgL",
+   "date": "2026-11-29",
+   "text": "对，还挺好吃的，就是要排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUQ5mSoKlf",
+   "date": "2026-11-29",
+   "text": "超级排，开门6分钟就到了排30分钟"
+  }
+ ],
  "1247454145355116465": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgNNSziIOCq",
@@ -914,18 +926,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgPytWiIB3R",
    "date": "2026-11-27",
    "text": "第一家我六点快七点到居然还可以直接坐\n后面我刚进去就开始排队"
-  }
- ],
- "7658981771169583428": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUOGuloOgL",
-   "date": "2026-11-29",
-   "text": "对，还挺好吃的，就是要排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUQ5mSoKlf",
-   "date": "2026-11-29",
-   "text": "超级排，开门6分钟就到了排30分钟"
   }
  ],
  "4167633776798905020": [
