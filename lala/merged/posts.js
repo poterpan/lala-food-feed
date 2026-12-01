@@ -1358,6 +1358,13 @@ window.LALA_POSTS = {
    "text": "难怪那么多高中生在吃\n还可以免费加饭加酱\n但是没有想象中的好吃到爆\n大安还是吃curry lab Tokyo吧哈哈哈"
   }
  ],
+ "17018212511394121887": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DfrxzNhAclw",
+   "date": "2026-11-13",
+   "text": "都吃过了哈哈哈"
+  }
+ ],
  "11924104110035498762": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/De_cYaJoB9T",

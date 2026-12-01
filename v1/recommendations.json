@@ -69,25 +69,40 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "拔絲奶皇",
+    "切達乳酪餅",
+    "玉露狀元餅",
+    "芋泥的",
     "奶凍捲",
     "拔絲奶黃",
     "大菠蘿",
     "蒜蒜包",
-    "乳酪狀元餅",
-    "起司乳酪狀元餅",
-    "切達乳酪餅"
+    "乳酪狀元餅"
    ],
    "dishes": [
+    {
+     "name": "奶凍捲",
+     "opinion": "recommend",
+     "n": 2
+    },
     {
      "name": "拔絲奶皇",
      "opinion": "recommend",
      "n": 2
     },
     {
-     "name": "奶凍捲",
+     "name": "切達乳酪餅",
      "opinion": "recommend",
-     "n": 2
+     "n": 1
+    },
+    {
+     "name": "玉露狀元餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "芋泥的",
+     "opinion": "recommend",
+     "n": 1
     },
     {
      "name": "拔絲奶黃",
@@ -101,21 +116,6 @@
     },
     {
      "name": "蒜蒜包",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "乳酪狀元餅",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "起司乳酪狀元餅",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "切達乳酪餅",
      "opinion": "recommend",
      "n": 1
     }
@@ -727,8 +727,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "麵線羹",
-    "臭豆腐"
+    "臭豆腐",
+    "麵線羹"
    ],
    "dishes": [
     {
@@ -1043,10 +1043,10 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "滷肉飯",
-    "蹄髈肉",
     "蝦仁羹",
-    "豬腳肉"
+    "豬腳肉",
+    "滷肉飯",
+    "蹄髈肉"
    ],
    "dishes": [
     {
@@ -1217,11 +1217,16 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "pizza",
     "辣楓糖培根",
-    "魯本辣牛",
-    "pizza"
+    "魯本辣牛"
    ],
    "dishes": [
+    {
+     "name": "pizza",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -1229,11 +1234,6 @@
     },
     {
      "name": "魯本辣牛",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
