@@ -2016,6 +2016,18 @@ window.LALA_POSTS = {
    "text": "笑死，还好我今天吃饱了打算下次再吃\n路过阿华热炒倒是有开门欸"
   }
  ],
+ "6431499889792790400": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgaM8e5D1J7",
+   "date": "2026-12-01",
+   "text": "不知道，我也是看别人推荐想去试试"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgaONMZjyil",
+   "date": "2026-12-01",
+   "text": "也没吃到哈哈哈哈，我要看你们的评价决定要不要再去"
+  }
+ ],
  "11762039475601713902": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgMJvPCoFsz",
