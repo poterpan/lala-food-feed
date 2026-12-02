@@ -1072,6 +1072,23 @@ window.LALA_POSTS = {
    "text": "早已吃过了"
   }
  ],
+ "2682445993183041289": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgcd-uxIH4z",
+   "date": "2026-12-02",
+   "text": "炸鸡沾土豆泥超级好吃，完全绝配"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgcegm9IDmw",
+   "date": "2026-12-02",
+   "text": "popeyes，我不打广告啊\n炸鸡认准胖老爹"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgcejZfoC5x",
+   "date": "2026-12-02",
+   "text": "你怎么哪家店都知道？！"
+  }
+ ],
  "11545651800171637844": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Ddy9ynKAdDG",
@@ -1902,6 +1919,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DeWplbuAUe9",
    "date": "2026-10-11",
    "text": "我要吃"
+  }
+ ],
+ "6445711715801714111": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgccvdiIBfM",
+   "date": "2026-12-02",
+   "text": "北车的饭团霸"
   }
  ],
  "7747765916332952201": [

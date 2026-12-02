@@ -16,6 +16,22 @@
   }
  },
  {
+  "key": "taiwan|胖老爹||台北許昌店",
+  "query": "胖老爹 台北許昌店 北車",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 3,
+  "by_author": true,
+  "candidate": {
+   "name": "胖老爹美式炸雞 林森長安店",
+   "address": "10491臺北市中山區興亞里吉林路26巷20號",
+   "cid": "12128160545362268551",
+   "place_id": "ChIJrVwOdG-pQjQRh9E5HcLhT6g",
+   "maps": "https://maps.google.com/?cid=12128160545362268551"
+  }
+ },
+ {
   "key": "taiwan|五燈獎||羅東運動公園",
   "query": "五燈獎 羅東運動公園 羅東",
   "reasons": [
@@ -29,6 +45,23 @@
    "cid": "7390618790061298717",
    "place_id": "cid:7390618790061298717",
    "maps": "https://maps.google.com/?cid=7390618790061298717"
+  }
+ },
+ {
+  "key": "taiwan|上順興||北車",
+  "query": "上順興 北車 北車補習街",
+  "reasons": [
+   "low_score",
+   "link_suggestion"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "上順興香Q飯團",
+   "address": "110臺北市信義區雅祥里基隆路一段53號",
+   "cid": "14822563143719322015",
+   "place_id": "ChIJVVVVVRWsQjQRnwEwWqVStM0",
+   "maps": "https://maps.google.com/?cid=14822563143719322015"
   }
  },
  {
@@ -205,6 +238,22 @@
    "cid": "9950803537494357053",
    "place_id": "ChIJmdPGkw3lZzQRPTQNghhbGIo",
    "maps": "https://maps.google.com/?cid=9950803537494357053"
+  }
+ },
+ {
+  "key": "taiwan|頂呱呱||台北許昌店",
+  "query": "頂呱呱 台北許昌店 北車",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "頂呱呱新光北車店",
+   "address": "100台北市中正区黎明里北平西路3號1樓",
+   "cid": "16148975607452980069",
+   "place_id": "ChIJ5dJk9xKpQjQRZdOuCMGvHOA",
+   "maps": "https://maps.google.com/?cid=16148975607452980069"
   }
  }
 ]
