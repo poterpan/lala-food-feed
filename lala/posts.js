@@ -15,9 +15,19 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgcejZfoC5x",
    "date": "2026-12-02",
    "text": "你怎么哪家店都知道？！"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgcoTy3IJa9",
+   "date": "2026-12-02",
+   "text": "我觉得还不错，可以来试试，这个薯条挺特别的（胖老爹更好吃）"
   }
  ],
  "6445711715801714111": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgccbiiIPjD",
+   "date": "2026-12-02",
+   "text": "北車的"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgccvdiIBfM",
    "date": "2026-12-02",
