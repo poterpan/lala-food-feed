@@ -290,6 +290,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXi-Q0IJhI",
    "date": "2026-11-30",
    "text": "我感觉这家猪脚很好吃哈哈哈\n他肉很大块我还蛮喜欢的\n可能是店里灯光很差\n拍出来不好看"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgXi2zKINVx",
+   "date": "2026-11-30",
+   "text": "我今天饭点去不用排欸，你去的哪家啊\n我感觉我在台湾吃到的这几家都是微甜的风格，可能你就不太喜欢猪脚饭这个品类哈哈哈哈，去试试别的，台湾那么多好吃的"
   }
  ],
  "2439518397661521961": [
@@ -336,6 +341,11 @@ window.LALA_POSTS = {
   }
  ],
  "12160201787538686452": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgTtO-lAbeB",
+   "date": "2026-11-29",
+   "text": "部分采纳"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
    "date": "2026-11-29",
@@ -412,9 +422,14 @@ window.LALA_POSTS = {
  ],
  "7658981771169583428": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUQ5mSoKlf",
+   "url": "https://www.threads.com/@zeke_6973/post/DgUOGuloOgL",
    "date": "2026-11-29",
-   "text": "超级排，开门6分钟就到了排30分钟"
+   "text": "对，还挺好吃的，就是要排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUUd4KIF_r",
+   "date": "2026-11-29",
+   "text": "真爱了"
   }
  ],
  "1202090940914747063": [
@@ -424,18 +439,16 @@ window.LALA_POSTS = {
    "text": "蒸香小籠湯包"
   }
  ],
- "16797305785476848870": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgU2uxVoAwm",
-   "date": "2026-11-29",
-   "text": "哈哈哈那个我们宿舍有代购，之前吃过了就"
-  }
- ],
  "16576836939083144918": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
    "date": "2026-11-29",
    "text": "采纳"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
+   "date": "2026-11-29",
+   "text": "笑死，我看别人点的模仿的，肉羹的还不错"
   }
  ],
  "5885513296328430102": [
@@ -596,23 +609,6 @@ window.LALA_POSTS = {
    "text": "这个我觉得真的是我吃的最喜欢的"
   }
  ],
- "1144883667007461288": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DejkOcMAZmF",
-   "date": "2026-10-16",
-   "text": "我现在完全理解有人说“完全不如我家巷口啊”的心情了\n世新旁边这个牛排是真好吃啊！还便宜，还很新鲜\n店里还有凉凉的蜂蜜红茶和玉米汤喝，除了店里热热的没有缺点了"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNOHmPIMET",
-   "date": "2026-11-26",
-   "text": "不是门口的，是往里面一点的一家，叫同一家牛排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgQOWpRE3_4",
-   "date": "2026-11-27",
-   "text": "这个真的好好吃，而且老板也很好"
-  }
- ],
  "17784600101090889227": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgPqPv1oP2k",
@@ -735,6 +731,11 @@ window.LALA_POSTS = {
  ],
  "12971087597827476909": [
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNi1MwAfh-",
+   "date": "2026-11-26",
+   "text": "留友吃"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DgNi2X1gXEc",
    "date": "2026-11-26",
    "text": "当然吃过哈哈哈"
@@ -755,6 +756,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgNRfNGoLUb",
    "date": "2026-11-26",
    "text": "霸味三重总店，笑死\n因为我搜了一下还问了ai\n都说吃这家"
+  }
+ ],
+ "1144883667007461288": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DejkOcMAZmF",
+   "date": "2026-10-16",
+   "text": "我现在完全理解有人说“完全不如我家巷口啊”的心情了\n世新旁边这个牛排是真好吃啊！还便宜，还很新鲜\n店里还有凉凉的蜂蜜红茶和玉米汤喝，除了店里热热的没有缺点了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNOHmPIMET",
+   "date": "2026-11-26",
+   "text": "不是门口的，是往里面一点的一家，叫同一家牛排"
   }
  ],
  "10516715856781796735": [
@@ -1820,28 +1833,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DeB8UOoAQpi",
    "date": "2026-10-03",
    "text": "差一秒都赶不上这个回去的公车（因为要过马路）\n买了一个寿司+五十岚美美回宿舍躺平，好舒服"
-  }
- ],
- "16924871813805623339": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
-   "date": "2026-09-16",
-   "text": "嚴肅記下"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
-   "date": "2026-09-16",
-   "text": "碼住"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
-   "date": "2026-09-18",
-   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
-   "date": "2026-10-01",
-   "text": "已排已吃"
   }
  ],
  "9717475295062414324": [
