@@ -1,18 +1,18 @@
 [
  {
   "key": "taiwan|胖老爹||台北許昌店",
-  "query": "胖老爹 台北許昌店 北車",
+  "query": "胖老爹 台北許昌店",
   "reasons": [
    "medium_score"
   ],
-  "mentions": 6,
+  "mentions": 7,
   "by_author": true,
   "candidate": {
-   "name": "胖老爹美式炸雞 林森長安店",
-   "address": "10491臺北市中山區興亞里吉林路26巷20號",
-   "cid": "12128160545362268551",
-   "place_id": "ChIJrVwOdG-pQjQRh9E5HcLhT6g",
-   "maps": "https://maps.google.com/?cid=12128160545362268551"
+   "name": "胖老爹美式炸雞 中正中華店",
+   "address": "100臺北市中正區永昌里中華路二段437號",
+   "cid": "1294842618842747506",
+   "place_id": "ChIJP6oYbrypQjQRcpIoYIA0-BE",
+   "maps": "https://maps.google.com/?cid=1294842618842747506"
   }
  },
  {
@@ -64,8 +64,8 @@
   }
  },
  {
-  "key": "taiwan|爆q||台北許昌店",
-  "query": "爆q 台北許昌店 北車",
+  "key": "taiwan|爆q美式炸雞||台北許昌店",
+  "query": "爆q 台北許昌店",
   "reasons": [
    "medium_score"
   ],
@@ -109,6 +109,22 @@
    "cid": "10125488561352514194",
    "place_id": "cid:10125488561352514194",
    "maps": "https://maps.google.com/?cid=10125488561352514194"
+  }
+ },
+ {
+  "key": "taiwan|早安美芝城||",
+  "query": "早安美芝城",
+  "reasons": [
+   "photo_only"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": null,
+   "address": null,
+   "cid": null,
+   "place_id": null,
+   "maps": null
   }
  },
  {
@@ -337,19 +353,19 @@
   }
  },
  {
-  "key": "taiwan|頂呱呱||台北許昌店",
-  "query": "頂呱呱 台北許昌店 北車",
+  "key": "taiwan|五行水餃||木柵",
+  "query": "五行水餃 木柵",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "頂呱呱新光北車店",
-   "address": "100台北市中正区黎明里北平西路3號1樓",
-   "cid": "16148975607452980069",
-   "place_id": "ChIJ5dJk9xKpQjQRZdOuCMGvHOA",
-   "maps": "https://maps.google.com/?cid=16148975607452980069"
+   "name": "五行手工黑豬肉水餃專賣店",
+   "address": "116臺北市文山區永安街24號",
+   "cid": "3807010525152958996",
+   "place_id": "ChIJi7-qo9gBaDQRFFrq9-Y31TQ",
+   "maps": "https://maps.google.com/?cid=3807010525152958996"
   }
  }
 ]

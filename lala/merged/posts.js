@@ -1309,6 +1309,18 @@ window.LALA_POSTS = {
    "text": "超好吃，每家都是会回访的水准🤣"
   }
  ],
+ "17177491256556889740": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdVnkzIoHLi",
+   "date": "2026-09-16",
+   "text": "我要吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdYgp12oC-z",
+   "date": "2026-09-17",
+   "text": "木柵制冰所，你們真的有在賺錢嗎\n我點了一個我認為最豪華的冰居然只要90元還能免費加一次煉乳？！\n第一口超驚艷"
+  }
+ ],
  "1996105823642840062": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfrqJsYgdqR",
@@ -1392,18 +1404,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgP0JkCoE5L",
    "date": "2026-11-27",
    "text": "川渝小吃坊和福大好吃\n有一个古茂宜咖啡在我名单里\n还没吃过"
-  }
- ],
- "17177491256556889740": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdVnkzIoHLi",
-   "date": "2026-09-16",
-   "text": "我要吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdYgp12oC-z",
-   "date": "2026-09-17",
-   "text": "木柵制冰所，你們真的有在賺錢嗎\n我點了一個我認為最豪華的冰居然只要90元還能免費加一次煉乳？！\n第一口超驚艷"
   }
  ],
  "8239175376240301640": [
@@ -1837,6 +1837,13 @@ window.LALA_POSTS = {
    "text": "太及时了，我刚刚到"
   }
  ],
+ "6445711715801714111": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgccvdiIBfM",
+   "date": "2026-12-02",
+   "text": "北车的饭团霸"
+  }
+ ],
  "11601093992669460662": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUm8IOIAW8",
@@ -1868,6 +1875,13 @@ window.LALA_POSTS = {
    "text": "✅"
   }
  ],
+ "6227887437760463946": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgfH0QCoKVp",
+   "date": "2026-12-03",
+   "text": "下次试试，今天刚好在这边附近，所以吃这个"
+  }
+ ],
  "11496230489420672286": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DdfpclmoLoh",
@@ -1890,18 +1904,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgCvmp2IBKp",
    "date": "2026-11-22",
    "text": "（笔记）"
-  }
- ],
- "6445711715801714111": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgccbiiIPjD",
-   "date": "2026-12-02",
-   "text": "北車的"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgccvdiIBfM",
-   "date": "2026-12-02",
-   "text": "北车的饭团霸"
   }
  ],
  "16990795618530835403": [

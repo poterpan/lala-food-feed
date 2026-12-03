@@ -2,14 +2,14 @@
  {
   "brand": "麥當勞",
   "names_in_threads": {
-   "麥當勞": 62,
+   "麥當勞": 66,
    "麦当劳": 14
   },
   "stance": {
-   "author:recommend": 9,
+   "author:recommend": 10,
    "other_user:question": 7,
-   "other_user:mention": 17,
-   "other_user:recommend": 20,
+   "other_user:mention": 19,
+   "other_user:recommend": 21,
    "author:mention": 16,
    "other_user:negative": 6,
    "author:mixed": 1
@@ -53,6 +53,11 @@
     "n": 1
    },
    {
+    "name": "麦香鸡堡",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
     "name": "汉堡",
     "opinion": "recommend",
     "n": 1
@@ -61,18 +66,13 @@
     "name": "無敵雙層滿福加蛋豬肉堡",
     "opinion": "recommend",
     "n": 1
-   },
-   {
-    "name": "無敵滿福雙層豬肉堡加蛋",
-    "opinion": "mention",
-    "n": 1
    }
   ],
   "comment": "連麥當勞都這麼好吃",
   "saved_branch_cids": [],
   "first_seen": "2026-09-17T11:14:49Z",
-  "last_seen": "2026-12-03T02:42:56Z",
-  "mentions": 76,
+  "last_seen": "2026-12-03T05:15:31Z",
+  "mentions": 80,
   "sources": [
    "https://www.threads.com/@0626.hao/post/DdZBJedD1kS",
    "https://www.threads.com/@cat.cat.cat.030/post/DdwhvIdiV3m",
@@ -99,7 +99,9 @@
    "https://www.threads.com/@lingyaolai/post/DdZZJUjDUps",
    "https://www.threads.com/@louiswu0708/post/DgMCSsegRdz",
    "https://www.threads.com/@lyr._.ouo/post/DgMCP99k1hB",
+   "https://www.threads.com/@ma.v_v.long2/post/DgeWxe_gQI6",
    "https://www.threads.com/@ma3mamama4ma3/post/DfYsLlyo_PW",
+   "https://www.threads.com/@momolin69/post/DgeLZHIozxr",
    "https://www.threads.com/@mooqi_is_good/post/DgMHUW4E8uJ",
    "https://www.threads.com/@ncclhehe/post/Ddaan0NGeGL",
    "https://www.threads.com/@ordinarypeople_777/post/DdZEj5Rksnj",
@@ -121,6 +123,7 @@
    "https://www.threads.com/@xulenx/post/DegmvfyEoQl",
    "https://www.threads.com/@xulenx/post/Dex9roNEtf2",
    "https://www.threads.com/@yaec8lm/post/DfYipaJI55n",
+   "https://www.threads.com/@yehyehyeh0605/post/DgeQa4-Ely2",
    "https://www.threads.com/@zeke_6973/post/DdY6ioIASy6",
    "https://www.threads.com/@zeke_6973/post/DdZCgKuASey",
    "https://www.threads.com/@zeke_6973/post/DdZGUGFga9E",
@@ -147,6 +150,7 @@
    "https://www.threads.com/@zeke_6973/post/DgcfcXpoHEr",
    "https://www.threads.com/@zeke_6973/post/DgeB6gxoN42",
    "https://www.threads.com/@zeke_6973/post/DgeFT8toJOH",
+   "https://www.threads.com/@zeke_6973/post/DgeRli0oPtc",
    "https://www.threads.com/@zhykk_54106/post/DgNlLQ2I0Xz",
    "https://www.threads.com/@zmc20022001/post/Deg8Lt1FKcD",
    "https://www.threads.com/@zxc001124/post/Df6KBcmozU0"
@@ -8284,6 +8288,47 @@
   ],
   "branch_count": 10,
   "branches": []
+ },
+ {
+  "brand": "和生御品",
+  "names_in_threads": {
+   "和生御品": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-03T12:32:07Z",
+  "last_seen": "2026-12-03T12:32:07Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@roodytsai1224/post/DgfIvQDkhvL"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "3013327422770326900",
+    "cid": "3013327422770326900",
+    "name": "和生御品(綠豆黃)",
+    "address": "104臺北市中山區中央里伊通街91號",
+    "lat": 25.053047499999998,
+    "lng": 121.53495720000001,
+    "maps_url": "https://maps.google.com/?cid=3013327422770326900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "11844126588568029",
+    "cid": "11844126588568029",
+    "name": "和生御品綠豆黃 總店",
+    "address": "116臺北市文山區樟文里忠順街一段24號",
+    "lat": 24.983992399999998,
+    "lng": 121.55898020000001,
+    "maps_url": "https://maps.google.com/?cid=11844126588568029&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "LOUISA COFFEE",
