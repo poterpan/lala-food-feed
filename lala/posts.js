@@ -350,6 +350,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXi-Q0IJhI",
    "date": "2026-11-30",
    "text": "我感觉这家猪脚很好吃哈哈哈\n他肉很大块我还蛮喜欢的\n可能是店里灯光很差\n拍出来不好看"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgXkUPpoH8r",
+   "date": "2026-11-30",
+   "text": "笑死，我都没看见小编来了，我真的只是刚好去吃了"
   }
  ],
  "2439518397661521961": [
