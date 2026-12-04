@@ -297,11 +297,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXi-Q0IJhI",
    "date": "2026-11-30",
    "text": "我感觉这家猪脚很好吃哈哈哈\n他肉很大块我还蛮喜欢的\n可能是店里灯光很差\n拍出来不好看"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgXi2zKINVx",
-   "date": "2026-11-30",
-   "text": "我今天饭点去不用排欸，你去的哪家啊\n我感觉我在台湾吃到的这几家都是微甜的风格，可能你就不太喜欢猪脚饭这个品类哈哈哈哈，去试试别的，台湾那么多好吃的"
   }
  ],
  "2439518397661521961": [
@@ -348,11 +343,6 @@ window.LALA_POSTS = {
   }
  ],
  "12160201787538686452": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgTtO-lAbeB",
-   "date": "2026-11-29",
-   "text": "部分采纳"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUu-epoKgv",
    "date": "2026-11-29",
