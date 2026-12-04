@@ -5,7 +5,7 @@
   "reasons": [
    "medium_score"
   ],
-  "mentions": 7,
+  "mentions": 6,
   "by_author": true,
   "candidate": {
    "name": "胖老爹美式炸雞 中正中華店",
@@ -64,7 +64,7 @@
   }
  },
  {
-  "key": "taiwan|爆q美式炸雞||台北許昌店",
+  "key": "taiwan|爆q||台北許昌店",
   "query": "爆q 台北許昌店",
   "reasons": [
    "medium_score"
@@ -109,6 +109,22 @@
    "cid": "10125488561352514194",
    "place_id": "cid:10125488561352514194",
    "maps": "https://maps.google.com/?cid=10125488561352514194"
+  }
+ },
+ {
+  "key": "taiwan|麥當勞|null|木柵",
+  "query": "麦当劳 null 木柵",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "麥當勞-台北木柵餐廳",
+   "address": "1樓, No. 57號木柵路三段木柵里文山區臺北市116",
+   "cid": "13713053203461392895",
+   "place_id": "ChIJL-BJs3aqQjQR_0lZ0juNTr4",
+   "maps": "https://maps.google.com/?cid=13713053203461392895"
   }
  },
  {
@@ -334,6 +350,102 @@
    "cid": "3807010525152958996",
    "place_id": "ChIJi7-qo9gBaDQRFFrq9-Y31TQ",
    "maps": "https://maps.google.com/?cid=3807010525152958996"
+  }
+ },
+ {
+  "key": "taiwan|和生御品||木柵",
+  "query": "和生御品 木柵",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "和生御品綠豆黃 總店",
+   "address": "116臺北市文山區樟文里忠順街一段24號",
+   "cid": "11844126588568029",
+   "place_id": "ChIJi_AAEuABaDQR3YH8nSsUKgA",
+   "maps": "https://maps.google.com/?cid=11844126588568029"
+  }
+ },
+ {
+  "key": "taiwan|氣死蛋餅||台中",
+  "query": "氣死蛋餅 台中 逢甲夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "明倫蛋餅 逢甲福星店",
+   "address": "407臺中市西屯區逢甲里福星路546號",
+   "cid": "9422227883683540004",
+   "place_id": "ChIJRw_ShSEWaTQRJOy8z1Z6woI",
+   "maps": "https://maps.google.com/?cid=9422227883683540004"
+  }
+ },
+ {
+  "key": "taiwan|柳町家||大安本店",
+  "query": "柳町家 大安本店",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "柳町家拉麵",
+   "address": "247新北市蘆洲區水湳里民權路188-6號1樓",
+   "cid": "1037899390242872082",
+   "place_id": "ChIJJ-htjW6vQjQRElsFFP9bZw4",
+   "maps": "https://maps.google.com/?cid=1037899390242872082"
+  }
+ },
+ {
+  "key": "taiwan|鴨蔥|鴨蔥|大安本店",
+  "query": "鴨蔥 鴨蔥 大安本店",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "柑橘Shinn 鴨蔥",
+   "address": "110臺北市信義區黎平里嘉興街315號",
+   "cid": "4470828175583719969",
+   "place_id": "ChIJfUnfqzaqQjQRIbJ5yYmSCz4",
+   "maps": "https://maps.google.com/?cid=4470828175583719969"
+  }
+ },
+ {
+  "key": "taiwan|陳董藥膳排骨湯||木柵",
+  "query": "陳董藥膳排骨湯 木柵",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "陳董- 藥燉排骨羊肉",
+   "address": "105臺北市松山區玉成里八德路四段847號",
+   "cid": "16608447586616167762",
+   "place_id": "ChIJAQAAAJ2rQjQRUk3zrhUPfeY",
+   "maps": "https://maps.google.com/?cid=16608447586616167762"
+  }
+ },
+ {
+  "key": "taiwan|q飯糰||北車",
+  "query": "q飯糰 北車",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "劉媽媽飯糰",
+   "address": "100臺北市中正區新營里杭州南路二段88號1樓",
+   "cid": "14014734490597404021",
+   "place_id": "cid:14014734490597404021",
+   "maps": "https://maps.google.com/?cid=14014734490597404021"
   }
  }
 ]

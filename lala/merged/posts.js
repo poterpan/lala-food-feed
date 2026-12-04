@@ -743,6 +743,38 @@ window.LALA_POSTS = {
    "text": "这三家真的必吃"
   }
  ],
+ "13531080319060914542": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DetAkxRoOhs",
+   "date": "2026-10-20",
+   "text": "希望今天伊禾白汤没有很多人吃，我要先去吃shinn，买杯手摇饮，去排队晚上的"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DetGai5oO3A",
+   "date": "2026-10-20",
+   "text": "shinn来不及了哈哈哈哈哈"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgL9GZpICiS",
+   "date": "2026-11-26",
+   "text": "我就猜到是这家，收藏好久了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgh6hsnIMef",
+   "date": "2026-12-04",
+   "text": "我感觉今晚吃柑橘的人全在留言区"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DghwZaooA2_",
+   "date": "2026-12-04",
+   "text": "第一次尝试这种水果风味的拉面\n有一股淡淡隐隐约约的柑橘清香在汤底里\n没有很抢味，融合的很好，整体也没那么咸\n超好笑的是套餐里配的哈根达斯冰淇淋\n我还以为是一个球，或者小小杯装的\n结果是巧克力脆皮的一根🤣"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DghzoHMoNQH",
+   "date": "2026-12-04",
+   "text": "我也觉得，就是要等一会位置，不过好像台北的都要等"
+  }
+ ],
  "15338468298515431934": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DdjOeNsAS0s",
@@ -1819,23 +1851,6 @@ window.LALA_POSTS = {
    "text": "吃了！还没发"
   }
  ],
- "13531080319060914542": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DetAkxRoOhs",
-   "date": "2026-10-20",
-   "text": "希望今天伊禾白汤没有很多人吃，我要先去吃shinn，买杯手摇饮，去排队晚上的"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DetGai5oO3A",
-   "date": "2026-10-20",
-   "text": "shinn来不及了哈哈哈哈哈"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgL9GZpICiS",
-   "date": "2026-11-26",
-   "text": "我就猜到是这家，收藏好久了"
-  }
- ],
  "3482488932888708341": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfnDnkpAW5D",
@@ -1954,6 +1969,13 @@ window.LALA_POSTS = {
    "text": "笔记"
   }
  ],
+ "2555508192712092212": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgh1-GioGFM",
+   "date": "2026-12-04",
+   "text": "这个也好早之前就在名单里"
+  }
+ ],
  "14149054633695520397": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Df1Fbm7oLas",
@@ -2034,6 +2056,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgaONMZjyil",
    "date": "2026-12-01",
    "text": "也没吃到哈哈哈哈，我要看你们的评价决定要不要再去"
+  }
+ ],
+ "18244048401602128765": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgdGyM8kgZh",
+   "date": "2026-12-02",
+   "text": "欸怎么回事，看错了\n我都是单点的呀，原味辣味炸鸡各一，一对鸡翅，小薯条，一个薯泥"
   }
  ],
  "1478576240692833592": [
