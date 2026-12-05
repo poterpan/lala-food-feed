@@ -778,6 +778,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DghzoHMoNQH",
    "date": "2026-12-04",
    "text": "我也觉得，就是要等一会位置，不过好像台北的都要等"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgkqGlWoBHV",
+   "date": "2026-12-05",
+   "text": "可以试试柑橘"
   }
  ],
  "15338468298515431934": [
@@ -2056,13 +2061,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgaONMZjyil",
    "date": "2026-12-01",
    "text": "也没吃到哈哈哈哈，我要看你们的评价决定要不要再去"
-  }
- ],
- "18244048401602128765": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgdGyM8kgZh",
-   "date": "2026-12-02",
-   "text": "欸怎么回事，看错了\n我都是单点的呀，原味辣味炸鸡各一，一对鸡翅，小薯条，一个薯泥"
   }
  ],
  "1478576240692833592": [

@@ -30,6 +30,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DghzoHMoNQH",
    "date": "2026-12-04",
    "text": "我也觉得，就是要等一会位置，不过好像台北的都要等"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgkqGlWoBHV",
+   "date": "2026-12-05",
+   "text": "可以试试柑橘"
   }
  ],
  "16489398118686264930": [
@@ -56,13 +61,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgfWRDkIDA7",
    "date": "2026-12-03",
    "text": "哈哈哈那边连锁店比较多，大安有一个我非常爱的，curry in Tokyo咖喱饭"
-  }
- ],
- "18244048401602128765": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgdGyM8kgZh",
-   "date": "2026-12-02",
-   "text": "欸怎么回事，看错了\n我都是单点的呀，原味辣味炸鸡各一，一对鸡翅，小薯条，一个薯泥"
   }
  ],
  "2682445993183041289": [
