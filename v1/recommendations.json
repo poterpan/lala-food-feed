@@ -19,14 +19,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "奶凍卷",
-    "起司乳酪狀元餅",
-    "切達乳酪餅",
-    "玉露狀元餅",
     "奶凍捲",
+    "麵包",
     "拔絲奶黃",
     "大菠蘿",
-    "蒜蒜包"
+    "蒜蒜包",
+    "乳酪狀元餅",
+    "起司乳酪狀元餅",
+    "芋泥的"
    ],
    "dishes": [
     {
@@ -35,17 +35,7 @@
      "n": 2
     },
     {
-     "name": "奶凍卷",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "起司乳酪狀元餅",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "切達乳酪餅",
+     "name": "麵包",
      "opinion": "recommend",
      "n": 1
     },
@@ -66,6 +56,16 @@
     },
     {
      "name": "乳酪狀元餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "起司乳酪狀元餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "芋泥的",
      "opinion": "recommend",
      "n": 1
     }
@@ -579,9 +579,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "綠豆碰",
     "鳳梨酥",
-    "綠豆沙餅",
-    "綠豆碰"
+    "綠豆沙餅"
    ],
    "dishes": [
     {
@@ -886,10 +886,16 @@
   "author": {
    "visited": false,
    "recommends": null,
-   "saved": false,
-   "saved_at": null,
+   "saved": true,
+   "saved_at": 1796465803,
    "saved_note": null,
-   "lists": []
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
   },
   "sources": [
    "https://www.threads.com/@bpxmhdr.zip/post/DgkWCxEETMq",
@@ -918,17 +924,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "紅糟肉圓",
-    "蚵仔煎"
+    "蚵仔煎",
+    "紅糟肉圓"
    ],
    "dishes": [
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -1062,8 +1068,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "麵線羹",
-    "臭豆腐"
+    "臭豆腐",
+    "麵線羹"
    ],
    "dishes": [
     {
@@ -1908,17 +1914,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "叉燒",
-    "龍蝦清湯拉麵"
+    "龍蝦清湯拉麵",
+    "叉燒"
    ],
    "dishes": [
     {
-     "name": "叉燒",
+     "name": "龍蝦清湯拉麵",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "龍蝦清湯拉麵",
+     "name": "叉燒",
      "opinion": "recommend",
      "n": 1
     }
