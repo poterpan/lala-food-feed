@@ -414,13 +414,6 @@ window.LALA_POSTS = {
    "text": "羅東这个红豆汤圆真的很好吃"
   }
  ],
- "11601093992669460662": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgUm8IOIAW8",
-   "date": "2026-11-29",
-   "text": "吃了！还没发"
-  }
- ],
  "15166992437633658954": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DeMSVxvgSEY",
@@ -495,11 +488,6 @@ window.LALA_POSTS = {
   }
  ],
  "16576836939083144918": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
-   "date": "2026-11-29",
-   "text": "采纳"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
    "date": "2026-11-29",

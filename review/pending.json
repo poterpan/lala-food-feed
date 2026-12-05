@@ -14,5 +14,102 @@
    "place_id": "amap:B0FFF35275",
    "maps": "https://uri.amap.com/poidetail?poiid=B0FFF35275&src=lala-food-feed"
   }
+ },
+ {
+  "key": "taiwan|堯平布朗尼||台南",
+  "query": "堯平布朗尼 台南 鴨母寮市場",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "堯平布朗尼二店",
+   "address": "704臺南市北區北華里自強街117號",
+   "cid": "10082977869223051113",
+   "place_id": "ChIJF939dWB2bjQRaT8qPfPu7Ys",
+   "maps": "https://maps.google.com/?cid=10082977869223051113"
+  }
+ },
+ {
+  "key": "taiwan|員山魚丸米粉||市場",
+  "query": "員山魚丸米粉 市場",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "陳茂庚員山魚丸米粉",
+   "address": "264宜蘭縣員山鄉員山村員山路一段269號",
+   "cid": "10201368994509125185",
+   "place_id": "ChIJXSP5VoPkZzQRQXZmJA2Lko0",
+   "maps": "https://maps.google.com/?cid=10201368994509125185"
+  }
+ },
+ {
+  "key": "taiwan|臭薯條||礁溪",
+  "query": "臭薯條 礁溪 羅東",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "堂薯薯臭薯條羅東總店",
+   "address": "265宜蘭縣羅東鎮集祥里公園路1085號攤號",
+   "cid": "8812456186919626236",
+   "place_id": "ChIJq9nYs37mZzQR_KUJLDYiTHo",
+   "maps": "https://maps.google.com/?cid=8812456186919626236"
+  }
+ },
+ {
+  "key": "taiwan|佳瑪對面||佳瑪對面",
+  "query": "佳瑪對面 佳瑪對面",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鮮五丼 新店佳瑪店",
+   "address": "231新北市新店區建國路270號",
+   "cid": "13221125528044863502",
+   "place_id": "ChIJwfvemfgBaDQRDoD2hZ7ferc",
+   "maps": "https://maps.google.com/?cid=13221125528044863502"
+  }
+ },
+ {
+  "key": "taiwan|猩鮮調||入口",
+  "query": "猩鮮調 入口",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "猩鮮調手搖飲料",
+   "address": "330桃園市桃園區東埔里北埔路135號",
+   "cid": "12949639669031301067",
+   "place_id": "ChIJn8WzkaofaDQRy-_qOatctrM",
+   "maps": "https://maps.google.com/?cid=12949639669031301067"
+  }
+ },
+ {
+  "key": "taiwan|黑人鼎邊銼||尾巴",
+  "query": "黑人鼎邊銼 尾巴",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "黑人鼎邊趖",
+   "address": "330桃園市桃園區東埔里正康二街122號",
+   "cid": "16110509291590067948",
+   "place_id": "ChIJjTik1qofaDQR7Cbb89cGlN8",
+   "maps": "https://maps.google.com/?cid=16110509291590067948"
+  }
  }
 ]

@@ -494,6 +494,7 @@
   "venue_ids": [
    "13448152202903047707",
    "13480087729517349876",
+   "15248013694561971254",
    "15314875807022343279",
    "17328389542179649493",
    "1929127746471439903",
@@ -513,6 +514,10 @@
    },
    {
     "id": "13480087729517349876",
+    "relation": "thread"
+   },
+   {
+    "id": "15248013694561971254",
     "relation": "thread"
    },
    {
@@ -923,23 +928,6 @@
   ]
  },
  {
-  "url": "https://www.threads.com/@zeke_6973/post/DgUm8IOIAW8",
-  "type": "reply",
-  "date": "2026-11-29",
-  "text": "吃了！还没发",
-  "thread_url": "https://www.threads.com/@zeke_6973/post/DgUMxCDoDkX",
-  "venue_ids": [
-   "11601093992669460662"
-  ],
-  "about_venue_ids": [],
-  "venues": [
-   {
-    "id": "11601093992669460662",
-    "relation": "mention"
-   }
-  ]
- },
- {
   "url": "https://www.threads.com/@zeke_6973/post/DgU_Z6hoCq2",
   "type": "reply",
   "date": "2026-11-29",
@@ -1114,23 +1102,6 @@
   ]
  },
  {
-  "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
-  "type": "reply",
-  "date": "2026-11-29",
-  "text": "采纳",
-  "thread_url": "https://www.threads.com/@zeke_6973/post/DgSslAxATvS",
-  "venue_ids": [
-   "16576836939083144918"
-  ],
-  "about_venue_ids": [],
-  "venues": [
-   {
-    "id": "16576836939083144918",
-    "relation": "mention"
-   }
-  ]
- },
- {
   "url": "https://www.threads.com/@zeke_6973/post/DgSslAxATvS",
   "type": "post",
   "date": "2026-11-28",
@@ -1138,6 +1109,7 @@
   "thread_url": null,
   "venue_ids": [
    "10007780952445524343",
+   "10201368994509125185",
    "10243687714921514286",
    "11398737450042948607",
    "11428840002449225356",
@@ -1192,6 +1164,10 @@
   "venues": [
    {
     "id": "10007780952445524343",
+    "relation": "thread"
+   },
+   {
+    "id": "10201368994509125185",
     "relation": "thread"
    },
    {
@@ -7122,6 +7098,7 @@
    "48101704749668582",
    "5287960504383815815",
    "5930250329089133765",
+   "67382511302860596",
    "8248781055987511100",
    "9089272520701498000",
    "9450723934244909150",
@@ -7227,6 +7204,10 @@
    },
    {
     "id": "5930250329089133765",
+    "relation": "thread"
+   },
+   {
+    "id": "67382511302860596",
     "relation": "thread"
    },
    {
