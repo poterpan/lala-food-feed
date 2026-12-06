@@ -345,11 +345,6 @@ window.LALA_POSTS = {
    "text": "超好笑，我是不是又吃错店了\n这貌似不是三重的五灯奖，吃成连锁五灯奖了\n上次吃金峰卤肉饭吃成西门金峰卤肉饭\n（叠甲：没有说这些店不好吃的意思）"
   },
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgXi-Q0IJhI",
-   "date": "2026-11-30",
-   "text": "我感觉这家猪脚很好吃哈哈哈\n他肉很大块我还蛮喜欢的\n可能是店里灯光很差\n拍出来不好看"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgXkUPpoH8r",
    "date": "2026-11-30",
    "text": "笑死，我都没看见小编来了，我真的只是刚好去吃了"

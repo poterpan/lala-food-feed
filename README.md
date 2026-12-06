@@ -3,7 +3,7 @@
 從拉拉熊（[@zeke_6973](https://www.threads.com/@zeke_6973)）的 Threads 貼文、留言與收藏清單自動整理的店家資料。
 
 - 說明頁：https://poterpan.github.io/lala-food-feed/
-- 最後更新：2026-12-06 05:59（台灣時間）；更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）
+- 最後更新：2026-12-06 09:11（台灣時間）；更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）
 
 ## v1：標準格式（推薦）
 
@@ -38,7 +38,7 @@
 | `place_id` | Google Places place_id；只來自收藏清單的店、高德的店為 null |
 | `amap_id` | 高德 POI ID（中國大陸的店），其餘為 null |
 | `maps_url` | 開啟地圖的連結：Google 地圖，或中國大陸的店用高德（手機會開高德 App） |
-| `name / address / city / lat / lng / category` | 店名、地址、縣市、座標、分類 |
+| `name / address / city / lat / lng / category` | 店名、地址、縣市（台灣以外是城市或國家，如廈門、澳門、日本；都比不到才是「其他」）、座標、分類 |
 | `brand` | 所屬連鎖品牌（不是連鎖則為 null） |
 | `author.visited` | 拉拉熊說過或照片顯示他吃過 |
 | `author.recommends` | 拉拉熊本人的推薦多於負評為 true，相反為 false，沒表態為 null |

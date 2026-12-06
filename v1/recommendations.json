@@ -19,14 +19,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "起司乳酪狀元餅",
     "奶凍捲",
-    "麵包",
     "拔絲奶黃",
     "大菠蘿",
     "蒜蒜包",
     "乳酪狀元餅",
-    "起司乳酪狀元餅",
-    "芋泥的"
+    "奶凍卷",
+    "切達乳酪餅"
    ],
    "dishes": [
     {
@@ -35,7 +35,7 @@
      "n": 2
     },
     {
-     "name": "麵包",
+     "name": "起司乳酪狀元餅",
      "opinion": "recommend",
      "n": 1
     },
@@ -60,12 +60,12 @@
      "n": 1
     },
     {
-     "name": "起司乳酪狀元餅",
+     "name": "奶凍卷",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "芋泥的",
+     "name": "切達乳酪餅",
      "opinion": "recommend",
      "n": 1
     }
@@ -579,9 +579,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "綠豆碰",
     "鳳梨酥",
-    "綠豆沙餅"
+    "綠豆沙餅",
+    "綠豆碰"
    ],
    "dishes": [
     {
@@ -825,8 +825,8 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "芋泥的",
-    "奶凍捲"
+    "奶凍捲",
+    "芋泥的"
    ],
    "dishes": [
     {
@@ -924,17 +924,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "蚵仔煎",
-    "紅糟肉圓"
+    "紅糟肉圓",
+    "蚵仔煎"
    ],
    "dishes": [
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     }
@@ -975,11 +975,17 @@
    "negative": 0,
    "items": [
     "頭頓蝦餅",
+    "蝦餅",
     "煎蝦餅"
    ],
    "dishes": [
     {
      "name": "頭頓蝦餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "蝦餅",
      "opinion": "recommend",
      "n": 1
     },
@@ -1068,8 +1074,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "臭豆腐",
-    "麵線羹"
+    "麵線羹",
+    "臭豆腐"
    ],
    "dishes": [
     {
@@ -1427,10 +1433,10 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "滷肉飯",
-    "蹄髈肉",
     "蝦仁羹",
-    "豬腳肉"
+    "豬腳肉",
+    "滷肉飯",
+    "蹄髈肉"
    ],
    "dishes": [
     {
@@ -1643,11 +1649,16 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "pizza",
     "辣楓糖培根",
-    "魯本辣牛",
-    "pizza"
+    "魯本辣牛"
    ],
    "dishes": [
+    {
+     "name": "pizza",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -1655,11 +1666,6 @@
     },
     {
      "name": "魯本辣牛",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
@@ -1914,17 +1920,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "龍蝦清湯拉麵",
-    "叉燒"
+    "叉燒",
+    "龍蝦清湯拉麵"
    ],
    "dishes": [
     {
-     "name": "龍蝦清湯拉麵",
+     "name": "叉燒",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "叉燒",
+     "name": "龍蝦清湯拉麵",
      "opinion": "recommend",
      "n": 1
     }
@@ -6263,10 +6269,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0LK11EMB7",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0LK11EMB7&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0LK11EMB7&callnative=1&src=lala-food-feed",
   "name": "一树一叶",
   "address": "福建省厦门市湖里区嘉禾路399号SM新生活广场(厦门思明店)B1层",
-  "city": "其他",
+  "city": "廈門",
   "lat": 24.50217,
   "lng": 118.121953,
   "category": "甜點・冰品",
@@ -6409,7 +6415,7 @@
   "maps_url": "https://maps.google.com/?cid=11129378711967866465",
   "name": "一香飲食店 麻醬麵",
   "address": "宜兰县宜兰市新民里康樂路137巷7號",
-  "city": "其他",
+  "city": "宜蘭縣",
   "lat": 24.756254,
   "lng": 121.753068,
   "category": "麵食・水餃",
@@ -6503,11 +6509,16 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "雞白湯拉麵",
+    "拉麵",
     "燒肉飯",
     "布丁"
    ],
    "dishes": [
+    {
+     "name": "拉麵",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "燒肉飯",
      "opinion": "recommend",
@@ -6516,11 +6527,6 @@
     {
      "name": "布丁",
      "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "雞白湯拉麵",
-     "opinion": "mention",
      "n": 1
     }
    ]
@@ -7010,10 +7016,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0L0L9AGTP",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0L0L9AGTP&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0L0L9AGTP&callnative=1&src=lala-food-feed",
   "name": "京华汤包",
   "address": "江苏省南京市栖霞区幕府山庄(吉祥庵地铁站4号口步行440米)",
-  "city": "其他",
+  "city": "南京",
   "lat": 32.125747,
   "lng": 118.813313,
   "category": "其他美食",
@@ -7537,16 +7543,8 @@
    "author_reaction": "unknown",
    "asked_by_author": false,
    "negative": 0,
-   "items": [
-    "豬腳"
-   ],
-   "dishes": [
-    {
-     "name": "豬腳",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
+   "items": [],
+   "dishes": []
   },
   "author": {
    "visited": false,
@@ -8431,10 +8429,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0KULRFOE8",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0KULRFOE8&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0KULRFOE8&callnative=1&src=lala-food-feed",
   "name": "口力口汤咖喱",
   "address": "福建省厦门市思明区洪莲路21-119号",
-  "city": "其他",
+  "city": "廈門",
   "lat": 24.480642,
   "lng": 118.154504,
   "category": "其他美食",
@@ -9127,10 +9125,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0MDOCWAGG",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0MDOCWAGG&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0MDOCWAGG&callnative=1&src=lala-food-feed",
   "name": "唐沫茶兮(厦门万象城一期店)",
   "address": "福建省厦门市思明区湖滨东路99号万象城B202(法律文书送达)",
-  "city": "其他",
+  "city": "廈門",
   "lat": 24.476256,
   "lng": 118.106565,
   "category": "甜點・冰品",
@@ -10814,10 +10812,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B025003TAE",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B025003TAE&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B025003TAE&callnative=1&src=lala-food-feed",
   "name": "小眼镜大排档(汇成总店)",
   "address": "福建省厦门市思明区湖滨中路7-9号(文灶地铁站1号口步行120米)",
-  "city": "其他",
+  "city": "廈門",
   "lat": 24.470048,
   "lng": 118.09849,
   "category": "其他美食",
@@ -11996,7 +11994,7 @@
   "maps_url": "https://maps.google.com/?cid=17696943936358282588",
   "name": "摩斯漢堡桃機二航店",
   "address": "桃园市大园区埔心里航站南路9號4F",
-  "city": "其他",
+  "city": "桃園市",
   "lat": 25.077242,
   "lng": 121.23152,
   "category": "其他美食",
@@ -12176,7 +12174,7 @@
   "maps_url": "https://maps.google.com/?cid=697710622838465326",
   "name": "新屋建業鵝肉美食館",
   "address": "桃园市新屋區后湖里中山西路一段280巷111號",
-  "city": "其他",
+  "city": "桃園市",
   "lat": 24.977148,
   "lng": 121.091667,
   "category": "台式小吃・飯",
@@ -12376,7 +12374,7 @@
   "maps_url": "https://maps.google.com/?cid=14158439128993107855",
   "name": "新記美食",
   "address": "氹仔 大連 街 73 號 至尊 花城 地下, 澳門",
-  "city": "其他",
+  "city": "澳門",
   "lat": 22.15693,
   "lng": 113.555518,
   "category": "其他美食",
@@ -12920,7 +12918,7 @@
   "maps_url": "https://maps.google.com/?cid=2712530135680868321",
   "name": "本燔寿喜烧·涮涮鍋-總店",
   "address": "桃园市中坜区中央里中央东路50號7樓",
-  "city": "其他",
+  "city": "桃園市",
   "lat": 24.956522,
   "lng": 121.225153,
   "category": "燒烤・鍋物",
@@ -13169,10 +13167,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0FFHS2P8O",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0FFHS2P8O&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0FFHS2P8O&callnative=1&src=lala-food-feed",
   "name": "林夕烧酒档(没有分店)",
   "address": "福建省厦门市思明区后埭溪路105-101号(文灶地铁站2号口步行370米)",
-  "city": "其他",
+  "city": "廈門",
   "lat": 24.470227,
   "lng": 118.102271,
   "category": "其他美食",
@@ -14712,7 +14710,7 @@
   "maps_url": "https://maps.google.com/?cid=6625638511278010507",
   "name": "潮州牛肉福 創始店",
   "address": "屏東縣潮州鎮新生里金陵街31號",
-  "city": "其他",
+  "city": "屏東縣",
   "lat": 22.550451,
   "lng": 120.539451,
   "category": "台式小吃・飯",
@@ -17183,48 +17181,6 @@
   ]
  },
  {
-  "id": "15248013694561971254",
-  "cid": "15248013694561971254",
-  "place_id": "ChIJCQ4FwKofaDQRNmyo8qrTm9M",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=15248013694561971254",
-  "name": "臭狀元麻辣臭豆腐",
-  "address": "桃園市桃園區東埔里北埔路71號",
-  "city": "桃園市",
-  "lat": 25.003061,
-  "lng": 121.307016,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "豬肉鴨血煲"
-   ],
-   "dishes": [
-    {
-     "name": "豬肉鴨血煲",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@oxalis_2002/post/Dgh-edLGB5S"
-  ]
- },
- {
   "id": "491435778464332481",
   "cid": "491435778464332481",
   "place_id": "ChIJdT3hPPkBaDQRwbpInTzu0QY",
@@ -17339,10 +17295,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0JUKH4CII",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0JUKH4CII&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0JUKH4CII&callnative=1&src=lala-food-feed",
   "name": "茶满方庭(软三店)",
   "address": "福建省厦门市集美区诚毅大街龙亭七里1-117",
-  "city": "其他",
+  "city": "廈門",
   "lat": 24.606742,
   "lng": 118.049234,
   "category": "其他美食",
@@ -18476,10 +18432,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0L2V18QL0",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0L2V18QL0&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0L2V18QL0&callnative=1&src=lala-food-feed",
   "name": "迷客夏Milksha(新天地东台里店)",
   "address": "上海市上海市黄浦区吉安路111号新天地东台里D-LG252迷客夏(东台食集对面)",
-  "city": "其他",
+  "city": "上海",
   "lat": 31.223227,
   "lng": 121.475719,
   "category": "甜點・冰品",
@@ -20065,7 +20021,7 @@
   "maps_url": "https://maps.google.com/?cid=12242910401157768621",
   "name": "青松の店",
   "address": "嘉義縣六腳鄉",
-  "city": "其他",
+  "city": "嘉義縣",
   "lat": 23.49523,
   "lng": 120.292682,
   "category": "其他美食",
@@ -20513,7 +20469,7 @@
   "maps_url": "https://maps.google.com/?cid=4093053618320269275",
   "name": "馬祖新村 桃園機場(C7)",
   "address": "桃园市大园区機場航站南路9號二航C7登機口",
-  "city": "其他",
+  "city": "桃園市",
   "lat": 25.076103,
   "lng": 121.233468,
   "category": "飲料・咖啡・酒",
@@ -21147,10 +21103,10 @@
   "cid": null,
   "place_id": null,
   "amap_id": "B0FFHRSDFN",
-  "maps_url": "https://uri.amap.com/poidetail?poiid=B0FFHRSDFN&src=lala-food-feed",
+  "maps_url": "https://uri.amap.com/poidetail?poiid=B0FFHRSDFN&callnative=1&src=lala-food-feed",
   "name": "黑市街川伯四果汤",
   "address": "福建省厦门市思明区筼筜街道屿后北里375号之二",
-  "city": "其他",
+  "city": "廈門",
   "lat": 24.497325,
   "lng": 118.115298,
   "category": "甜點・冰品",
