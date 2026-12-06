@@ -1,7 +1,105 @@
 [
  {
-  "key": "taiwan|鴨蔥|鴨蔥|大安",
-  "query": "鴨蔥 鴨蔥 大安 仁愛國小",
+  "key": "taiwan|好小子||台中",
+  "query": "好小子 台中 台中火車站附近",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 9,
+  "by_author": true,
+  "candidate": {
+   "name": "好小子擔仔麵",
+   "address": "407臺中市西屯區何成里大墩路971號",
+   "cid": "13011378971171933859",
+   "place_id": "ChIJadhxz489aTQRo86wrjy0kbQ",
+   "maps": "https://maps.google.com/?cid=13011378971171933859"
+  }
+ },
+ {
+  "key": "taiwan|午後紅茶||",
+  "query": "午後紅茶",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "午光紅茶",
+   "address": "640雲林縣斗六市鎮南里九如街33號",
+   "cid": "14429556246207713071",
+   "place_id": "ChIJf5S12CLIbjQRL8-6cfQUQMg",
+   "maps": "https://maps.google.com/?cid=14429556246207713071"
+  }
+ },
+ {
+  "key": "taiwan|老虎堂||台中",
+  "query": "老虎堂 台中",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "老虎堂 台中高鐵店",
+   "address": "414臺中市烏日區湖日里站區二路8號店鋪編號：TACK09",
+   "cid": "2107099537100757856",
+   "place_id": "ChIJz4TXBb4_aTQRYNtHd93rPR0",
+   "maps": "https://maps.google.com/?cid=2107099537100757856"
+  }
+ },
+ {
+  "key": "taiwan|草根綠豆沙||台中",
+  "query": "草根綠豆沙 台中",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "草根豐味綠豆沙牛乳 - 逢甲店",
+   "address": "407臺中市西屯區西平里逢甲路22號",
+   "cid": "910398339529680960",
+   "place_id": "ChIJv4gZ5FUXaTQRQKjFX3diogw",
+   "maps": "https://maps.google.com/?cid=910398339529680960"
+  }
+ },
+ {
+  "key": "taiwan|鵝媽媽||台中",
+  "query": "鹅妈妈 台中 台中火車站附近",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "鵝媽媽",
+   "address": "403臺中市西區忠明里忠明里美村路一段52巷4號",
+   "cid": "11819590281762166275",
+   "place_id": "ChIJR8ntaJw9aTQRA9YXB72eB6Q",
+   "maps": "https://maps.google.com/?cid=11819590281762166275"
+  }
+ },
+ {
+  "key": "overseas|茶理王||",
+  "query": "茶理王",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "茶裏王",
+   "address": "239台灣新北市鶯歌區",
+   "cid": "12597509474804842465",
+   "place_id": "ChIJ25JRDKseaDQR4T9cdB9Y064",
+   "maps": "https://maps.google.com/?cid=12597509474804842465"
+  }
+ },
+ {
+  "key": "taiwan|鴨蔥||大安",
+  "query": "鴨蔥 大安 仁愛國小",
   "reasons": [
    "decision_target_changed"
   ],
@@ -13,22 +111,6 @@
    "cid": null,
    "place_id": null,
    "maps": null
-  }
- },
- {
-  "key": "taiwan|小柑橘|小柑橘|大安",
-  "query": "小柑橘 小柑橘 大安 仁愛國小",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "柑橘Shinn",
-   "address": "106臺北市大安區敦煌里仁愛路四段228-6號",
-   "cid": "13531080319060914542",
-   "place_id": "ChIJcXUAHc-rQjQRbrHnBNwNyLs",
-   "maps": "https://maps.google.com/?cid=13531080319060914542"
   }
  },
  {
@@ -45,6 +127,22 @@
    "cid": "12022767311126530454",
    "place_id": "ChIJK0Jn-WqpQjQRlgngjCtz2aY",
    "maps": "https://maps.google.com/?cid=12022767311126530454"
+  }
+ },
+ {
+  "key": "taiwan|佳佳冰品||木柵",
+  "query": "佳佳冰品 木柵",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "佳佳冰店",
+   "address": "116臺北市文山區樟腳里木新路二段245號",
+   "cid": "6664196972845025933",
+   "place_id": "ChIJGenNn9gBaDQRjUqpn9b7e1w",
+   "maps": "https://maps.google.com/?cid=6664196972845025933"
   }
  },
  {
@@ -109,6 +207,167 @@
    "cid": "4024438058915555275",
    "place_id": "ChIJiTMZaJQbaTQRy2c5mhet2Tc",
    "maps": "https://maps.google.com/?cid=4024438058915555275"
+  }
+ },
+ {
+  "key": "taiwan|一中街炭烤雞排||一中街",
+  "query": "一中街炭烤雞排 一中街",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "一中8兩碳烤雞排",
+   "address": "404臺中市北區新北里尊賢街9號",
+   "cid": "2837009920320872462",
+   "place_id": "ChIJMcXF4mg9aTQRDiD8zH0VXyc",
+   "maps": "https://maps.google.com/?cid=2837009920320872462"
+  }
+ },
+ {
+  "key": "taiwan|多多茶坊||一中街",
+  "query": "多多茶坊 一中街",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "多多茶坊",
+   "address": "404臺中市北區新北里尊賢街38號",
+   "cid": "12423360984458838767",
+   "place_id": "ChIJ60km_mg9aTQR78IdW_6kaKw",
+   "maps": "https://maps.google.com/?cid=12423360984458838767"
+  }
+ },
+ {
+  "key": "taiwan|湯棧||西屯區",
+  "query": "湯棧 西屯區",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "湯棧 公益店",
+   "address": "408臺中市南屯區溝墘里公益路二段248號",
+   "cid": "7240415808187134202",
+   "place_id": "ChIJacyxk0w9aTQR-vAd8dAfe2Q",
+   "maps": "https://maps.google.com/?cid=7240415808187134202"
+  }
+ },
+ {
+  "key": "taiwan|鮮道口福牛肉麵||西屯區",
+  "query": "鮮道口福牛肉麵 西屯區",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鮮道口福牛肉麵",
+   "address": "408臺中市南屯區田心里向心路99號",
+   "cid": "6069787237350656047",
+   "place_id": "ChIJySG9V249aTQRL0h8UFU3PFQ",
+   "maps": "https://maps.google.com/?cid=6069787237350656047"
+  }
+ },
+ {
+  "key": "taiwan|夜夜見來蛋包飯||南屯區",
+  "query": "夜夜見來蛋包飯 南屯區",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "夜夜見來蛋包飯",
+   "address": "402臺中市南區城隍里忠孝路200之1號",
+   "cid": "16587291559787533656",
+   "place_id": "ChIJd3_Thz09aTQRWJX4VsrlMeY",
+   "maps": "https://maps.google.com/?cid=16587291559787533656"
+  }
+ },
+ {
+  "key": "taiwan|合作新村阿貴麵店||南區",
+  "query": "合作新村阿貴麵店 南區",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "合作新村阿貴麵店",
+   "address": "號 No, No. 25自強街合作里東區臺中市401",
+   "cid": "8112900087253966690",
+   "place_id": "ChIJ5c_2Dls9aTQRYh8CN6XPlnA",
+   "maps": "https://maps.google.com/?cid=8112900087253966690"
+  }
+ },
+ {
+  "key": "taiwan|原萃||",
+  "query": "原萃",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "原萃平衡｜筋膜・結構・體態・運動・按摩",
+   "address": "221新北市汐止區崇德里茄苳路211號2樓",
+   "cid": "1383153611629854402",
+   "place_id": "ChIJn-0_CvxTXTQRwv7-quHyMRM",
+   "maps": "https://maps.google.com/?cid=1383153611629854402"
+  }
+ },
+ {
+  "key": "taiwan|台中一蘭||台中",
+  "query": "台中一蘭 台中",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "一蘭 台灣台中朝富店",
+   "address": "407024臺中市西屯區朝富路2號",
+   "cid": "8487010281968592614",
+   "place_id": "ChIJFek42YI9aTQR5mbTpeLqx3U",
+   "maps": "https://maps.google.com/?cid=8487010281968592614"
+  }
+ },
+ {
+  "key": "taiwan|禾豐地瓜球||台中",
+  "query": "禾豐地瓜球 台中 忠孝夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "忠孝夜市-Q禾豐邑地瓜球",
+   "address": "402臺中市南區城隍里忠孝路185號",
+   "cid": "3893326086502314706",
+   "place_id": "ChIJoZBz_Rk9aTQR0nK7rHLfBzY",
+   "maps": "https://maps.google.com/?cid=3893326086502314706"
+  }
+ },
+ {
+  "key": "taiwan|草根豐味||台中",
+  "query": "草根豐味 台中 台中火車站附近",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "東海超人氣👍草根豐味綠豆沙牛奶專門店現場買五送一/外送買十送一，歡迎來電預訂☎️！",
+   "address": "434臺中市龍井區新東里新興路3之1號",
+   "cid": "2785354802822065255",
+   "place_id": "ChIJ-2-QwCA-aTQRZyyji2-RpyY",
+   "maps": "https://maps.google.com/?cid=2785354802822065255"
   }
  }
 ]
