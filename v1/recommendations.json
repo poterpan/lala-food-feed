@@ -19,14 +19,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "奶凍捲",
-    "拔絲奶黃",
-    "大菠蘿",
-    "蒜蒜包",
-    "乳酪狀元餅",
+    "奶凍卷",
     "拔絲奶皇",
+    "起司乳酪狀元餅",
+    "切達乳酪餅",
+    "玉露狀元餅",
+    "奶凍捲",
     "麵包",
-    "奶凍卷"
+    "拔絲奶黃"
    ],
    "dishes": [
     {
@@ -35,22 +35,7 @@
      "n": 2
     },
     {
-     "name": "拔絲奶黃",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "大菠蘿",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "蒜蒜包",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "乳酪狀元餅",
+     "name": "奶凍卷",
      "opinion": "recommend",
      "n": 1
     },
@@ -60,12 +45,27 @@
      "n": 1
     },
     {
+     "name": "起司乳酪狀元餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "切達乳酪餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
      "name": "麵包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "奶凍卷",
+     "name": "拔絲奶黃",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "大菠蘿",
      "opinion": "recommend",
      "n": 1
     }
@@ -218,8 +218,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "花生口味",
-    "泡泡冰"
+    "泡泡冰",
+    "花生口味"
    ],
    "dishes": [
     {
@@ -589,9 +589,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "綠豆碰",
     "鳳梨酥",
-    "綠豆沙餅",
-    "綠豆碰"
+    "綠豆沙餅"
    ],
    "dishes": [
     {
@@ -840,8 +840,8 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "奶凍捲",
-    "芋泥的"
+    "芋泥的",
+    "奶凍捲"
    ],
    "dishes": [
     {
@@ -878,50 +878,6 @@
   ]
  },
  {
-  "id": "5687061897623410823",
-  "cid": "5687061897623410823",
-  "place_id": "ChIJGeXVHiUAaDQRh5iAH6qA7E4",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=5687061897623410823",
-  "name": "邀月茶坊Yaoyue Teahouse24H",
-  "address": "臺北市文山區指南里指南路三段40巷6號",
-  "city": "台北市",
-  "lat": 24.96743,
-  "lng": 121.597309,
-  "category": "飲料・咖啡・酒",
-  "brand": null,
-  "community": {
-   "recommendations": 3,
-   "recommenders": 3,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1796465803,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@bpxmhdr.zip/post/DgkWCxEETMq",
-   "https://www.threads.com/@lf2lemel/post/DgkA5yvkWNA",
-   "https://www.threads.com/@simple._.flavor__/post/Dgj_uxkmold",
-   "https://www.threads.com/@zeke_6973/post/Dgj_WhDIPqi"
-  ]
- },
- {
   "id": "13055923465570418478",
   "cid": "13055923465570418478",
   "place_id": "ChIJU26lnFCuQjQRLv8C_Df1L7U",
@@ -941,17 +897,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "紅糟肉圓",
-    "蚵仔煎"
+    "蚵仔煎",
+    "紅糟肉圓"
    ],
    "dishes": [
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -993,8 +949,8 @@
    "negative": 0,
    "items": [
     "蝦餅",
-    "頭頓蝦餅",
-    "煎蝦餅"
+    "煎蝦餅",
+    "頭頓蝦餅"
    ],
    "dishes": [
     {
@@ -1814,16 +1770,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "pizza",
     "辣楓糖培根",
-    "魯本辣牛"
+    "魯本辣牛",
+    "pizza"
    ],
    "dishes": [
-    {
-     "name": "pizza",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -1831,6 +1782,11 @@
     },
     {
      "name": "魯本辣牛",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
@@ -3330,6 +3286,51 @@
   "sources": [
    "https://www.threads.com/@albbba1118/post/DgKPPrNk-VV",
    "https://www.threads.com/@kmy_0221/post/DgK3HrtExMr"
+  ]
+ },
+ {
+  "id": "5687061897623410823",
+  "cid": "5687061897623410823",
+  "place_id": "ChIJGeXVHiUAaDQRh5iAH6qA7E4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=5687061897623410823",
+  "name": "邀月茶坊Yaoyue Teahouse24H",
+  "address": "臺北市文山區指南里指南路三段40巷6號",
+  "city": "台北市",
+  "lat": 24.96743,
+  "lng": 121.597309,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 1,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1796465803,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@bpxmhdr.zip/post/DgkWCxEETMq",
+   "https://www.threads.com/@hsu_chun03/post/Dgkc88HoCg0",
+   "https://www.threads.com/@lf2lemel/post/DgkA5yvkWNA",
+   "https://www.threads.com/@li7.qi._.2019424_/post/DgkK5-7o2Gv",
+   "https://www.threads.com/@simple._.flavor__/post/Dgj_uxkmold"
   ]
  },
  {
@@ -11675,8 +11676,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@1nuo.jpg/post/Dgj__ldIF71",
-   "https://www.threads.com/@zeke_6973/post/Dgj_WhDIPqi"
+   "https://www.threads.com/@1nuo.jpg/post/Dgj__ldIF71"
   ]
  },
  {
@@ -17304,8 +17304,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@1nuo.jpg/post/Dgj__ldIF71",
-   "https://www.threads.com/@zeke_6973/post/Dgj_WhDIPqi"
+   "https://www.threads.com/@1nuo.jpg/post/Dgj__ldIF71"
   ]
  },
  {
@@ -20177,8 +20176,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@seb.1__/post/DgkYFB7ET4v",
-   "https://www.threads.com/@zeke_6973/post/Dgj_WhDIPqi"
+   "https://www.threads.com/@seb.1__/post/DgkYFB7ET4v"
   ]
  },
  {

@@ -181,12 +181,12 @@
    "胖老爹55台": 1
   },
   "stance": {
-   "author:recommend": 13,
-   "other_user:recommend": 15,
+   "other_user:recommend": 16,
    "author:mention": 8,
+   "other_user:mention": 4,
+   "author:recommend": 13,
    "other_user:question": 2,
    "other_user:negative": 1,
-   "other_user:mention": 5,
    "other_user:mixed": 1
   },
   "experience": "visited",
@@ -213,7 +213,7 @@
     "n": 1
    }
   ],
-  "comment": "没吃过胖老爹55台杏鲍菇的朋友",
+  "comment": "我还是选胖老爹",
   "saved_branch_cids": [],
   "first_seen": "2026-09-18T01:16:09Z",
   "last_seen": "2026-12-05T09:10:21Z",
@@ -383,18 +383,26 @@
    "肯德基早餐": 1
   },
   "stance": {
-   "other_user:recommend": 11,
-   "other_user:question": 5,
+   "other_user:recommend": 12,
+   "other_user:question": 4,
    "author:mention": 6,
    "other_user:mention": 6,
-   "other_user:mixed": 2,
-   "other_user:negative": 3,
+   "other_user:mixed": 1,
+   "other_user:negative": 4,
    "author:mixed": 1
   },
   "experience": "visited",
   "author_recommends": false,
-  "items": [],
-  "dishes": [],
+  "items": [
+   "炸鸡"
+  ],
+  "dishes": [
+   {
+    "name": "炸鸡",
+    "opinion": "mention",
+    "n": 1
+   }
+  ],
   "saved_branch_cids": [],
   "first_seen": "2026-09-16T14:41:40Z",
   "last_seen": "2026-12-05T15:06:39Z",
@@ -893,7 +901,7 @@
  {
   "brand": "50嵐",
   "names_in_threads": {
-   "50嵐": 9,
+   "50嵐": 10,
    "50岚": 4
   },
   "stance": {
@@ -901,7 +909,8 @@
    "author:recommend": 2,
    "other_user:mention": 2,
    "other_user:question": 2,
-   "author:mention": 5
+   "author:mention": 5,
+   "author:mixed": 1
   },
   "experience": "visited",
   "author_recommends": true,
@@ -910,21 +919,28 @@
    "八冰绿",
    "柠檬绿",
    "拿铁",
+   "柚子茶",
+   "柠檬茶",
    "拿铁类"
   ],
   "dishes": [
+   {
+    "name": "八冰绿",
+    "opinion": "recommend",
+    "n": 2
+   },
    {
     "name": "四季奶青",
     "opinion": "recommend",
     "n": 1
    },
    {
-    "name": "八冰绿",
+    "name": "柠檬绿",
     "opinion": "recommend",
     "n": 1
    },
    {
-    "name": "柠檬绿",
+    "name": "柠檬茶",
     "opinion": "recommend",
     "n": 1
    },
@@ -937,13 +953,18 @@
     "name": "拿铁类",
     "opinion": "mention",
     "n": 1
+   },
+   {
+    "name": "柚子茶",
+    "opinion": "negative",
+    "n": 1
    }
   ],
   "comment": "我最爱50岚",
   "saved_branch_cids": [],
   "first_seen": "2026-09-28T15:43:29Z",
-  "last_seen": "2026-12-05T08:30:53Z",
-  "mentions": 13,
+  "last_seen": "2026-12-05T08:37:22Z",
+  "mentions": 14,
   "sources": [
    "https://www.threads.com/@biophilia0319/post/DgP5W_cGK-2",
    "https://www.threads.com/@felix1256890/post/Dd1iLCpmHV-",
@@ -957,7 +978,8 @@
    "https://www.threads.com/@zeke_6973/post/DfQznchAUy6",
    "https://www.threads.com/@zeke_6973/post/DgP5gROoMRx",
    "https://www.threads.com/@zeke_6973/post/DgQQ5b1k5vE",
-   "https://www.threads.com/@zeke_6973/post/DgRR2Sek-xM"
+   "https://www.threads.com/@zeke_6973/post/DgRR2Sek-xM",
+   "https://www.threads.com/@zeke_6973/post/Dgj3doyER7T"
   ],
   "branch_count": null,
   "branches": []
@@ -2213,7 +2235,7 @@
   "stance": {
    "other_user:recommend": 2,
    "author:recommend": 1,
-   "other_user:negative": 1
+   "other_user:mention": 1
   },
   "experience": "planned",
   "author_recommends": true,
