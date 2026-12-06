@@ -1,21 +1,5 @@
 [
  {
-  "key": "taiwan|好小子||台中",
-  "query": "好小子 台中 台中火車站附近",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 9,
-  "by_author": true,
-  "candidate": {
-   "name": "好小子擔仔麵",
-   "address": "407臺中市西屯區何成里大墩路971號",
-   "cid": "13011378971171933859",
-   "place_id": "ChIJadhxz489aTQRo86wrjy0kbQ",
-   "maps": "https://maps.google.com/?cid=13011378971171933859"
-  }
- },
- {
   "key": "taiwan|午後紅茶||",
   "query": "午後紅茶",
   "reasons": [
@@ -73,11 +57,43 @@
   "mentions": 2,
   "by_author": true,
   "candidate": {
-   "name": "鵝媽媽",
-   "address": "403臺中市西區忠明里忠明里美村路一段52巷4號",
-   "cid": "11819590281762166275",
-   "place_id": "ChIJR8ntaJw9aTQRA9YXB72eB6Q",
-   "maps": "https://maps.google.com/?cid=11819590281762166275"
+   "name": "鵝媽媽鵝肉",
+   "address": "407臺中市西屯區何德里西屯路二段62號",
+   "cid": "14431212973797834017",
+   "place_id": "ChIJq6q60oA9aTQRIX06Zb33Rcg",
+   "maps": "https://maps.google.com/?cid=14431212973797834017"
+  }
+ },
+ {
+  "key": "taiwan|大面炒||博愛停車場",
+  "query": "大面炒 博爱停车场",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "花枝焿·大麵炒",
+   "address": "200基隆市仁愛區玉田里仁三路攤位號第40號",
+   "cid": "5416869853415620618",
+   "place_id": "ChIJZ5RrjBVOXTQRCkBcj26WLEs",
+   "maps": "https://maps.google.com/?cid=5416869853415620618"
+  }
+ },
+ {
+  "key": "taiwan|曾記鍋貼||廟口",
+  "query": "曾記鍋貼 廟口 慶安宮",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "曾家鍋貼店",
+   "address": "200基隆市仁愛區新店里忠二路3之2號",
+   "cid": "3063692615264304176",
+   "place_id": "ChIJr6u9vBVOXTQRMPzQkTNshCo",
+   "maps": "https://maps.google.com/?cid=3063692615264304176"
   }
  },
  {
@@ -191,6 +207,22 @@
    "cid": "17711865879420217421",
    "place_id": "ChIJwyGqJtqrQjQRTSg0BC0wzfU",
    "maps": "https://maps.google.com/?cid=17711865879420217421"
+  }
+ },
+ {
+  "key": "taiwan|北方館||中國醫",
+  "query": "北方館 中國醫",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "北方麵館",
+   "address": "403臺中市西區四維街43號",
+   "cid": "16358843442968017812",
+   "place_id": "cid:16358843442968017812",
+   "maps": "https://maps.google.com/?cid=16358843442968017812"
   }
  },
  {
