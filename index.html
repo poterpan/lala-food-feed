@@ -10,8 +10,8 @@ code{font-size:13px;background:#f5f5f5;padding:1px 4px;border-radius:4px;word-br
 </style></head><body>
 <h1>lala-food-feed</h1>
 <p class="sub">從拉拉熊（<a href="https://www.threads.com/@zeke_6973">@zeke_6973</a>）的 Threads 貼文、留言與收藏清單自動整理的店家資料。</p>
-<p>最後更新：<b>2026-12-06 09:11（台灣時間）</b>　更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）　格式：<code>lala-food-feed/v1</code></p>
-<div class="stats"><span>店家 <b>984</b></span><span>拉拉熊吃過 <b>149</b></span><span>拉拉熊推薦 <b>149</b></span><span>網友推薦 <b>530</b></span><span>拉拉熊收藏 <b>323</b></span><span>連鎖品牌 <b>262</b></span><span>美食貼文 <b>468</b></span></div>
+<p>最後更新：<b>2026-12-06 17:36（台灣時間）</b>　更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）　格式：<code>lala-food-feed/v1</code></p>
+<div class="stats"><span>店家 <b>1014</b></span><span>拉拉熊吃過 <b>149</b></span><span>拉拉熊推薦 <b>124</b></span><span>網友推薦 <b>579</b></span><span>拉拉熊收藏 <b>323</b></span><span>連鎖品牌 <b>263</b></span><span>美食貼文 <b>471</b></span></div>
 
 <p>待審核：<a href="review/"><b>11</b> 筆</a>（自動判斷沒把握的店家，人工確認後才會收錄）</p>
 
@@ -22,7 +22,7 @@ code{font-size:13px;background:#f5f5f5;padding:1px 4px;border-radius:4px;word-br
 <tr><td><a href="v1/recommendations.json"><code>https://poterpan.github.io/lala-food-feed/v1/recommendations.json</code></a></td><td>社群推薦：網友推薦給拉拉熊、他還沒吃過的店，依推薦人數與他的反應（想去、記下來）排序</td></tr>
 <tr><td><a href="v1/brands.json"><code>https://poterpan.github.io/lala-food-feed/v1/brands.json</code></a></td><td>連鎖品牌層級的推薦（拉拉熊推了某品牌但沒說哪間分店），附必點、原話、已知分店</td></tr>
 <tr><td><a href="v1/evidence.json"><code>https://poterpan.github.io/lala-food-feed/v1/evidence.json</code></a></td><td>每一條證據：哪家店或品牌、拉拉熊或網友、立場、拉拉熊原話（逐字）、原文連結、日期</td></tr>
-<tr><td><a href="v1/posts.json"><code>https://poterpan.github.io/lala-food-feed/v1/posts.json</code></a></td><td>拉拉熊提到店家的每篇貼文與回覆，以及各自連到哪些店（venue_ids；正式介紹的店在 about_venue_ids）</td></tr>
+<tr><td><a href="v1/posts.json"><code>https://poterpan.github.io/lala-food-feed/v1/posts.json</code></a></td><td>拉拉熊提到店家的每篇貼文與回覆，以及各自連到哪些店（venue_ids；正式介紹的店在 about_venue_ids）；回覆別人留言的，reply_to 帶那則留言（帳號、內文、連結）</td></tr>
 <tr><td><a href="v1/meta.json"><code>https://poterpan.github.io/lala-food-feed/v1/meta.json</code></a></td><td>產生時間、各項數量、因條件不足沒收錄的店與原因</td></tr>
 <tr><td><a href="v1/schema/"><code>https://poterpan.github.io/lala-food-feed/v1/schema/</code></a></td><td>以上檔案的 JSON Schema</td></tr>
 </table>
@@ -45,11 +45,12 @@ code{font-size:13px;background:#f5f5f5;padding:1px 4px;border-radius:4px;word-br
 <tr><td><code>cid</code></td><td>Google 地點 CID；中國大陸（高德）的店為 null，lala/ 相容檔案不收這些店</td></tr>
 <tr><td><code>place_id</code></td><td>Google Places place_id；只來自收藏清單的店、高德的店為 null</td></tr>
 <tr><td><code>amap_id</code></td><td>高德 POI ID（中國大陸的店），其餘為 null</td></tr>
-<tr><td><code>maps_url</code></td><td>開啟地圖的連結：Google 地圖，或中國大陸的店用高德（手機會開高德 App）</td></tr>
+<tr><td><code>maps_url</code></td><td>開啟地圖的連結：Google 地圖，或中國大陸的店用高德的網頁版店家頁（頁面上有開 App 的按鈕）</td></tr>
 <tr><td><code>name / address / city / lat / lng / category</code></td><td>店名、地址、縣市（台灣以外是城市或國家，如廈門、澳門、日本；都比不到才是「其他」）、座標、分類</td></tr>
 <tr><td><code>brand</code></td><td>所屬連鎖品牌（不是連鎖則為 null）</td></tr>
 <tr><td><code>author.visited</code></td><td>拉拉熊說過或照片顯示他吃過</td></tr>
 <tr><td><code>author.recommends</code></td><td>拉拉熊本人的推薦多於負評為 true，相反為 false，沒表態為 null</td></tr>
+<tr><td><code>author.planned</code></td><td>拉拉熊說想去、記下來、還沒去（沒吃過時才為 true）；他對網友推薦回「我要吃」「記下」只算想去，不算推薦</td></tr>
 <tr><td><code>author.saved / saved_at / saved_note</code></td><td>是否在拉拉熊分享的任一 Google 地圖清單、加入時間（Unix 秒）、他在清單上的備註</td></tr>
 <tr><td><code>author.lists</code></td><td>在哪幾份清單：id、title、meaning（saved＝收藏；recommended＝他說平常會去吃，算吃過且推薦）</td></tr>
 <tr><td><code>basis</code></td><td>依據：threads（Threads 上有提到）、saved_list（在收藏清單）</td></tr>
@@ -67,6 +68,6 @@ code{font-size:13px;background:#f5f5f5;padding:1px 4px;border-radius:4px;word-br
 
 <h2>資料怎麼來的</h2>
 <p>每次更新會抓拉拉熊的新貼文與回覆，用 LLM 從文字、照片、留言裡的「這是哪家？」問答認出店家，再對應到 Google 地圖的店家（CID）。
-Threads 上的店只收錄有把握的結果；這一版因條件不足沒收錄的：店名對不上 85 家、只有待審核的提及 12 家、泛稱或地名 2 家、連鎖店無分店證據 1 家、只有網友差評 6 家。收藏清單直接來自拉拉熊本人分享的 Google 地圖清單。</p>
+Threads 上的店只收錄有把握的結果；這一版因條件不足沒收錄的：店名對不上 89 家、只有待審核的提及 11 家、泛稱或地名 2 家、連鎖店無分店證據 1 家、只有網友差評 6 家。收藏清單直接來自拉拉熊本人分享的 Google 地圖清單。</p>
 <p>每一筆 Threads 證據都附原文連結，可以逐筆檢查。<a href="https://github.com/poterpan/lala-food-feed">GitHub repo</a></p>
 </body></html>

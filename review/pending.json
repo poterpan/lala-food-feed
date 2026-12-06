@@ -6,61 +6,13 @@
    "area_mismatch"
   ],
   "mentions": 2,
-  "by_author": true,
+  "by_author": false,
   "candidate": {
    "name": "大碗公牛肉麵",
    "address": "116臺北市文山區華興里木柵路一段294號",
    "cid": "3226560126844160486",
    "place_id": "ChIJkdnIVAqqQjQR5kn8HlcLxyw",
    "maps": "https://maps.google.com/?cid=3226560126844160486"
-  }
- },
- {
-  "key": "taiwan|食鼎鵝肉||貓空",
-  "query": "食鼎鵝肉 貓空 政大門口",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "食鼎鵝肉",
-   "address": "116臺北市文山區萬興里萬壽路7號",
-   "cid": "1450173801179942844",
-   "place_id": "ChIJK1s2ixerQjQRvI_oiWMNIBQ",
-   "maps": "https://maps.google.com/?cid=1450173801179942844"
-  }
- },
- {
-  "key": "taiwan|阿里郎||貓空",
-  "query": "阿里郎 貓空 政大門口",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "阿里郎韓國小吃",
-   "address": "116臺北市文山區萬興里指南路二段31號",
-   "cid": "6538853153712029532",
-   "place_id": "ChIJlVNNNHqqQjQRXL9yiUysvlo",
-   "maps": "https://maps.google.com/?cid=6538853153712029532"
-  }
- },
- {
-  "key": "taiwan|浪速食舖||貓空",
-  "query": "浪速食舖 貓空 政大門口",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "浪速食鋪",
-   "address": "116臺北市文山區政大里指南路二段119巷16號隔壁",
-   "cid": "14636271403616200831",
-   "place_id": "ChIJ9eGIkkurQjQRf2jAmEt7Hss",
-   "maps": "https://maps.google.com/?cid=14636271403616200831"
   }
  },
  {
@@ -173,6 +125,54 @@
    "cid": "4024438058915555275",
    "place_id": "ChIJiTMZaJQbaTQRy2c5mhet2Tc",
    "maps": "https://maps.google.com/?cid=4024438058915555275"
+  }
+ },
+ {
+  "key": "taiwan|食鼎鵝肉||貓空",
+  "query": "食鼎鵝肉 貓空 政大門口",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "食鼎鵝肉",
+   "address": "116臺北市文山區萬興里萬壽路7號",
+   "cid": "1450173801179942844",
+   "place_id": "ChIJK1s2ixerQjQRvI_oiWMNIBQ",
+   "maps": "https://maps.google.com/?cid=1450173801179942844"
+  }
+ },
+ {
+  "key": "taiwan|阿里郎||貓空",
+  "query": "阿里郎 貓空 政大門口",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "阿里郎韓國小吃",
+   "address": "116臺北市文山區萬興里指南路二段31號",
+   "cid": "6538853153712029532",
+   "place_id": "ChIJlVNNNHqqQjQRXL9yiUysvlo",
+   "maps": "https://maps.google.com/?cid=6538853153712029532"
+  }
+ },
+ {
+  "key": "taiwan|浪速食舖||貓空",
+  "query": "浪速食舖 貓空 政大門口",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "浪速食鋪",
+   "address": "116臺北市文山區政大里指南路二段119巷16號隔壁",
+   "cid": "14636271403616200831",
+   "place_id": "ChIJ9eGIkkurQjQRf2jAmEt7Hss",
+   "maps": "https://maps.google.com/?cid=14636271403616200831"
   }
  }
 ]

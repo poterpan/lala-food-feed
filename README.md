@@ -3,7 +3,7 @@
 從拉拉熊（[@zeke_6973](https://www.threads.com/@zeke_6973)）的 Threads 貼文、留言與收藏清單自動整理的店家資料。
 
 - 說明頁：https://poterpan.github.io/lala-food-feed/
-- 最後更新：2026-12-06 09:11（台灣時間）；更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）
+- 最後更新：2026-12-06 17:36（台灣時間）；更新頻率：每天 03:30、12:30、18:30、22:30（台灣時間）
 
 ## v1：標準格式（推薦）
 
@@ -13,7 +13,7 @@
 | [`v1/recommendations.json`](https://poterpan.github.io/lala-food-feed/v1/recommendations.json) | 社群推薦：網友推薦給拉拉熊、他還沒吃過的店，依推薦人數與他的反應（想去、記下來）排序 |
 | [`v1/brands.json`](https://poterpan.github.io/lala-food-feed/v1/brands.json) | 連鎖品牌層級的推薦（拉拉熊推了某品牌但沒說哪間分店），附必點、原話、已知分店 |
 | [`v1/evidence.json`](https://poterpan.github.io/lala-food-feed/v1/evidence.json) | 每一條證據：哪家店或品牌、拉拉熊或網友、立場、拉拉熊原話（逐字）、原文連結、日期 |
-| [`v1/posts.json`](https://poterpan.github.io/lala-food-feed/v1/posts.json) | 拉拉熊提到店家的每篇貼文與回覆，以及各自連到哪些店（venue_ids；正式介紹的店在 about_venue_ids） |
+| [`v1/posts.json`](https://poterpan.github.io/lala-food-feed/v1/posts.json) | 拉拉熊提到店家的每篇貼文與回覆，以及各自連到哪些店（venue_ids；正式介紹的店在 about_venue_ids）；回覆別人留言的，reply_to 帶那則留言（帳號、內文、連結） |
 | [`v1/meta.json`](https://poterpan.github.io/lala-food-feed/v1/meta.json) | 產生時間、各項數量、因條件不足沒收錄的店與原因 |
 | [`v1/schema/`](https://poterpan.github.io/lala-food-feed/v1/schema/) | 以上檔案的 JSON Schema |
 
@@ -37,11 +37,12 @@
 | `cid` | Google 地點 CID；中國大陸（高德）的店為 null，lala/ 相容檔案不收這些店 |
 | `place_id` | Google Places place_id；只來自收藏清單的店、高德的店為 null |
 | `amap_id` | 高德 POI ID（中國大陸的店），其餘為 null |
-| `maps_url` | 開啟地圖的連結：Google 地圖，或中國大陸的店用高德（手機會開高德 App） |
+| `maps_url` | 開啟地圖的連結：Google 地圖，或中國大陸的店用高德的網頁版店家頁（頁面上有開 App 的按鈕） |
 | `name / address / city / lat / lng / category` | 店名、地址、縣市（台灣以外是城市或國家，如廈門、澳門、日本；都比不到才是「其他」）、座標、分類 |
 | `brand` | 所屬連鎖品牌（不是連鎖則為 null） |
 | `author.visited` | 拉拉熊說過或照片顯示他吃過 |
 | `author.recommends` | 拉拉熊本人的推薦多於負評為 true，相反為 false，沒表態為 null |
+| `author.planned` | 拉拉熊說想去、記下來、還沒去（沒吃過時才為 true）；他對網友推薦回「我要吃」「記下」只算想去，不算推薦 |
 | `author.saved / saved_at / saved_note` | 是否在拉拉熊分享的任一 Google 地圖清單、加入時間（Unix 秒）、他在清單上的備註 |
 | `author.lists` | 在哪幾份清單：id、title、meaning（saved＝收藏；recommended＝他說平常會去吃，算吃過且推薦） |
 | `basis` | 依據：threads（Threads 上有提到）、saved_list（在收藏清單） |

@@ -32,6 +32,32 @@
      "null"
     ]
    },
+   "reply_to": {
+    "type": [
+     "object",
+     "null"
+    ],
+    "required": [
+     "handle"
+    ],
+    "properties": {
+     "handle": {
+      "type": "string"
+     },
+     "text": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   },
    "venue_ids": {
     "type": "array",
     "items": {

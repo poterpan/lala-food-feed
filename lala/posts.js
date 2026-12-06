@@ -1411,6 +1411,13 @@ window.LALA_POSTS = {
    "text": "没错没错，我感觉超好吃还健康哈哈哈哈"
   }
  ],
+ "12464670497103083341": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DfrxzNhAclw",
+   "date": "2026-11-13",
+   "text": "都吃过了哈哈哈"
+  }
+ ],
  "17018212511394121887": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfrxzNhAclw",

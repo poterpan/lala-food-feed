@@ -19,25 +19,20 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "起司乳酪狀元餅",
     "奶凍捲",
     "拔絲奶黃",
     "大菠蘿",
     "蒜蒜包",
     "乳酪狀元餅",
-    "奶凍卷",
-    "切達乳酪餅"
+    "拔絲奶皇",
+    "麵包",
+    "奶凍卷"
    ],
    "dishes": [
     {
      "name": "奶凍捲",
      "opinion": "recommend",
      "n": 2
-    },
-    {
-     "name": "起司乳酪狀元餅",
-     "opinion": "recommend",
-     "n": 1
     },
     {
      "name": "拔絲奶黃",
@@ -60,12 +55,17 @@
      "n": 1
     },
     {
-     "name": "奶凍卷",
+     "name": "拔絲奶皇",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "切達乳酪餅",
+     "name": "麵包",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "奶凍卷",
      "opinion": "recommend",
      "n": 1
     }
@@ -74,6 +74,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795913878,
    "saved_note": null,
@@ -122,6 +123,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795603357,
    "saved_note": null,
@@ -178,6 +180,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -215,8 +218,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "泡泡冰",
-    "花生口味"
+    "花生口味",
+    "泡泡冰"
    ],
    "dishes": [
     {
@@ -234,6 +237,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -275,6 +279,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -310,18 +315,18 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "台式牛排",
     "飲料機",
-    "冰品"
+    "冰品",
+    "台式牛排"
    ],
    "dishes": [
     {
-     "name": "台式牛排",
+     "name": "冰品",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "冰品",
+     "name": "台式牛排",
      "opinion": "recommend",
      "n": 1
     },
@@ -335,6 +340,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -380,6 +386,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795533984,
    "saved_note": null,
@@ -423,6 +430,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -469,6 +477,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -544,6 +553,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -604,6 +614,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -648,6 +659,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795412924,
    "saved_note": null,
@@ -691,6 +703,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -735,6 +748,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -785,6 +799,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1794286009,
    "saved_note": null,
@@ -844,6 +859,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795914098,
    "saved_note": null,
@@ -886,6 +902,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1796465803,
    "saved_note": null,
@@ -943,6 +960,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -974,18 +992,18 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "頭頓蝦餅",
     "蝦餅",
+    "頭頓蝦餅",
     "煎蝦餅"
    ],
    "dishes": [
     {
-     "name": "頭頓蝦餅",
+     "name": "蝦餅",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蝦餅",
+     "name": "頭頓蝦餅",
      "opinion": "recommend",
      "n": 1
     },
@@ -999,6 +1017,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1043,6 +1062,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1093,6 +1113,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1102,6 +1123,43 @@
    "https://www.threads.com/@fjakfljkaf/post/DgD7rF3nwI5",
    "https://www.threads.com/@jason.5789_/post/DgLH2FSn4BD",
    "https://www.threads.com/@zeke_6973/post/DgLICzvgZ_s"
+  ]
+ },
+ {
+  "id": "5309538017555455550",
+  "cid": "5309538017555455550",
+  "place_id": "ChIJT8x8bMurQjQRPh7TIbJEr0k",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=5309538017555455550",
+  "name": "格登炸雞",
+  "address": "台北市大安区通化街39巷50弄35號金興發巷內/冰火湯圓隔壁",
+  "city": "台北市",
+  "lat": 25.030184,
+  "lng": 121.555381,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "planned",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@calvin.j.ku/post/DdZP2Vik2oz",
+   "https://www.threads.com/@icq150220/post/DeKD2Tvm8YX",
+   "https://www.threads.com/@zeke_6973/post/DdZP50ngZcb"
   ]
  },
  {
@@ -1137,6 +1195,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1794629936,
    "saved_note": null,
@@ -1193,6 +1252,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795348440,
    "saved_note": null,
@@ -1236,6 +1296,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1791721438,
    "saved_note": null,
@@ -1286,6 +1347,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1322,6 +1384,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1332,6 +1395,57 @@
    "https://www.threads.com/@oscarhsu1223/post/DgLFcjdk3hl",
    "https://www.threads.com/@zeke_6973/post/DgHrr60ICOP",
    "https://www.threads.com/@zeke_6973/post/DgLFkChgZnQ"
+  ]
+ },
+ {
+  "id": "14171849722852295585",
+  "cid": "14171849722852295585",
+  "place_id": "ChIJBQnTEIsBaDQRoUPUvDyGrMQ",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14171849722852295585",
+  "name": "頂呱呱",
+  "address": "新北市新店區新生里北新路一段265號",
+  "city": "新北市",
+  "lat": 24.966471,
+  "lng": 121.540891,
+  "category": "其他美食",
+  "brand": "頂呱呱",
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "planned",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "台式炸雞",
+    "呱呱包"
+   ],
+   "dishes": [
+    {
+     "name": "台式炸雞",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "呱呱包",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@judy711117/post/DdZCvj1iS3f",
+   "https://www.threads.com/@tkkfriedchicken.tw/post/DdaSGlnAl3x",
+   "https://www.threads.com/@zeke_6973/post/DdZCzbZAUtp"
   ]
  },
  {
@@ -1359,6 +1473,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1403,6 +1518,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1464,6 +1580,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1499,6 +1616,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795917651,
    "saved_note": null,
@@ -1514,6 +1632,50 @@
    "https://www.threads.com/@leeiuhachu/post/DgT5TthmiDL",
    "https://www.threads.com/@qaz90004/post/DgSxC9DkyGP",
    "https://www.threads.com/@quwwwennn/post/DgSs0Skknkg"
+  ]
+ },
+ {
+  "id": "12940327846096104915",
+  "cid": "12940327846096104915",
+  "place_id": "ChIJ58CuY3WrQjQR022nf51HlbM",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12940327846096104915",
+  "name": "珍好鍋貼",
+  "address": "臺北市南港區萬福里玉成街128號",
+  "city": "台北市",
+  "lat": 25.045016,
+  "lng": 121.582871,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 3,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "鍋貼"
+   ],
+   "dishes": [
+    {
+     "name": "鍋貼",
+     "opinion": "recommend",
+     "n": 2
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@fairy_______june/post/DgmA5zgkoix",
+   "https://www.threads.com/@jillhoney0910/post/DgKVO6ik4qg"
   ]
  },
  {
@@ -1549,6 +1711,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1584,6 +1747,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1619,6 +1783,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1674,6 +1839,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1717,6 +1883,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1752,6 +1919,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1791805139,
    "saved_note": null,
@@ -1800,7 +1968,8 @@
   },
   "author": {
    "visited": false,
-   "recommends": false,
+   "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1847,6 +2016,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1855,6 +2025,57 @@
   "sources": [
    "https://www.threads.com/@maxsjshsn/post/DgPrLa3k7FR",
    "https://www.threads.com/@zkaaweeee/post/DgcxglUkS-s"
+  ]
+ },
+ {
+  "id": "11568144381552945742",
+  "cid": "11568144381552945742",
+  "place_id": "ChIJv4dK1lirQjQRTurkPAZOiqA",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=11568144381552945742",
+  "name": "北大荒水餃店",
+  "address": "臺北市南港區南港里南港路一段201號",
+  "city": "台北市",
+  "lat": 25.055094,
+  "lng": 121.611678,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 1,
+   "items": [
+    "水餃",
+    "滷味"
+   ],
+   "dishes": [
+    {
+     "name": "水餃",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "滷味",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@kittygogoro01/post/Dgl09CxgNiL",
+   "https://www.threads.com/@leopard.1105858/post/Dgl2raCEo5i",
+   "https://www.threads.com/@maiikuo/post/DgKYCUdk0Kb"
   ]
  },
  {
@@ -1890,6 +2111,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1898,6 +2120,94 @@
   "sources": [
    "https://www.threads.com/@cat.cat.cat.030/post/Ddjejr8iesD",
    "https://www.threads.com/@x1n22o_/post/DfjEMwsoPI2"
+  ]
+ },
+ {
+  "id": "389626326695687182",
+  "cid": "389626326695687182",
+  "place_id": "ChIJY6B9AfYBaDQRDjTWbRQ7aAU",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=389626326695687182",
+  "name": "可口豬腳大王",
+  "address": "新北市新店區大同里北新路三段119號",
+  "city": "新北市",
+  "lat": 24.982436,
+  "lng": 121.541145,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@chunghuang/post/DfBKcAwk_0X",
+   "https://www.threads.com/@hero_tattoo_tw/post/DfAXSGVEvyX",
+   "https://www.threads.com/@zeke_6973/post/DfAWf2_gYxU"
+  ]
+ },
+ {
+  "id": "15815193535489451926",
+  "cid": "15815193535489451926",
+  "place_id": "ChIJbRnpzE36ZzQRlifnYLraets",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=15815193535489451926",
+  "name": "吳記花生捲冰淇淋",
+  "address": "宜蘭縣礁溪鄉大忠村礁溪路四段128號",
+  "city": "宜蘭縣",
+  "lat": 24.821168,
+  "lng": 121.769817,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "花生捲冰淇淋"
+   ],
+   "dishes": [
+    {
+     "name": "花生捲冰淇淋",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1795918761,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@_.bibicoin._/post/DgUNwWtEkXL",
+   "https://www.threads.com/@chia_yu1001/post/DgStJGZkoTA",
+   "https://www.threads.com/@zeke_6973/post/DgUMxCDoDkX"
   ]
  },
  {
@@ -1939,6 +2249,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -1995,6 +2306,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795932457,
    "saved_note": null,
@@ -2050,6 +2362,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1790679645,
    "saved_note": null,
@@ -2094,6 +2407,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2129,6 +2443,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2164,6 +2479,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2172,6 +2488,42 @@
   "sources": [
    "https://www.threads.com/@c.h.h986429/post/DdvsuDpGuN-",
    "https://www.threads.com/@lv_0930/post/DeuMp1zE6aX"
+  ]
+ },
+ {
+  "id": "3898996444137238372",
+  "cid": "3898996444137238372",
+  "place_id": "ChIJYbCtg9wXaTQRZK9PsZsEHDY",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=3898996444137238372",
+  "name": "徐家莊手打麵",
+  "address": "臺中市北屯區平德里北平路三段32號",
+  "city": "台中市",
+  "lat": 24.171076,
+  "lng": 120.680186,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG",
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -2199,6 +2551,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2234,6 +2587,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2264,17 +2618,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "仙草",
-    "冷的小湯圓"
+    "冷的小湯圓",
+    "仙草"
    ],
    "dishes": [
     {
-     "name": "仙草",
+     "name": "冷的小湯圓",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "冷的小湯圓",
+     "name": "仙草",
      "opinion": "recommend",
      "n": 1
     }
@@ -2283,6 +2637,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2319,6 +2674,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1791900062,
    "saved_note": null,
@@ -2360,6 +2716,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2410,6 +2767,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2418,6 +2776,43 @@
   "sources": [
    "https://www.threads.com/@molu_0120/post/De_3ZKWlD9d",
    "https://www.threads.com/@ttj0492/post/DdtNK6Ykmh7"
+  ]
+ },
+ {
+  "id": "4240578134953601438",
+  "cid": "4240578134953601438",
+  "place_id": "ChIJY1WBXsOrQjQRnqkyoFiP2To",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=4240578134953601438",
+  "name": "村子口",
+  "address": "臺北市松山區敦化里八德路三段12巷52弄34號",
+  "city": "台北市",
+  "lat": 25.046071,
+  "lng": 121.549616,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@bathing_pool_19981223/post/DgHsz5xE75J",
+   "https://www.threads.com/@f730103f/post/Df06cGJmhgQ",
+   "https://www.threads.com/@zeke_6973/post/DfzyUXtGuLv"
   ]
  },
  {
@@ -2453,6 +2848,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1794059103,
    "saved_note": null,
@@ -2494,6 +2890,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2530,6 +2927,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2565,6 +2963,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2608,6 +3007,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2652,6 +3052,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795768679,
    "saved_note": null,
@@ -2694,6 +3095,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2737,6 +3139,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2772,6 +3175,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2816,6 +3220,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2824,6 +3229,57 @@
   "sources": [
    "https://www.threads.com/@shion_1405/post/DdarWyzEwn7",
    "https://www.threads.com/@tien_cheer/post/DgNJC1jykZU"
+  ]
+ },
+ {
+  "id": "4194183315977915863",
+  "cid": "4194183315977915863",
+  "place_id": "ChIJjcZR1z-pQjQR1827D4G7NDo",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=4194183315977915863",
+  "name": "許仔豬腳麵線",
+  "address": "臺北市大同區延平里保安街49巷17號",
+  "city": "台北市",
+  "lat": 25.060511,
+  "lng": 121.511948,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "湯頭"
+   ],
+   "dishes": [
+    {
+     "name": "湯頭",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1795181573,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@celestine_zzzz/post/DfICs9gmX5P",
+   "https://www.threads.com/@shenmiii/post/Ddf0RqwCZZS",
+   "https://www.threads.com/@zeke_6973/post/DfH5ZPXATht"
   ]
  },
  {
@@ -2859,6 +3315,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1790933862,
    "saved_note": null,
@@ -2900,6 +3357,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2943,6 +3401,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -2992,6 +3451,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3035,6 +3495,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3081,6 +3542,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3124,6 +3586,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3159,6 +3622,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3202,6 +3666,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1791956043,
    "saved_note": null,
@@ -3252,6 +3717,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795627739,
    "saved_note": null,
@@ -3293,6 +3759,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3336,6 +3803,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3371,6 +3839,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3406,6 +3875,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3449,6 +3919,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3457,6 +3928,87 @@
   "sources": [
    "https://www.threads.com/@jenny134453/post/DgL4jHqE0FR",
    "https://www.threads.com/@zeke_6973/post/DgL4v5lIB6F"
+  ]
+ },
+ {
+  "id": "16120519526898833584",
+  "cid": "16120519526898833584",
+  "place_id": "ChIJQcFtsIU9aTQRsJiNexmXt98",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16120519526898833584",
+  "name": "古猗園灌湯包",
+  "address": "臺中市西屯區何厝里漢口路一段71號",
+  "city": "台中市",
+  "lat": 24.161399,
+  "lng": 120.656569,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "planned",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@twoyue0602/post/DgkhiQLkV8D",
+   "https://www.threads.com/@zeke_6973/post/DgluzIZoLns"
+  ]
+ },
+ {
+  "id": "16538391595501981329",
+  "cid": "16538391595501981329",
+  "place_id": "ChIJp5aWmoupQjQRkY4zLogrhOU",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16538391595501981329",
+  "name": "台大牛莊",
+  "address": "臺北市中正區文盛里羅斯福路三段286巷4弄4號",
+  "city": "台北市",
+  "lat": 25.016047,
+  "lng": 121.532111,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "planned",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "猪脚饭"
+   ],
+   "dishes": [
+    {
+     "name": "猪脚饭",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@jupiterstuart_/post/DfAX15qn4yi",
+   "https://www.threads.com/@zeke_6973/post/DfAWf2_gYxU",
+   "https://www.threads.com/@zeke_6973/post/DfAX6EgAab7"
   ]
  },
  {
@@ -3492,6 +4044,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795628873,
    "saved_note": null,
@@ -3533,6 +4086,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1794037679,
    "saved_note": null,
@@ -3574,6 +4128,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3641,6 +4196,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3676,6 +4232,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795629192,
    "saved_note": null,
@@ -3731,6 +4288,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795627964,
    "saved_note": null,
@@ -3773,6 +4331,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1791428012,
    "saved_note": null,
@@ -3822,6 +4381,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1796391908,
    "saved_note": null,
@@ -3863,6 +4423,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1794890148,
    "saved_note": null,
@@ -3877,6 +4438,63 @@
   "sources": [
    "https://www.threads.com/@hikolog.t/post/Df1DF6qEmt2",
    "https://www.threads.com/@zeke_6973/post/Df1Fbm7oLas"
+  ]
+ },
+ {
+  "id": "5381090262815681304",
+  "cid": "5381090262815681304",
+  "place_id": "ChIJ13TOiMarQjQRGCtxcxV5rUo",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=5381090262815681304",
+  "name": "清真中國牛肉麵食館 (大安)",
+  "address": "臺北市大安區華聲里延吉街137巷7弄1號",
+  "city": "台北市",
+  "lat": 25.042071,
+  "lng": 121.554957,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "planned",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "紅燒",
+    "清燉",
+    "牛肉麵"
+   ],
+   "dishes": [
+    {
+     "name": "紅燒",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "清燉",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "牛肉麵",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@harris989898/post/DfL209VoCRf",
+   "https://www.threads.com/@resplendent_.0503/post/Dd8cAUSElEH",
+   "https://www.threads.com/@zeke_6973/post/Dd8cq9ooOW3"
   ]
  },
  {
@@ -3912,6 +4530,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795627725,
    "saved_note": null,
@@ -3953,6 +4572,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3988,6 +4608,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -3996,6 +4617,57 @@
   "sources": [
    "https://www.threads.com/@nayunii.___/post/DeAAFLlGIgI",
    "https://www.threads.com/@zeke_6973/post/DeAAnfDgfb3"
+  ]
+ },
+ {
+  "id": "8695316315518563940",
+  "cid": "8695316315518563940",
+  "place_id": null,
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8695316315518563940",
+  "name": "穗月 手工脆皮蛋餅｜寵物友善｜咖啡",
+  "address": "臺北市中山區中庄里民生東路二段115巷1號",
+  "city": "台北市",
+  "lat": 25.058204,
+  "lng": 121.53179,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "planned",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "蛋餅"
+   ],
+   "dishes": [
+    {
+     "name": "蛋餅",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": true,
+   "saved_at": 1792951756,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@mong.gyo/post/De7TuEuE6fv",
+   "https://www.threads.com/@mong.gyo/post/De7UHrTkxxU",
+   "https://www.threads.com/@zeke_6973/post/De7UPpDgSxA"
   ]
  },
  {
@@ -4023,6 +4695,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4058,6 +4731,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1792599308,
    "saved_note": null,
@@ -4107,6 +4781,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795836303,
    "saved_note": null,
@@ -4148,6 +4823,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4183,6 +4859,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4218,6 +4895,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4279,6 +4957,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795809667,
    "saved_note": null,
@@ -4331,6 +5010,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4366,6 +5046,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4374,6 +5055,68 @@
   "sources": [
    "https://www.threads.com/@lei_tingting/post/DgLEhukj0rf",
    "https://www.threads.com/@zeke_6973/post/DgLF5tXgaDI"
+  ]
+ },
+ {
+  "id": "9854507218250748969",
+  "cid": "9854507218250748969",
+  "place_id": "ChIJ50E1z-gyDxQRKdRbhBo-wog",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=9854507218250748969",
+  "name": "鵝媽媽",
+  "address": "臺中市西屯區上安里至善路38巷5號",
+  "city": "台中市",
+  "lat": 24.17103,
+  "lng": 120.639436,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "planned",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "脆腸",
+    "下水",
+    "鵝肉",
+    "鴨肉"
+   ],
+   "dishes": [
+    {
+     "name": "脆腸",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "下水",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "鵝肉",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "鴨肉",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@wz.406/post/Dgkg-94GAJG",
+   "https://www.threads.com/@zeke_6973/post/DgluvulIE8K"
   ]
  },
  {
@@ -4401,6 +5144,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1794716469,
    "saved_note": null,
@@ -4458,6 +5202,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4501,6 +5246,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1795516024,
    "saved_note": null,
@@ -4542,6 +5288,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4585,6 +5332,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1793807897,
    "saved_note": null,
@@ -4634,6 +5382,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1794628336,
    "saved_note": null,
@@ -4683,6 +5432,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4726,6 +5476,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4761,6 +5512,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4796,6 +5548,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": true,
    "saved": true,
    "saved_at": 1789821026,
    "saved_note": null,
@@ -4837,6 +5590,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4880,6 +5634,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4922,6 +5677,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -4929,48 +5685,6 @@
   },
   "sources": [
    "https://www.threads.com/@jhang.2004_/post/DgUOdwFmuc4"
-  ]
- },
- {
-  "id": "12940327846096104915",
-  "cid": "12940327846096104915",
-  "place_id": "ChIJ58CuY3WrQjQR022nf51HlbM",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=12940327846096104915",
-  "name": "珍好鍋貼",
-  "address": "臺北市南港區萬福里玉成街128號",
-  "city": "台北市",
-  "lat": 25.045016,
-  "lng": 121.582871,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "鍋貼"
-   ],
-   "dishes": [
-    {
-     "name": "鍋貼",
-     "opinion": "recommend",
-     "n": 2
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@jillhoney0910/post/DgKVO6ik4qg"
   ]
  },
  {
@@ -4998,6 +5712,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1792116843,
    "saved_note": null,
@@ -5046,6 +5761,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5080,6 +5796,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5115,6 +5832,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5149,6 +5867,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5191,6 +5910,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5239,6 +5959,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5273,6 +5994,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5307,6 +6029,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5355,6 +6078,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5389,6 +6113,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5423,6 +6148,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795104164,
    "saved_note": null,
@@ -5463,6 +6189,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5497,6 +6224,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5539,6 +6267,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5573,6 +6302,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5607,6 +6337,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5649,6 +6380,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5691,6 +6423,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5725,6 +6458,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5760,6 +6494,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5802,6 +6537,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5836,6 +6572,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5871,6 +6608,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5906,6 +6644,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5941,6 +6680,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -5984,6 +6724,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6018,6 +6759,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1792647311,
    "saved_note": null,
@@ -6073,6 +6815,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795526910,
    "saved_note": null,
@@ -6086,6 +6829,41 @@
   },
   "sources": [
    "https://www.threads.com/@mihua_chanellee0808/post/DgID0MHkwFP"
+  ]
+ },
+ {
+  "id": "8222385106008132541",
+  "cid": "8222385106008132541",
+  "place_id": "ChIJE92t6hQ9aTQRvcsTmrDHG3I",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8222385106008132541",
+  "name": "「傳」台中正老牌香菇肉羹 綠川店",
+  "address": "臺中市中區綠川里綠川西街167號",
+  "city": "台中市",
+  "lat": 24.139731,
+  "lng": 120.684742,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -6139,6 +6917,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795526902,
    "saved_note": null,
@@ -6179,6 +6958,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6221,6 +7001,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6255,6 +7036,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6297,6 +7079,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6363,6 +7146,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6371,6 +7155,41 @@
   "sources": [
    "https://www.threads.com/@sugar_n_salt_tw/post/Df6T0J_IOYP",
    "https://www.threads.com/@sugar_n_salt_tw/post/DfWK9iWoMMI"
+  ]
+ },
+ {
+  "id": "1808338628201891759",
+  "cid": "1808338628201891759",
+  "place_id": "ChIJq0su_gs9aTQRr0eXv2aCGBk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1808338628201891759",
+  "name": "一稻一麥",
+  "address": "臺中市北區新北里三民路三段164巷15號",
+  "city": "台中市",
+  "lat": 24.151867,
+  "lng": 120.685871,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -6398,6 +7217,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6446,6 +7266,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6480,6 +7301,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6487,6 +7309,41 @@
   },
   "sources": [
    "https://www.threads.com/@zzz_nnn.n/post/DgHp89cmfCJ"
+  ]
+ },
+ {
+  "id": "14778975728057082733",
+  "cid": "14778975728057082733",
+  "place_id": "ChIJV0B-fXI9aTQRbWP2Th94Gc0",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14778975728057082733",
+  "name": "三代炒麵",
+  "address": "臺中市中區中華里臺灣大道一段562號",
+  "city": "台中市",
+  "lat": 24.145332,
+  "lng": 120.676497,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -6534,6 +7391,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6568,6 +7426,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6602,6 +7461,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6637,6 +7497,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6679,6 +7540,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6686,6 +7548,49 @@
   },
   "sources": [
    "https://www.threads.com/@arthurshu.0620/post/DfuwSEGH0R_"
+  ]
+ },
+ {
+  "id": "14601251781602773009",
+  "cid": "14601251781602773009",
+  "place_id": "ChIJAS4w72g9aTQREQh5diIRoso",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14601251781602773009",
+  "name": "上和園滷味",
+  "address": "臺中市北區新北里育才街4號",
+  "city": "台中市",
+  "lat": 24.149614,
+  "lng": 120.685082,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "雞腳凍"
+   ],
+   "dishes": [
+    {
+     "name": "雞腳凍",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -6721,6 +7626,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1796210756,
    "saved_note": null,
@@ -6761,6 +7667,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1796047172,
    "saved_note": null,
@@ -6809,6 +7716,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1796129526,
    "saved_note": null,
@@ -6849,6 +7757,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6891,6 +7800,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6934,6 +7844,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -6968,6 +7879,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7002,6 +7914,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7036,6 +7949,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7070,6 +7984,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7112,6 +8027,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7155,6 +8071,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7189,6 +8106,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7231,6 +8149,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7265,6 +8184,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7307,6 +8227,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7349,6 +8270,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7391,6 +8313,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7425,6 +8348,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795585312,
    "saved_note": null,
@@ -7473,6 +8397,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7515,6 +8440,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7549,6 +8475,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7597,6 +8524,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7631,6 +8559,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7665,6 +8594,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7707,6 +8637,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7741,6 +8672,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7783,6 +8715,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7817,6 +8750,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1794059285,
    "saved_note": null,
@@ -7857,6 +8791,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7891,6 +8826,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7939,6 +8875,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -7973,6 +8910,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8015,6 +8953,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8049,6 +8988,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1793933408,
    "saved_note": null,
@@ -8062,54 +9002,6 @@
   },
   "sources": [
    "https://www.threads.com/@haley_01123/post/DgLEv7QEhJS"
-  ]
- },
- {
-  "id": "11568144381552945742",
-  "cid": "11568144381552945742",
-  "place_id": "ChIJv4dK1lirQjQRTurkPAZOiqA",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=11568144381552945742",
-  "name": "北大荒水餃店",
-  "address": "臺北市南港區南港里南港路一段201號",
-  "city": "台北市",
-  "lat": 25.055094,
-  "lng": 121.611678,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "水餃",
-    "滷味"
-   ],
-   "dishes": [
-    {
-     "name": "水餃",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "滷味",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@maiikuo/post/DgKYCUdk0Kb"
   ]
  },
  {
@@ -8137,6 +9029,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8171,6 +9064,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8178,6 +9072,41 @@
   },
   "sources": [
    "https://www.threads.com/@wednessssssssday/post/Dgk6cX_kj4K"
+  ]
+ },
+ {
+  "id": "16358843442968017812",
+  "cid": "16358843442968017812",
+  "place_id": "ChIJl0u3WFk9aTQRlDtWQnBJBuM",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16358843442968017812",
+  "name": "北方麵館",
+  "address": "臺中市西區四維街43號",
+  "city": "台中市",
+  "lat": 24.137704,
+  "lng": 120.675126,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -8219,6 +9148,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8253,6 +9183,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8287,6 +9218,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8321,6 +9253,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8375,6 +9308,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8409,6 +9343,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795631019,
    "saved_note": null,
@@ -8449,6 +9384,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8503,6 +9439,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8537,6 +9474,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8544,48 +9482,6 @@
   },
   "sources": [
    "https://www.threads.com/@tsungyennn/post/DfCZ9EmEhnq"
-  ]
- },
- {
-  "id": "16120519526898833584",
-  "cid": "16120519526898833584",
-  "place_id": "ChIJQcFtsIU9aTQRsJiNexmXt98",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=16120519526898833584",
-  "name": "古猗園灌湯包",
-  "address": "臺中市西屯區何厝里漢口路一段71號",
-  "city": "台中市",
-  "lat": 24.161399,
-  "lng": 120.656569,
-  "category": "台式小吃・飯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "灌湯包"
-   ],
-   "dishes": [
-    {
-     "name": "灌湯包",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@twoyue0602/post/DgkhiQLkV8D"
   ]
  },
  {
@@ -8621,6 +9517,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8655,6 +9552,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8697,6 +9595,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8704,6 +9603,76 @@
   },
   "sources": [
    "https://www.threads.com/@ruanhongyu9/post/DgU3P5llBNu"
+  ]
+ },
+ {
+  "id": "7031644330897475730",
+  "cid": "7031644330897475730",
+  "place_id": "ChIJaX5AgBM9aTQRkogIgkNrlWE",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=7031644330897475730",
+  "name": "台灣陳沙茶火鍋",
+  "address": "臺中市中區綠川里台灣大道一段81巷23號",
+  "city": "台中市",
+  "lat": 24.13859,
+  "lng": 120.683121,
+  "category": "燒烤・鍋物",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
+  ]
+ },
+ {
+  "id": "8112900087253966690",
+  "cid": "8112900087253966690",
+  "place_id": "ChIJ5c_2Dls9aTQRYh8CN6XPlnA",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8112900087253966690",
+  "name": "合作新村阿貴麵店",
+  "address": "號 No, No. 25自強街合作里東區臺中市401",
+  "city": "台中市",
+  "lat": 24.151195,
+  "lng": 120.696668,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -8745,6 +9714,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8787,6 +9757,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8829,6 +9800,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8863,6 +9835,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8905,6 +9878,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8939,6 +9913,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -8981,6 +9956,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9015,6 +9991,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9057,6 +10034,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9111,6 +10089,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9118,6 +10097,41 @@
   },
   "sources": [
    "https://www.threads.com/@black_rose_0628/post/DgG0qLKgbzQ"
+  ]
+ },
+ {
+  "id": "12642771717559140851",
+  "cid": "12642771717559140851",
+  "place_id": "ChIJuRYGkosXaTQR88F3keQldK8",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12642771717559140851",
+  "name": "哈爾濱麵食館（原北平路四段老店）",
+  "address": "臺中市北屯區平安里文心路四段810號",
+  "city": "台中市",
+  "lat": 24.171391,
+  "lng": 120.69004,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -9153,6 +10167,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9195,6 +10210,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9229,6 +10245,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9277,6 +10294,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9311,6 +10329,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9345,6 +10364,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9387,6 +10407,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9421,6 +10442,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9455,6 +10477,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9497,6 +10520,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9540,6 +10564,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9574,6 +10599,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9617,6 +10643,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9665,6 +10692,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9699,6 +10727,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9706,6 +10735,49 @@
   },
   "sources": [
    "https://www.threads.com/@reality_riza/post/DfjENxHGFng"
+  ]
+ },
+ {
+  "id": "14535065053772067544",
+  "cid": "14535065053772067544",
+  "place_id": "ChIJvfvdEw49aTQR2DJHBajstsk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14535065053772067544",
+  "name": "壹等涼牛肉麵",
+  "address": "臺中市西區利民里市府路19號一樓",
+  "city": "台中市",
+  "lat": 24.136335,
+  "lng": 120.676617,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "炒飯"
+   ],
+   "dishes": [
+    {
+     "name": "炒飯",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -9741,6 +10813,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9748,6 +10821,41 @@
   },
   "sources": [
    "https://www.threads.com/@ann.4.4/post/DfsCwGrE2fA"
+  ]
+ },
+ {
+  "id": "16587291559787533656",
+  "cid": "16587291559787533656",
+  "place_id": "ChIJd3_Thz09aTQRWJX4VsrlMeY",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16587291559787533656",
+  "name": "夜夜見來蛋包飯",
+  "address": "臺中市南區城隍里忠孝路200之1號",
+  "city": "台中市",
+  "lat": 24.130184,
+  "lng": 120.683698,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -9775,6 +10883,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9782,6 +10891,41 @@
   },
   "sources": [
    "https://www.threads.com/@x1n22o_/post/DfjEMwsoPI2"
+  ]
+ },
+ {
+  "id": "13115192299403993714",
+  "cid": "13115192299403993714",
+  "place_id": "ChIJJVS8bpMXaTQRcuLptuiFArY",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=13115192299403993714",
+  "name": "大山牛肉麵",
+  "address": "臺中市北屯區松安里松竹路二段175號",
+  "city": "台中市",
+  "lat": 24.183122,
+  "lng": 120.695483,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -9809,6 +10953,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9843,6 +10988,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9885,6 +11031,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9919,6 +11066,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9953,6 +11101,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -9987,6 +11136,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10021,6 +11171,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10055,6 +11206,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10089,6 +11241,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10131,6 +11284,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10165,6 +11319,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10208,6 +11363,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10215,6 +11371,41 @@
   },
   "sources": [
    "https://www.threads.com/@2dogs_mommy_/post/DgIUUW1IxYd"
+  ]
+ },
+ {
+  "id": "13510832879522260347",
+  "cid": "13510832879522260347",
+  "place_id": "ChIJg2YFFxY9aTQRe6WXo-segLs",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=13510832879522260347",
+  "name": "天津苟不理湯包",
+  "address": "臺中市東區振興里信義街63號",
+  "city": "台中市",
+  "lat": 24.133764,
+  "lng": 120.688146,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@lion9177408/post/Dgkcu-DErsQ"
   ]
  },
  {
@@ -10242,6 +11433,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10284,6 +11476,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10318,6 +11511,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10361,6 +11555,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10368,6 +11563,49 @@
   },
   "sources": [
    "https://www.threads.com/@fjakfljkaf/post/DgD7rF3nwI5"
+  ]
+ },
+ {
+  "id": "7080971623970321899",
+  "cid": "7080971623970321899",
+  "place_id": "ChIJZWqOBxcWaTQR6zVf5yyqRGI",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=7080971623970321899",
+  "name": "如邑堂太陽餅",
+  "address": "臺中市西屯區西安里漢翔路235號",
+  "city": "台中市",
+  "lat": 24.184903,
+  "lng": 120.640008,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "太陽餅"
+   ],
+   "dishes": [
+    {
+     "name": "太陽餅",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@cyz.515/post/Dgk8SGPI_vJ"
   ]
  },
  {
@@ -10395,6 +11633,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10402,6 +11641,42 @@
   },
   "sources": [
    "https://www.threads.com/@dou_bleburger/post/DgLEn8Mn2yT"
+  ]
+ },
+ {
+  "id": "4246717870184480539",
+  "cid": "4246717870184480539",
+  "place_id": "ChIJ33aiZSEAaDQRGz-mIWdf7zo",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=4246717870184480539",
+  "name": "威叔茶莊 Uncle Well Tea",
+  "address": "臺北市文山區指南里指南路三段40巷36號",
+  "city": "台北市",
+  "lat": 24.970498,
+  "lng": 121.601604,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@1nuo.jpg/post/Dgj__ldIF71",
+   "https://www.threads.com/@zeke_6973/post/Dgj_WhDIPqi"
   ]
  },
  {
@@ -10429,6 +11704,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10463,6 +11739,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10497,6 +11774,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10504,6 +11782,43 @@
   },
   "sources": [
    "https://www.threads.com/@chengcheng0909/post/Df2JexHIIUl"
+  ]
+ },
+ {
+  "id": "9230572762952957497",
+  "cid": "9230572762952957497",
+  "place_id": "ChIJUUE8asurQjQROf40sQWVGYA",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=9230572762952957497",
+  "name": "寧府麻辣鴨血豆腐",
+  "address": "臺北市大安區通安里臨江街121號",
+  "city": "台北市",
+  "lat": 25.030446,
+  "lng": 121.553686,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@kiss777aa/post/DeJrwg1CWI0",
+   "https://www.threads.com/@mandogroguandma/post/DgF_8G6Eznh",
+   "https://www.threads.com/@zeke_6973/post/DeJPHZkoHK-"
   ]
  },
  {
@@ -10539,6 +11854,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10573,6 +11889,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10609,6 +11926,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10645,6 +11963,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10688,6 +12007,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10722,6 +12042,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10764,6 +12085,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10798,6 +12120,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10832,6 +12155,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10880,6 +12204,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10914,6 +12239,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -10948,6 +12274,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1794288487,
    "saved_note": null,
@@ -10988,6 +12315,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11022,6 +12350,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11064,6 +12393,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11106,6 +12436,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11140,6 +12471,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11174,6 +12506,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11222,6 +12555,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11256,6 +12590,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11290,6 +12625,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795628809,
    "saved_note": null,
@@ -11330,6 +12666,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11372,6 +12709,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11379,6 +12717,42 @@
   },
   "sources": [
    "https://www.threads.com/@gracechen388/post/DePYffTkmvH"
+  ]
+ },
+ {
+  "id": "689394135824660385",
+  "cid": "689394135824660385",
+  "place_id": "ChIJ_______iaDQRofcQYFA4kQk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=689394135824660385",
+  "name": "康康豬豬血湯",
+  "address": "臺中市豐原區社皮里西勢二街21號",
+  "city": "台中市",
+  "lat": 24.243546,
+  "lng": 120.705967,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG",
+   "https://www.threads.com/@zombiejumba/post/Dgkew2ImgYc"
   ]
  },
  {
@@ -11406,6 +12780,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11440,6 +12815,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11482,6 +12858,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11524,6 +12901,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795586183,
    "saved_note": null,
@@ -11564,6 +12942,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11598,6 +12977,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11646,6 +13026,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11688,6 +13069,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11742,6 +13124,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11784,6 +13167,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11818,6 +13202,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1792827727,
    "saved_note": null,
@@ -11858,6 +13243,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11900,6 +13286,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11942,6 +13329,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -11977,6 +13365,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12031,6 +13420,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12073,6 +13463,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12115,6 +13506,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12157,6 +13549,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12205,6 +13598,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12247,6 +13641,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12289,6 +13684,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12323,6 +13719,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12357,6 +13754,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12417,6 +13815,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12465,6 +13864,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12499,6 +13899,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12506,6 +13907,43 @@
   },
   "sources": [
    "https://www.threads.com/@lindacn2791/post/DgcejgsmpOU"
+  ]
+ },
+ {
+  "id": "3801164119075477047",
+  "cid": "3801164119075477047",
+  "place_id": "ChIJvYwoZsurQjQRN1Z0eqBywDQ",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=3801164119075477047",
+  "name": "日本 剪刀式立體雞蛋糕",
+  "address": "臺北市大安區通化里臨江街89號",
+  "city": "台北市",
+  "lat": 25.030235,
+  "lng": 121.554799,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@kiss777aa/post/DeJrwg1CWI0",
+   "https://www.threads.com/@lucyl_1992/post/DeJ8ZIwksS_",
+   "https://www.threads.com/@zeke_6973/post/DeJPHZkoHK-"
   ]
  },
  {
@@ -12533,6 +13971,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1791291689,
    "saved_note": null,
@@ -12573,6 +14012,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12615,6 +14055,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12663,6 +14104,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12711,6 +14153,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12745,6 +14188,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1794628867,
    "saved_note": null,
@@ -12785,6 +14229,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12819,6 +14264,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12853,6 +14299,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12901,6 +14348,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12935,6 +14383,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -12969,6 +14418,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13003,6 +14453,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13051,6 +14502,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13085,6 +14537,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13092,6 +14545,42 @@
   },
   "sources": [
    "https://www.threads.com/@pinan._.0209/post/DgM0LbdEt4d"
+  ]
+ },
+ {
+  "id": "12127930473267135940",
+  "cid": "12127930473267135940",
+  "place_id": "ChIJoeG-BpSrQjQRxAW5R4IQT6g",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12127930473267135940",
+  "name": "東引小吃店",
+  "address": "臺北市松山區南京東路五段291巷20弄3-2號",
+  "city": "台北市",
+  "lat": 25.05251,
+  "lng": 121.56589,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@jyun_0907_/post/DfAgc_5k3ur",
+   "https://www.threads.com/@zeke_6973/post/DfAWf2_gYxU"
   ]
  },
  {
@@ -13119,6 +14608,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13153,6 +14643,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13187,6 +14678,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13221,6 +14713,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13255,6 +14748,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13303,6 +14797,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13337,6 +14832,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13379,6 +14875,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13413,6 +14910,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795916579,
    "saved_note": null,
@@ -13453,6 +14951,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13487,6 +14986,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13521,6 +15021,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13576,6 +15077,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13610,6 +15112,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13644,6 +15147,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13678,6 +15182,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13712,6 +15217,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13766,6 +15272,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13800,6 +15307,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13834,6 +15342,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13868,6 +15377,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13875,6 +15385,41 @@
   },
   "sources": [
    "https://www.threads.com/@rainfox2k3/post/Ddy-Jrak-kN"
+  ]
+ },
+ {
+  "id": "11779748577293685583",
+  "cid": "11779748577293685583",
+  "place_id": "ChIJXR2xfoc9aTQRT9MAVesSeqM",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=11779748577293685583",
+  "name": "正川味牛肉麵",
+  "address": "臺中市西屯區何仁里重慶路185號",
+  "city": "台中市",
+  "lat": 24.168022,
+  "lng": 120.657712,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -13902,6 +15447,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13936,6 +15482,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -13979,6 +15526,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14027,6 +15575,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14034,6 +15583,41 @@
   },
   "sources": [
    "https://www.threads.com/@shar_ken_huang/post/DfuCERtkgqV"
+  ]
+ },
+ {
+  "id": "12607651393116087540",
+  "cid": "12607651393116087540",
+  "place_id": "ChIJ6b2rdRE9aTQR9KSk0iRg964",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12607651393116087540",
+  "name": "民生嘉義米糕",
+  "address": "臺中市西區民生里建國路51之3號",
+  "city": "台中市",
+  "lat": 24.135295,
+  "lng": 120.680612,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@ayu25_vr/post/DglhvGnkedb"
   ]
  },
  {
@@ -14061,6 +15645,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14103,6 +15688,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14163,6 +15749,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14197,6 +15784,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14231,6 +15819,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14265,6 +15854,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14299,6 +15889,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14307,6 +15898,41 @@
   "sources": [
    "https://www.threads.com/@5ben0n1d/post/DfIQ5JMjCyv",
    "https://www.threads.com/@__lyyzzz86/post/DgDVmQtk44Z"
+  ]
+ },
+ {
+  "id": "17808916475708012085",
+  "cid": "17808916475708012085",
+  "place_id": "ChIJd0tVcMIXaTQRNXYt0S37Jfc",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=17808916475708012085",
+  "name": "浪花壽司專賣店",
+  "address": "臺中市北屯區大連路二段229號",
+  "city": "台中市",
+  "lat": 24.175763,
+  "lng": 120.688609,
+  "category": "異國料理",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -14342,6 +15968,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14376,6 +16003,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14418,6 +16046,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795627504,
    "saved_note": null,
@@ -14458,6 +16087,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14492,6 +16122,7 @@
   "author": {
    "visited": false,
    "recommends": false,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14527,6 +16158,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14534,6 +16166,41 @@
   },
   "sources": [
    "https://www.threads.com/@anson_syat12138/post/DeUd_gaifCx"
+  ]
+ },
+ {
+  "id": "4003643417356467972",
+  "cid": "4003643417356467972",
+  "place_id": "ChIJWWZm32k9aTQRBP_c0nnMjzc",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=4003643417356467972",
+  "name": "湖南味",
+  "address": "No, No. 248號精武路樂英里北區臺中市404",
+  "city": "台中市",
+  "lat": 24.147094,
+  "lng": 120.689105,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -14569,6 +16236,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14611,6 +16279,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14659,6 +16328,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14693,6 +16363,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14741,6 +16412,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14775,6 +16447,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14817,6 +16490,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14860,6 +16534,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14902,6 +16577,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14936,6 +16612,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -14996,6 +16673,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15038,6 +16716,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15072,6 +16751,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15120,6 +16800,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1794743095,
    "saved_note": null,
@@ -15134,6 +16815,42 @@
   "sources": [
    "https://www.threads.com/@brown_eyes_0211/post/Ddv5Ll1FCR9",
    "https://www.threads.com/@zeke_6973/post/DfwtDd5oHD3"
+  ]
+ },
+ {
+  "id": "2943353805371130638",
+  "cid": "2943353805371130638",
+  "place_id": "ChIJUWwbiog9aTQRDsNwAbHk2Cg",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=2943353805371130638",
+  "name": "牛庵",
+  "address": "臺中市西屯區何仁里文心路三段107-16號",
+  "city": "台中市",
+  "lat": 24.167743,
+  "lng": 120.653437,
+  "category": "拉麵",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@1a6uehcno1u/post/DgLHUsAEsxF",
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -15161,6 +16878,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795359063,
    "saved_note": null,
@@ -15201,6 +16919,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15243,6 +16962,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15277,6 +16997,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15311,6 +17032,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15345,6 +17067,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15379,6 +17102,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15413,6 +17137,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795790261,
    "saved_note": null,
@@ -15453,6 +17178,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15487,6 +17213,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15521,6 +17248,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15528,6 +17256,56 @@
   },
   "sources": [
    "https://www.threads.com/@charles.chan.927/post/DfHsZdlE5h2"
+  ]
+ },
+ {
+  "id": "15555056178780300998",
+  "cid": "15555056178780300998",
+  "place_id": "ChIJQ4q2sM4BaDQRxuZxLS6p3tc",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=15555056178780300998",
+  "name": "生活在他方-夜貓店",
+  "address": "臺北市文山區指南里指南路三段40巷8-5號",
+  "city": "台北市",
+  "lat": 24.970929,
+  "lng": 121.593424,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "拌面",
+    "千层蛋糕"
+   ],
+   "dishes": [
+    {
+     "name": "拌面",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "千层蛋糕",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@1nuo.jpg/post/Dgj__ldIF71",
+   "https://www.threads.com/@zeke_6973/post/Dgj_WhDIPqi"
   ]
  },
  {
@@ -15555,6 +17333,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15589,6 +17368,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15631,6 +17411,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15665,6 +17446,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15707,6 +17489,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15741,6 +17524,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15795,6 +17579,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15802,6 +17587,42 @@
   },
   "sources": [
    "https://www.threads.com/@inktracee/post/DgSz-1vEsP8"
+  ]
+ },
+ {
+  "id": "2976924186105271976",
+  "cid": "2976924186105271976",
+  "place_id": "ChIJBSGzSACpQjQRqNYSXMYoUCk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=2976924186105271976",
+  "name": "福喜滿豬腳 民權西店",
+  "address": "臺北市中山區集英里民權西路56巷4號",
+  "city": "台北市",
+  "lat": 25.062433,
+  "lng": 121.520388,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@yvonne_c624/post/DfAbZxlExxp",
+   "https://www.threads.com/@zeke_6973/post/DfAWf2_gYxU"
   ]
  },
  {
@@ -15829,6 +17650,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15863,6 +17685,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15911,6 +17734,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15953,6 +17777,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -15995,6 +17820,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16030,6 +17856,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16072,6 +17899,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16106,6 +17934,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16148,6 +17977,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16190,6 +18020,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16224,6 +18055,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16258,6 +18090,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16300,6 +18133,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16334,6 +18168,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16383,6 +18218,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16425,6 +18261,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16432,6 +18269,41 @@
   },
   "sources": [
    "https://www.threads.com/@qaz90004/post/DgSxC9DkyGP"
+  ]
+ },
+ {
+  "id": "1056947165967198235",
+  "cid": "1056947165967198235",
+  "place_id": "ChIJE9NMj_AVaTQRG6jU9dgHqw4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1056947165967198235",
+  "name": "羅林小館",
+  "address": "臺中市西屯區福聯里福科路845-1號",
+  "city": "台中市",
+  "lat": 24.187164,
+  "lng": 120.607775,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -16467,6 +18339,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16501,6 +18374,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16535,6 +18409,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16569,6 +18444,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16611,6 +18487,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16645,6 +18522,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16652,6 +18530,41 @@
   },
   "sources": [
    "https://www.threads.com/@dou_bleburger/post/DgLEn8Mn2yT"
+  ]
+ },
+ {
+  "id": "15857288467300926540",
+  "cid": "15857288467300926540",
+  "place_id": "ChIJMQsLjdwXaTQRTMRecthnENw",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=15857288467300926540",
+  "name": "老向的店",
+  "address": "臺中市北屯區平德里北平路三段173號",
+  "city": "台中市",
+  "lat": 24.17098,
+  "lng": 120.684535,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -16679,6 +18592,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16714,6 +18628,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16762,6 +18677,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16797,6 +18713,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1794891306,
    "saved_note": null,
@@ -16837,6 +18754,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16871,6 +18789,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16905,6 +18824,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16947,6 +18867,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -16989,6 +18910,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17037,6 +18959,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795526906,
    "saved_note": null,
@@ -17077,6 +19000,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17111,6 +19035,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17171,6 +19096,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17213,6 +19139,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17247,6 +19174,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17281,6 +19209,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17323,6 +19252,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17371,6 +19301,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17405,6 +19336,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17447,6 +19379,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17481,6 +19414,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17515,6 +19449,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795914080,
    "saved_note": null,
@@ -17556,6 +19491,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17590,6 +19526,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795627992,
    "saved_note": null,
@@ -17630,6 +19567,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17664,6 +19602,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17671,6 +19610,41 @@
   },
   "sources": [
    "https://www.threads.com/@yyyyyu_727/post/DfjHRREk6Vj"
+  ]
+ },
+ {
+  "id": "11637145566034713233",
+  "cid": "11637145566034713233",
+  "place_id": "ChIJP39tNmk9aTQRkdoCbzxyf6E",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=11637145566034713233",
+  "name": "蘇記健康滷味 一中店",
+  "address": "臺中市北區新興里太平路89號",
+  "city": "台中市",
+  "lat": 24.148098,
+  "lng": 120.6837,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -17698,6 +19672,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17732,6 +19707,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17766,6 +19742,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17800,6 +19777,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17834,6 +19812,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17876,6 +19855,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17910,6 +19890,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17944,6 +19925,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -17978,6 +19960,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18012,6 +19995,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18046,6 +20030,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18080,6 +20065,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18114,6 +20100,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18148,6 +20135,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18155,6 +20143,42 @@
   },
   "sources": [
    "https://www.threads.com/@iiiiiiuoia/post/DgkWl48I3Tz"
+  ]
+ },
+ {
+  "id": "5438985352125758483",
+  "cid": "5438985352125758483",
+  "place_id": "ChIJwfDujiQAaDQREzwCXFwoe0s",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=5438985352125758483",
+  "name": "貓空龍芽茶坊",
+  "address": "臺北市文山區指南里指南路三段40巷24之2號",
+  "city": "台北市",
+  "lat": 24.967156,
+  "lng": 121.598858,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@seb.1__/post/DgkYFB7ET4v",
+   "https://www.threads.com/@zeke_6973/post/Dgj_WhDIPqi"
   ]
  },
  {
@@ -18182,6 +20206,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18224,6 +20249,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795922067,
    "saved_note": null,
@@ -18266,6 +20292,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18308,6 +20335,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18342,6 +20370,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18384,6 +20413,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18418,6 +20448,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18452,6 +20483,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18486,6 +20518,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18494,6 +20527,41 @@
   "sources": [
    "https://www.threads.com/@lovely_yuyu_0115/post/De7Hh0vI4zM",
    "https://www.threads.com/@zeke_6973/post/De65jiTjxbi"
+  ]
+ },
+ {
+  "id": "1008084186477795858",
+  "cid": "1008084186477795858",
+  "place_id": "ChIJqQ2FLdarQjQREpqy_jlv_Q0",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1008084186477795858",
+  "name": "邱家麵線臭豆腐",
+  "address": "臺北市南港區中南里忠孝東路七段606號",
+  "city": "台北市",
+  "lat": 25.052902,
+  "lng": 121.615503,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@___xiaojing___/post/DgmVsEqkRZJ"
   ]
  },
  {
@@ -18535,6 +20603,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18577,6 +20646,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18584,6 +20654,49 @@
   },
   "sources": [
    "https://www.threads.com/@serena_wang.0128/post/DgLJ_OkgX4p"
+  ]
+ },
+ {
+  "id": "15900088657174096820",
+  "cid": "15900088657174096820",
+  "place_id": "ChIJW9rwb6GrQjQRtGsUNGR2qNw",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=15900088657174096820",
+  "name": "金春發牛肉店",
+  "address": "臺北市南港區新光里忠孝東路六段372號",
+  "city": "台北市",
+  "lat": 25.049691,
+  "lng": 121.59176,
+  "category": "燒烤・鍋物",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "咖哩牛肉炒麵"
+   ],
+   "dishes": [
+    {
+     "name": "咖哩牛肉炒麵",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@vvs_yab/post/Dgl2XZxja_E"
   ]
  },
  {
@@ -18611,6 +20724,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18645,6 +20759,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18688,6 +20803,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18722,6 +20838,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18756,6 +20873,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18804,6 +20922,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18838,6 +20957,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18873,6 +20993,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18907,6 +21028,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18941,6 +21063,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18975,6 +21098,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -18982,6 +21106,41 @@
   },
   "sources": [
    "https://www.threads.com/@mao_03.06/post/DfjLfvLI5Wu"
+  ]
+ },
+ {
+  "id": "15782186115877220432",
+  "cid": "15782186115877220432",
+  "place_id": "ChIJZ2Ekgm09aTQRULD2n6eWBds",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=15782186115877220432",
+  "name": "阿斗伯冷凍芋",
+  "address": "臺中市中區成功路356號",
+  "city": "台中市",
+  "lat": 24.145263,
+  "lng": 120.67797,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -19009,6 +21168,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19043,6 +21203,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19077,6 +21238,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19111,6 +21273,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19145,6 +21308,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19217,6 +21381,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19224,6 +21389,41 @@
   },
   "sources": [
    "https://www.threads.com/@jlihigh/post/DdoVUv_FO7A"
+  ]
+ },
+ {
+  "id": "10258479867669223776",
+  "cid": "10258479867669223776",
+  "place_id": "ChIJaafa_G89aTQRYJnrfxZxXY4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=10258479867669223776",
+  "name": "阿源麻油雞",
+  "address": "臺中市北區五常里五權路341號",
+  "city": "台中市",
+  "lat": 24.152442,
+  "lng": 120.680023,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -19251,6 +21451,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19285,6 +21486,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19319,6 +21521,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19361,6 +21564,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19409,6 +21613,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19443,6 +21648,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19472,12 +21678,12 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "赤肉羹",
+    "肉羹",
     "草菇湯"
    ],
    "dishes": [
     {
-     "name": "赤肉羹",
+     "name": "肉羹",
      "opinion": "recommend",
      "n": 1
     },
@@ -19491,6 +21697,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19525,6 +21732,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19559,6 +21767,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19601,6 +21810,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19635,6 +21845,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19669,6 +21880,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19711,6 +21923,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1791620469,
    "saved_note": null,
@@ -19751,6 +21964,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19786,6 +22000,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19820,6 +22035,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19862,6 +22078,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19922,6 +22139,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -19956,6 +22174,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795765263,
    "saved_note": null,
@@ -20004,6 +22223,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20038,6 +22258,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20072,6 +22293,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20079,6 +22301,41 @@
   },
   "sources": [
    "https://www.threads.com/@o8_.o3/post/DfsUj0ckrRz"
+  ]
+ },
+ {
+  "id": "7823056850343800432",
+  "cid": "7823056850343800432",
+  "place_id": "ChIJAcd3YAcYaTQRcK5tzsEUkWw",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=7823056850343800432",
+  "name": "頂吉古早味火雞肉飯",
+  "address": "臺中市中區新興里三民路三段57號",
+  "city": "台中市",
+  "lat": 24.145734,
+  "lng": 120.682201,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@ayu25_vr/post/DglhvGnkedb"
   ]
  },
  {
@@ -20114,6 +22371,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20170,6 +22428,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20204,6 +22463,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20211,6 +22471,57 @@
   },
   "sources": [
    "https://www.threads.com/@work88321/post/DfhLVv3HwZV"
+  ]
+ },
+ {
+  "id": "6445711715801714111",
+  "cid": "6445711715801714111",
+  "place_id": "ChIJ3Td9B3OpQjQRv03vmKfEc1k",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=6445711715801714111",
+  "name": "飯糰霸",
+  "address": "臺北市中正區黎明里許昌街2號",
+  "city": "台北市",
+  "lat": 25.045433,
+  "lng": 121.517089,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "柴魚"
+   ],
+   "dishes": [
+    {
+     "name": "柴魚",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1790356822,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@blues_.g/post/DgcWPMJEmQA",
+   "https://www.threads.com/@zeke_6973/post/DgcUT_pIACM",
+   "https://www.threads.com/@zeke_6973/post/DgccvdiIBfM"
   ]
  },
  {
@@ -20238,6 +22549,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20280,6 +22592,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20315,6 +22628,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795353485,
    "saved_note": null,
@@ -20369,6 +22683,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1793898989,
    "saved_note": null,
@@ -20418,6 +22733,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20452,6 +22768,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20494,6 +22811,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20528,6 +22846,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20562,6 +22881,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20596,6 +22916,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20630,6 +22951,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20664,6 +22986,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20699,6 +23022,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": true,
    "saved_at": 1795914176,
    "saved_note": null,
@@ -20747,6 +23071,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20754,6 +23079,41 @@
   },
   "sources": [
    "https://www.threads.com/@gitseng/post/DgStOb_gQ6g"
+  ]
+ },
+ {
+  "id": "6069787237350656047",
+  "cid": "6069787237350656047",
+  "place_id": "ChIJySG9V249aTQRL0h8UFU3PFQ",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=6069787237350656047",
+  "name": "鮮道口福牛肉麵",
+  "address": "臺中市南屯區田心里向心路99號",
+  "city": "台中市",
+  "lat": 24.140996,
+  "lng": 120.645226,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -20789,6 +23149,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20843,6 +23204,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20877,6 +23239,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20911,6 +23274,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20945,6 +23309,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -20979,6 +23344,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21013,6 +23379,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21020,6 +23387,41 @@
   },
   "sources": [
    "https://www.threads.com/@neuron1000001/post/DfRxqnmnchK"
+  ]
+ },
+ {
+  "id": "3257977594623554170",
+  "cid": "3257977594623554170",
+  "place_id": "ChIJAQAAAJ89aTQRevK3XVypNi0",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=3257977594623554170",
+  "name": "黃家胡椒餅",
+  "address": "臺中市西區向上路142-1號",
+  "city": "台中市",
+  "lat": 24.146866,
+  "lng": 120.662115,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -21047,6 +23449,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21089,6 +23492,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21096,6 +23500,62 @@
   },
   "sources": [
    "https://www.threads.com/@moss.joo/post/DgIDByOI1_m"
+  ]
+ },
+ {
+  "id": "11992006360066030046",
+  "cid": "11992006360066030046",
+  "place_id": "ChIJEfV83ESpQjQR3vn1gz8qbKY",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=11992006360066030046",
+  "name": "黃記魯肉飯",
+  "address": "臺北市中山區恆安里中山北路二段183巷28號",
+  "city": "台北市",
+  "lat": 25.06367,
+  "lng": 121.524142,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "蹄膀",
+    "筍湯"
+   ],
+   "dishes": [
+    {
+     "name": "蹄膀",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "筍湯",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1790679669,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@vitaminb.l/post/DfAW-0AGdDD",
+   "https://www.threads.com/@zeke_6973/post/DfAWf2_gYxU"
   ]
  },
  {
@@ -21123,6 +23583,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21157,6 +23618,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21191,6 +23653,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21225,6 +23688,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
@@ -21259,6 +23723,7 @@
   "author": {
    "visited": false,
    "recommends": null,
+   "planned": false,
    "saved": false,
    "saved_at": null,
    "saved_note": null,
