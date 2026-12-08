@@ -21,12 +21,12 @@
    "items": [
     "奶凍捲",
     "拔絲奶皇",
-    "拔絲奶黃",
-    "大菠蘿",
-    "蒜蒜包",
-    "乳酪狀元餅",
+    "麵包",
+    "奶凍卷",
+    "切達乳酪餅",
+    "玉露狀元餅",
     "芋泥的",
-    "起司乳酪狀元餅"
+    "拔絲奶黃"
    ],
    "dishes": [
     {
@@ -40,22 +40,17 @@
      "n": 1
     },
     {
-     "name": "拔絲奶黃",
+     "name": "麵包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "大菠蘿",
+     "name": "奶凍卷",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蒜蒜包",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "乳酪狀元餅",
+     "name": "切達乳酪餅",
      "opinion": "recommend",
      "n": 1
     },
@@ -65,7 +60,12 @@
      "n": 1
     },
     {
-     "name": "起司乳酪狀元餅",
+     "name": "拔絲奶黃",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "大菠蘿",
      "opinion": "recommend",
      "n": 1
     }
@@ -169,8 +169,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "泡泡冰",
-    "花生口味"
+    "花生口味",
+    "泡泡冰"
    ],
    "dishes": [
     {
@@ -341,18 +341,18 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "台式牛排",
     "飲料機",
-    "冰品",
-    "台式牛排"
+    "冰品"
    ],
    "dishes": [
     {
-     "name": "冰品",
+     "name": "台式牛排",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "台式牛排",
+     "name": "冰品",
      "opinion": "recommend",
      "n": 1
     },
@@ -756,8 +756,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "煎蝦餅",
-    "頭頓煎蝦餅"
+    "頭頓煎蝦餅",
+    "煎蝦餅"
    ],
    "dishes": [
     {
@@ -1167,17 +1167,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "紅糟肉圓",
-    "蚵仔煎"
+    "蚵仔煎",
+    "紅糟肉圓"
    ],
    "dishes": [
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -1255,8 +1255,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "麵線羹",
-    "臭豆腐"
+    "臭豆腐",
+    "麵線羹"
    ],
    "dishes": [
     {
@@ -1578,17 +1578,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "台式炸雞",
-    "呱呱包"
+    "呱呱包",
+    "台式炸雞"
    ],
    "dishes": [
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     }
@@ -2340,17 +2340,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "叉燒",
-    "龍蝦清湯拉麵"
+    "龍蝦清湯拉麵",
+    "叉燒"
    ],
    "dishes": [
     {
-     "name": "叉燒",
+     "name": "龍蝦清湯拉麵",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "龍蝦清湯拉麵",
+     "name": "叉燒",
      "opinion": "recommend",
      "n": 1
     }
@@ -5781,6 +5781,48 @@
   ]
  },
  {
+  "id": "558918537317096546",
+  "cid": "558918537317096546",
+  "place_id": "ChIJcfw270SpQjQRYpwqy3KtwQc",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=558918537317096546",
+  "name": "双妹嘜養生甜品_TWINS HEALTHY DESSERT",
+  "address": "臺北市中山區恆安里農安街2巷20號之33",
+  "city": "台北市",
+  "lat": 25.064061,
+  "lng": 121.522957,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1795631019,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@lee_nan_hui/post/DgLKg9xk6ef",
+   "https://www.threads.com/@myjict/post/DgsjItGI5m0"
+  ]
+ },
+ {
   "id": "5588932479186983688",
   "cid": "5588932479186983688",
   "place_id": "ChIJjZx5C1upQjQRCFuVd3rgj00",
@@ -6421,6 +6463,51 @@
   "sources": [
    "https://www.threads.com/@jojo_friedchicken/post/DgkgCqymNIb",
    "https://www.threads.com/@oliver__novikov_star/post/DgpsfgWE0jD"
+  ]
+ },
+ {
+  "id": "14777317644378960767",
+  "cid": "14777317644378960767",
+  "place_id": "ChIJFTU3ylWpQjQRf_NRnhqUE80",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14777317644378960767",
+  "name": "KAKIGORI TOSHIHIKO",
+  "address": "臺北市中正區頂東里金門街2-2號",
+  "city": "台北市",
+  "lat": 25.023211,
+  "lng": 121.524709,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "麝香葡萄"
+   ],
+   "dishes": [
+    {
+     "name": "麝香葡萄",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@cracraru0.0/post/DgtBZ5jBvlo",
+   "https://www.threads.com/@y_yyyyyyp/post/DgsjYZtE8vP",
+   "https://www.threads.com/@zeke_6973/post/DgsiKC1EyQb"
   ]
  },
  {
@@ -9684,47 +9771,6 @@
   },
   "sources": [
    "https://www.threads.com/@riccardia_multifida/post/DfhYv0mj6dd"
-  ]
- },
- {
-  "id": "558918537317096546",
-  "cid": "558918537317096546",
-  "place_id": "ChIJcfw270SpQjQRYpwqy3KtwQc",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=558918537317096546",
-  "name": "双妹嘜養生甜品_TWINS HEALTHY DESSERT",
-  "address": "臺北市中山區恆安里農安街2巷20號之33",
-  "city": "台北市",
-  "lat": 25.064061,
-  "lng": 121.522957,
-  "category": "甜點・冰品",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1795631019,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@lee_nan_hui/post/DgLKg9xk6ef"
   ]
  },
  {
@@ -13882,55 +13928,6 @@
   },
   "sources": [
    "https://www.threads.com/@a_meat_fart107/post/DfkOFiaI2hj"
-  ]
- },
- {
-  "id": "1530406546831378402",
-  "cid": "1530406546831378402",
-  "place_id": "ChIJ-QTejKw9aTQR4gfRWaUYPRU",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=1530406546831378402",
-  "name": "手工臭豆腐",
-  "address": "臺中市北區新興里一中街21-2號",
-  "city": "台中市",
-  "lat": 24.147204,
-  "lng": 120.684102,
-  "category": "異國料理",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "臭豆腐"
-   ],
-   "dishes": [
-    {
-     "name": "臭豆腐",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1796541174,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -18806,6 +18803,41 @@
   ]
  },
  {
+  "id": "6111295554712474197",
+  "cid": "6111295554712474197",
+  "place_id": "ChIJ9-PzRWmpQjQRVZIPkO2uz1Q",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=6111295554712474197",
+  "name": "米朗琪咖啡館",
+  "address": "臺北市中山區民安里中山北路二段16巷23號",
+  "city": "台北市",
+  "lat": 25.053203,
+  "lng": 121.520874,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@cracraru0.0/post/DgtBZ5jBvlo"
+  ]
+ },
+ {
   "id": "1989377377766615793",
   "cid": "1989377377766615793",
   "place_id": "ChIJjWv96n7mZzQR8Sr6VS-wmxs",
@@ -20217,6 +20249,49 @@
   ]
  },
  {
+  "id": "7446116071502659495",
+  "cid": "7446116071502659495",
+  "place_id": "ChIJTY-QcQCpQjQRpz8-ph3rVWc",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=7446116071502659495",
+  "name": "花鳥川水果千層 板橋高鐵店",
+  "address": "新北市板橋區新民里縣民大道二段7號捷運板南線3A出口B1F",
+  "city": "新北市",
+  "lat": 25.014132,
+  "lng": 121.463613,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "檸檬千層"
+   ],
+   "dishes": [
+    {
+     "name": "檸檬千層",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@hanahuang1111/post/DgskYmXkrVJ"
+  ]
+ },
+ {
   "id": "amap:B0JUKH4CII",
   "cid": null,
   "place_id": null,
@@ -21599,6 +21674,41 @@
   },
   "sources": [
    "https://www.threads.com/@sunnywen0314/post/DgIOCNqkg2m"
+  ]
+ },
+ {
+  "id": "12913654033922098989",
+  "cid": "12913654033922098989",
+  "place_id": "ChIJuWNI4RqpQjQRLYc3pOyDNrM",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12913654033922098989",
+  "name": "金大福草莓大福",
+  "address": "臺北市大同區民生西路上攤位南側人行道",
+  "city": "台北市",
+  "lat": 25.056907,
+  "lng": 121.515696,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@xuann_127/post/Dgsi4JcI8HZ"
   ]
  },
  {
@@ -23250,6 +23360,50 @@
   },
   "sources": [
    "https://www.threads.com/@realblack177/post/DfdT1dPgU-v"
+  ]
+ },
+ {
+  "id": "1513300439265909156",
+  "cid": "1513300439265909156",
+  "place_id": "ChIJkVwD6e-pQjQRpBnjULtSABU",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1513300439265909156",
+  "name": "雪川町",
+  "address": "臺北市中正區文盛里羅斯福路三段316巷8弄14-1號",
+  "city": "台北市",
+  "lat": 25.015214,
+  "lng": 121.532601,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "哈密瓜牛奶雪花冰"
+   ],
+   "dishes": [
+    {
+     "name": "哈密瓜牛奶雪花冰",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@yoona_iu_b/post/DgsiuSbo3Js",
+   "https://www.threads.com/@zeke_6973/post/DgsiKC1EyQb"
   ]
  },
  {

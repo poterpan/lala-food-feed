@@ -80,6 +80,70 @@
   }
  },
  {
+  "key": "taiwan|卜卜商店||中山",
+  "query": "卜卜商店 中山",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "卜卜商店",
+   "address": "103臺北市大同區光能里赤峰街49巷2號2樓",
+   "cid": "13959990392697350075",
+   "place_id": "ChIJzw_ny9mpQjQRu2eXiEzZu8E",
+   "maps": "https://maps.google.com/?cid=13959990392697350075"
+  }
+ },
+ {
+  "key": "taiwan|宣原蛋糕||台北",
+  "query": "宣原蛋糕 台北 公館",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "宣原蛋糕專賣店",
+   "address": "111臺北市士林區承德路四段90號",
+   "cid": "8894586448720027398",
+   "place_id": "ChIJjcvD_7SuQjQRBt_14z_rb3s",
+   "maps": "https://maps.google.com/?cid=8894586448720027398"
+  }
+ },
+ {
+  "key": "taiwan|緣側||台北",
+  "query": "緣側 台北 公館",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "緣側engawa（店休依IG公告為主）",
+   "address": "110臺北市信義區大道里忠孝東路五段790巷25弄7號",
+   "cid": "7297953929398799448",
+   "place_id": "ChIJXWO6xY6rQjQRWEz7vG6KR2U",
+   "maps": "https://maps.google.com/?cid=7297953929398799448"
+  }
+ },
+ {
+  "key": "taiwan|法朋||台北",
+  "query": "法朋 台北 公館",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "法朋烘焙甜點坊",
+   "address": "10693臺北市大安區敦煌里仁愛路四段300巷20弄11號",
+   "cid": "18355099792701113205",
+   "place_id": "ChIJYXit0c6rQjQRdcPLEANquv4",
+   "maps": "https://maps.google.com/?cid=18355099792701113205"
+  }
+ },
+ {
   "key": "taiwan|阿玉炒牛肉||基隆",
   "query": "阿玉炒牛肉 基隆 廟口",
   "reasons": [
@@ -481,6 +545,23 @@
   }
  },
  {
+  "key": "taiwan|晴天娃娃||台北",
+  "query": "晴天娃娃 台北 公館",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "晴天娃娃遊世界 訂製旅遊",
+   "address": "103臺北市大同區永樂里甘谷街35號5樓-1",
+   "cid": "16997952950026423987",
+   "place_id": "ChIJ70FOEJypQjQRs84gJybc5Os",
+   "maps": "https://maps.google.com/?cid=16997952950026423987"
+  }
+ },
+ {
   "key": "taiwan|好小子|大墩路|台中火車站附近",
   "query": "好小子 大墩路 台中火車站附近 大墩路",
   "reasons": [
@@ -526,6 +607,22 @@
    "cid": "8250989896008253373",
    "place_id": "ChIJf3yLs5g9aTQRvb_oRJhngXI",
    "maps": "https://maps.google.com/?cid=8250989896008253373"
+  }
+ },
+ {
+  "key": "taiwan|花鳥川||板橋高鐵站",
+  "query": "花鳥川 板橋高鐵站",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "花鳥川水果千層 板橋高鐵店",
+   "address": "220新北市板橋區新民里縣民大道二段7號捷運板南線3A出口B1F",
+   "cid": "7446116071502659495",
+   "place_id": "ChIJTY-QcQCpQjQRpz8-ph3rVWc",
+   "maps": "https://maps.google.com/?cid=7446116071502659495"
   }
  }
 ]
