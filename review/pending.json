@@ -97,6 +97,22 @@
   }
  },
  {
+  "key": "taiwan|阿玉炒牛肉||基隆",
+  "query": "阿玉炒牛肉 基隆 廟口",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "阿玉炒牛肉",
+   "address": "200基隆市仁愛區文昌里忠三路74號",
+   "cid": "7372866561301655056",
+   "place_id": "ChIJF8inQRROXTQREK69ChOvUWY",
+   "maps": "https://maps.google.com/?cid=7372866561301655056"
+  }
+ },
+ {
   "key": "taiwan|大面炒||博愛停車場",
   "query": "大面炒 博爱停车场",
   "reasons": [
@@ -126,6 +142,54 @@
    "cid": "3063692615264304176",
    "place_id": "ChIJr6u9vBVOXTQRMPzQkTNshCo",
    "maps": "https://maps.google.com/?cid=3063692615264304176"
+  }
+ },
+ {
+  "key": "taiwan|鼎泰豐||羅東",
+  "query": "鼎泰豐 羅東",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鼎泰豐 新生店",
+   "address": "100臺北市中正區三愛里信義路二段277號",
+   "cid": "6292126131638321145",
+   "place_id": "ChIJA-U6X-epQjQR-T9BLmEfUlc",
+   "maps": "https://maps.google.com/?cid=6292126131638321145"
+  }
+ },
+ {
+  "key": "taiwan|小上海||羅夜",
+  "query": "小上海 羅夜",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "小上海小吃",
+   "address": "241新北市三重區過田里三寧街1號",
+   "cid": "3867241816870540502",
+   "place_id": "ChIJnSX4qeqpQjQR1tQaY_EzqzU",
+   "maps": "https://maps.google.com/?cid=3867241816870540502"
+  }
+ },
+ {
+  "key": "taiwan|船來冰店||羅夜",
+  "query": "船來冰店 羅夜",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "船來雪淇淋",
+   "address": "265宜蘭縣羅東鎮No37-5號Zhonghua Rd",
+   "cid": "12298630165354125018",
+   "place_id": "ChIJHSHScn7mZzQR2hbWdfmCrao",
+   "maps": "https://maps.google.com/?cid=12298630165354125018"
   }
  },
  {

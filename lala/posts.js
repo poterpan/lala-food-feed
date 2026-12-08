@@ -22,6 +22,13 @@ window.LALA_POSTS = {
    "text": "炸鸡是昌平炸鸡王"
   }
  ],
+ "18142436463703369862": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgplCKbIPvG",
+   "date": "2026-12-07",
+   "text": "好的，餛飩筆記"
+  }
+ ],
  "7826571952372851637": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
@@ -37,6 +44,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgpjrgkIFN8",
    "date": "2026-12-07",
    "text": "陳明統爌肉飯，这家"
+  }
+ ],
+ "8250989896008253373": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgpjd2lIIFN",
+   "date": "2026-12-07",
+   "text": "明天必吃，今天店休了"
   }
  ],
  "4408968093190278271": [
@@ -255,11 +269,6 @@ window.LALA_POSTS = {
   }
  ],
  "6431499889792790400": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgaM8e5D1J7",
-   "date": "2026-12-01",
-   "text": "不知道，我也是看别人推荐想去试试"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgaONMZjyil",
    "date": "2026-12-01",
@@ -606,6 +615,11 @@ window.LALA_POSTS = {
   }
  ],
  "16576836939083144918": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgTtFrGAZb5",
+   "date": "2026-11-29",
+   "text": "采纳"
+  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgUO1KEIBBu",
    "date": "2026-11-29",
