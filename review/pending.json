@@ -32,41 +32,24 @@
   }
  },
  {
-  "key": "taiwan|苟不理包子||台中",
-  "query": "苟不理包子 台中 台中火車站",
+  "key": "taiwan|昌平無骨雞排||台中",
+  "query": "昌平無骨雞排 台中 向上市場",
   "reasons": [
    "medium_score"
   ],
   "mentions": 2,
   "by_author": true,
   "candidate": {
-   "name": "天津苟不理湯包",
-   "address": "401臺中市東區振興里信義街63號",
-   "cid": "13510832879522260347",
-   "place_id": "ChIJg2YFFxY9aTQRe6WXo-segLs",
-   "maps": "https://maps.google.com/?cid=13510832879522260347"
+   "name": "昌平炸雞王 向上黎明店",
+   "address": "408臺中市南屯區三厝里黎明路二段163號",
+   "cid": "12466131401376626815",
+   "place_id": "ChIJQbw73-c9aTQRf3hlDnaYAK0",
+   "maps": "https://maps.google.com/?cid=12466131401376626815"
   }
  },
  {
-  "key": "taiwan|草根綠豆沙||台中",
-  "query": "草根綠豆沙 台中",
-  "reasons": [
-   "medium_score",
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "草根豐味綠豆沙牛乳 - 逢甲店",
-   "address": "407臺中市西屯區西平里逢甲路22號",
-   "cid": "910398339529680960",
-   "place_id": "ChIJv4gZ5FUXaTQRQKjFX3diogw",
-   "maps": "https://maps.google.com/?cid=910398339529680960"
-  }
- },
- {
-  "key": "taiwan|古琦園灌湯包||忠孝路",
-  "query": "古琦園灌湯包 忠孝路",
+  "key": "taiwan|古琦園灌湯包||台中",
+  "query": "古琦園灌湯包 台中 忠孝路",
   "reasons": [
    "area_mismatch"
   ],
@@ -81,19 +64,19 @@
   }
  },
  {
-  "key": "taiwan|肉蛋吐司|健行路|健行路",
-  "query": "肉蛋吐司 健行路 健行路",
+  "key": "taiwan|胖子雞丁||台中",
+  "query": "胖子雞丁 台中 忠孝路",
   "reasons": [
-   "weak_name"
+   "area_mismatch"
   ],
   "mentions": 2,
   "by_author": false,
   "candidate": {
-   "name": "肉排蛋土司",
-   "address": "320桃園市中壢區健行里健行路132號",
-   "cid": "6927564915400114521",
-   "place_id": "ChIJ7Wwnb7MjaDQRWQHiNJanI2A",
-   "maps": "https://maps.google.com/?cid=6927564915400114521"
+   "name": "胖子雞丁雞排",
+   "address": "404臺中市北區新興里一中街20號",
+   "cid": "16956535334067313727",
+   "place_id": "ChIJ-6z1RGk9aTQRPxxx-Au3Ues",
+   "maps": "https://maps.google.com/?cid=16956535334067313727"
   }
  },
  {
@@ -321,8 +304,8 @@
   }
  },
  {
-  "key": "taiwan|阿根早點|美村路總店|美村路",
-  "query": "阿根早點 美村路總店 美村路",
+  "key": "taiwan|阿根早點|總店|美村路",
+  "query": "阿根早點 總店 美村路",
   "reasons": [
    "medium_score"
   ],
@@ -354,6 +337,22 @@
   }
  },
  {
+  "key": "taiwan|台中一蘭||台中",
+  "query": "台中一蘭 台中",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "一蘭 台灣台中朝富店",
+   "address": "407024臺中市西屯區朝富路2號",
+   "cid": "8487010281968592614",
+   "place_id": "ChIJFek42YI9aTQR5mbTpeLqx3U",
+   "maps": "https://maps.google.com/?cid=8487010281968592614"
+  }
+ },
+ {
   "key": "taiwan|山本屋日式拉麵||文創園區",
   "query": "山本屋日式拉麵 文創園區",
   "reasons": [
@@ -370,8 +369,24 @@
   }
  },
  {
-  "key": "taiwan|禾豐地瓜球||忠孝夜市",
-  "query": "禾豐地瓜球 忠孝夜市",
+  "key": "taiwan|雪花齋|大遠百專櫃|台中",
+  "query": "雪花齋 大遠百專櫃 台中 大遠百",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "雪花齋(台中遠百店)",
+   "address": "407臺中市西屯區惠來里臺灣大道三段251號B2樓",
+   "cid": "15596819585279735752",
+   "place_id": "ChIJIUn3RBUXaTQRyDd0_sYIc9g",
+   "maps": "https://maps.google.com/?cid=15596819585279735752"
+  }
+ },
+ {
+  "key": "taiwan|禾豐地瓜球||台中",
+  "query": "禾豐地瓜球 台中 忠孝夜市",
   "reasons": [
    "medium_score"
   ],
@@ -386,19 +401,83 @@
   }
  },
  {
-  "key": "taiwan|胖子雞丁||忠孝路",
-  "query": "胖子雞丁 忠孝路",
+  "key": "taiwan|茶語咖啡||台中",
+  "query": "茶語咖啡 台中 台中火車站",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "茶語咖啡",
+   "address": "400臺中市西區民生里民權路46號",
+   "cid": "9818295453034385087",
+   "place_id": "ChIJfdsu2xM9aTQRv47y6bGXQYg",
+   "maps": "https://maps.google.com/?cid=9818295453034385087"
+  }
+ },
+ {
+  "key": "taiwan|苟不理包子||台中火車站",
+  "query": "苟不理包子 台中火車站",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "天津苟不理湯包",
+   "address": "401臺中市東區振興里信義街63號",
+   "cid": "13510832879522260347",
+   "place_id": "ChIJg2YFFxY9aTQRe6WXo-segLs",
+   "maps": "https://maps.google.com/?cid=13510832879522260347"
+  }
+ },
+ {
+  "key": "taiwan|古琦園||台中",
+  "query": "古琦園 台中 忠孝路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "古猗園灌湯包",
+   "address": "407臺中市西屯區何厝里漢口路一段71號",
+   "cid": "16120519526898833584",
+   "place_id": "ChIJQcFtsIU9aTQRsJiNexmXt98",
+   "maps": "https://maps.google.com/?cid=16120519526898833584"
+  }
+ },
+ {
+  "key": "taiwan|劉漣麵||台中",
+  "query": "劉漣麵 台中 向上市場",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "胖子雞丁雞排",
-   "address": "404臺中市北區新興里一中街20號",
-   "cid": "16956535334067313727",
-   "place_id": "ChIJ-6z1RGk9aTQRPxxx-Au3Ues",
-   "maps": "https://maps.google.com/?cid=16956535334067313727"
+   "name": "劉漣麵昌平店",
+   "address": "406臺中市北屯區平昌里北平路四段98號",
+   "cid": "16661450769989967110",
+   "place_id": "ChIJRfcDoBEXaTQRBh3p-zJdOec",
+   "maps": "https://maps.google.com/?cid=16661450769989967110"
+  }
+ },
+ {
+  "key": "taiwan|發愣吃||台中",
+  "query": "發愣吃 台中 向上市場",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "發愣吃 VARMT (勤美店)",
+   "address": "403臺中市西區中興里公正路133號",
+   "cid": "14808342226410125820",
+   "place_id": "ChIJdQq_tDw9aTQR_LmXBczMgc0",
+   "maps": "https://maps.google.com/?cid=14808342226410125820"
   }
  },
  {
@@ -431,6 +510,22 @@
    "cid": "4408968093190278271",
    "place_id": "ChIJmeSz3E89aTQRf0yj_B7NLz0",
    "maps": "https://maps.google.com/?cid=4408968093190278271"
+  }
+ },
+ {
+  "key": "taiwan|協力旺雞排向上市場店|向上市場店|台中",
+  "query": "協力旺雞排向上市場店 向上市場店 台中 向上市場",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "協力旺雞排向上市場店(中美街上) 「點餐鍵線上預約自取」",
+   "address": "403臺中市西區中美街195號",
+   "cid": "8250989896008253373",
+   "place_id": "ChIJf3yLs5g9aTQRvb_oRJhngXI",
+   "maps": "https://maps.google.com/?cid=8250989896008253373"
   }
  }
 ]
