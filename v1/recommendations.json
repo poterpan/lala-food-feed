@@ -19,20 +19,25 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "芋泥的",
     "奶凍捲",
     "拔絲奶皇",
     "麵包",
+    "起司乳酪狀元餅",
     "奶凍卷",
-    "切達乳酪餅",
-    "玉露狀元餅",
-    "芋泥的",
-    "拔絲奶黃"
+    "拔絲奶黃",
+    "大菠蘿"
    ],
    "dishes": [
     {
      "name": "奶凍捲",
      "opinion": "recommend",
      "n": 3
+    },
+    {
+     "name": "芋泥的",
+     "opinion": "recommend",
+     "n": 1
     },
     {
      "name": "拔絲奶皇",
@@ -45,17 +50,12 @@
      "n": 1
     },
     {
+     "name": "起司乳酪狀元餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
      "name": "奶凍卷",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "切達乳酪餅",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "芋泥的",
      "opinion": "recommend",
      "n": 1
     },
@@ -169,8 +169,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "花生口味",
-    "泡泡冰"
+    "泡泡冰",
+    "花生口味"
    ],
    "dishes": [
     {
@@ -341,18 +341,18 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "台式牛排",
     "飲料機",
-    "冰品"
+    "冰品",
+    "台式牛排"
    ],
    "dishes": [
     {
-     "name": "台式牛排",
+     "name": "冰品",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "冰品",
+     "name": "台式牛排",
      "opinion": "recommend",
      "n": 1
     },
@@ -656,9 +656,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "綠豆碰",
     "綠豆沙餅",
-    "鳳梨酥",
-    "綠豆碰"
+    "鳳梨酥"
    ],
    "dishes": [
     {
@@ -1578,17 +1578,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "呱呱包",
-    "台式炸雞"
+    "台式炸雞",
+    "呱呱包"
    ],
    "dishes": [
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     }
@@ -2340,17 +2340,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "龍蝦清湯拉麵",
-    "叉燒"
+    "叉燒",
+    "龍蝦清湯拉麵"
    ],
    "dishes": [
     {
-     "name": "龍蝦清湯拉麵",
+     "name": "叉燒",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "叉燒",
+     "name": "龍蝦清湯拉麵",
      "opinion": "recommend",
      "n": 1
     }
@@ -3701,17 +3701,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "肉鬆",
-    "柴魚"
+    "柴魚",
+    "肉鬆"
    ],
    "dishes": [
     {
-     "name": "肉鬆",
+     "name": "柴魚",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "柴魚",
+     "name": "肉鬆",
      "opinion": "recommend",
      "n": 1
     }
@@ -6499,10 +6499,16 @@
    "visited": false,
    "recommends": null,
    "planned": false,
-   "saved": false,
-   "saved_at": null,
+   "saved": true,
+   "saved_at": 1796750987,
    "saved_note": null,
-   "lists": []
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
   },
   "sources": [
    "https://www.threads.com/@cracraru0.0/post/DgtBZ5jBvlo",
@@ -16477,6 +16483,62 @@
   ]
  },
  {
+  "id": "18355099792701113205",
+  "cid": "18355099792701113205",
+  "place_id": "ChIJYXit0c6rQjQRdcPLEANquv4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=18355099792701113205",
+  "name": "法朋烘焙甜點坊",
+  "address": "臺北市大安區敦煌里仁愛路四段300巷20弄11號",
+  "city": "台北市",
+  "lat": 25.036365,
+  "lng": 121.553795,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "水果系蛋糕",
+    "太妃糖雙層乳酪"
+   ],
+   "dishes": [
+    {
+     "name": "水果系蛋糕",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "太妃糖雙層乳酪",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1796751069,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@doublecakekylie/post/Dgsi21ZEwFt",
+   "https://www.threads.com/@zeke_6973/post/DgsiKC1EyQb"
+  ]
+ },
+ {
   "id": "711225990019134558",
   "cid": "711225990019134558",
   "place_id": "ChIJ_8XKO4mpQjQRXrQdCkXI3gk",
@@ -21702,10 +21764,16 @@
    "visited": false,
    "recommends": null,
    "planned": false,
-   "saved": false,
-   "saved_at": null,
+   "saved": true,
+   "saved_at": 1796751095,
    "saved_note": null,
-   "lists": []
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
   },
   "sources": [
    "https://www.threads.com/@xuann_127/post/Dgsi4JcI8HZ"
