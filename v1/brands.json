@@ -181,13 +181,14 @@
    "胖老爹55台": 1
   },
   "stance": {
-   "other_user:recommend": 16,
-   "author:mention": 11,
-   "other_user:mention": 4,
    "author:recommend": 13,
+   "other_user:recommend": 15,
+   "author:mention": 10,
    "other_user:question": 2,
    "other_user:negative": 1,
-   "other_user:mixed": 1
+   "other_user:mention": 5,
+   "other_user:mixed": 1,
+   "author:negative": 1
   },
   "experience": "visited",
   "author_recommends": true,
@@ -213,7 +214,7 @@
     "n": 1
    }
   ],
-  "comment": "我还是选胖老爹",
+  "comment": "没吃过胖老爹55台杏鲍菇的朋友",
   "saved_branch_cids": [],
   "first_seen": "2026-09-18T01:16:09Z",
   "last_seen": "2026-12-08T17:08:51Z",
@@ -277,22 +278,34 @@
    "肯德基早餐": 1
   },
   "stance": {
-   "other_user:recommend": 11,
-   "other_user:question": 5,
-   "author:mention": 6,
-   "other_user:negative": 4,
-   "other_user:mention": 7,
+   "other_user:recommend": 9,
+   "other_user:question": 4,
+   "author:mention": 7,
+   "other_user:mention": 8,
+   "other_user:negative": 5,
    "other_user:mixed": 1,
    "author:mixed": 1
   },
   "experience": "visited",
   "author_recommends": false,
   "items": [
-   "炸鸡"
+   "纸包鸡",
+   "肯德基广告",
+   "肯德基广告分析"
   ],
   "dishes": [
    {
-    "name": "炸鸡",
+    "name": "纸包鸡",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "肯德基广告",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "肯德基广告分析",
     "opinion": "mention",
     "n": 1
    }
@@ -304,7 +317,6 @@
   "sources": [
    "https://www.threads.com/@1_shiou0921/post/Dgj1Q-3Eru0",
    "https://www.threads.com/@_lesyeuxde_/post/DgkLj1ZkjAf",
-   "https://www.threads.com/@_liluoxi_/post/Dgj2I3fGejm",
    "https://www.threads.com/@_mdfkerr/post/DfAuWziE884",
    "https://www.threads.com/@a44775787a/post/DgkkA3IE9dx",
    "https://www.threads.com/@ack.aqq/post/DewAHiLkzQC",
@@ -336,6 +348,7 @@
    "https://www.threads.com/@zeke_6973/post/Dgj1FGzEdpt",
    "https://www.threads.com/@zeke_6973/post/Dgj1qnJkeeD",
    "https://www.threads.com/@zeke_6973/post/Dgj5zpMIPPw",
+   "https://www.threads.com/@zeke_6973/post/Dgj7MqpoPet",
    "https://www.threads.com/@zxc001124/post/Df6KBcmozU0"
   ],
   "branch_count": null,
@@ -905,7 +918,7 @@
  {
   "brand": "50嵐",
   "names_in_threads": {
-   "50嵐": 10,
+   "50嵐": 9,
    "50岚": 4
   },
   "stance": {
@@ -913,8 +926,7 @@
    "author:recommend": 2,
    "other_user:mention": 2,
    "other_user:question": 2,
-   "author:mention": 5,
-   "author:mixed": 1
+   "author:mention": 5
   },
   "experience": "visited",
   "author_recommends": true,
@@ -923,28 +935,21 @@
    "八冰绿",
    "柠檬绿",
    "拿铁",
-   "柚子茶",
-   "柠檬茶",
    "拿铁类"
   ],
   "dishes": [
-   {
-    "name": "八冰绿",
-    "opinion": "recommend",
-    "n": 2
-   },
    {
     "name": "四季奶青",
     "opinion": "recommend",
     "n": 1
    },
    {
-    "name": "柠檬绿",
+    "name": "八冰绿",
     "opinion": "recommend",
     "n": 1
    },
    {
-    "name": "柠檬茶",
+    "name": "柠檬绿",
     "opinion": "recommend",
     "n": 1
    },
@@ -957,18 +962,13 @@
     "name": "拿铁类",
     "opinion": "mention",
     "n": 1
-   },
-   {
-    "name": "柚子茶",
-    "opinion": "negative",
-    "n": 1
    }
   ],
   "comment": "我最爱50岚",
   "saved_branch_cids": [],
   "first_seen": "2026-09-28T15:43:29Z",
-  "last_seen": "2026-12-05T08:37:22Z",
-  "mentions": 14,
+  "last_seen": "2026-12-05T08:30:53Z",
+  "mentions": 13,
   "sources": [
    "https://www.threads.com/@biophilia0319/post/DgP5W_cGK-2",
    "https://www.threads.com/@felix1256890/post/Dd1iLCpmHV-",
@@ -982,8 +982,7 @@
    "https://www.threads.com/@zeke_6973/post/DfQznchAUy6",
    "https://www.threads.com/@zeke_6973/post/DgP5gROoMRx",
    "https://www.threads.com/@zeke_6973/post/DgQQ5b1k5vE",
-   "https://www.threads.com/@zeke_6973/post/DgRR2Sek-xM",
-   "https://www.threads.com/@zeke_6973/post/Dgj3doyER7T"
+   "https://www.threads.com/@zeke_6973/post/DgRR2Sek-xM"
   ],
   "branch_count": null,
   "branches": []
@@ -1384,6 +1383,58 @@
   "branches": []
  },
  {
+  "brand": "海底撈",
+  "names_in_threads": {
+   "海底撈": 6,
+   "海底捞火锅": 2,
+   "海底捞": 1
+  },
+  "stance": {
+   "other_user:question": 2,
+   "author:negative": 1,
+   "other_user:mention": 3,
+   "author:mention": 1,
+   "author:recommend": 1,
+   "other_user:recommend": 1
+  },
+  "experience": "visited",
+  "author_recommends": false,
+  "items": [
+   "火锅",
+   "炒饭"
+  ],
+  "dishes": [
+   {
+    "name": "炒饭",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "火锅",
+    "opinion": "mention",
+    "n": 1
+   }
+  ],
+  "comment": "看完去吃海底捞",
+  "saved_branch_cids": [],
+  "first_seen": "2026-10-24T12:30:39Z",
+  "last_seen": "2026-12-09T17:14:07Z",
+  "mentions": 9,
+  "sources": [
+   "https://www.threads.com/@9ay_69qwq/post/DgPQdztkgDW",
+   "https://www.threads.com/@amandayen22/post/DgP4k9OI8t2",
+   "https://www.threads.com/@chia_0319/post/DgPnJUUkt9j",
+   "https://www.threads.com/@funintaipei/post/DgP5M4dEgbA",
+   "https://www.threads.com/@kai___828/post/DgvFx3BE4v7",
+   "https://www.threads.com/@ting_an_q/post/De4IxgJjy0h",
+   "https://www.threads.com/@zeke_6973/post/DfC2OCCgcLT",
+   "https://www.threads.com/@zeke_6973/post/DgP33dHIGgl",
+   "https://www.threads.com/@zeke_6973/post/DgPRfjfoGpn"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "QBurger",
   "names_in_threads": {
    "Qburger": 6,
@@ -1446,56 +1497,6 @@
    "https://www.threads.com/@westwest0808/post/Dej7KhZD5pU",
    "https://www.threads.com/@zeke_6973/post/Dei0YQ2oAr8",
    "https://www.threads.com/@zeke_6973/post/DeivZXnoK7Y"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
-  "brand": "海底撈",
-  "names_in_threads": {
-   "海底撈": 6,
-   "海底捞": 1,
-   "海底捞火锅": 1
-  },
-  "stance": {
-   "other_user:question": 2,
-   "author:negative": 1,
-   "other_user:mention": 3,
-   "author:mention": 1,
-   "author:recommend": 1
-  },
-  "experience": "visited",
-  "author_recommends": false,
-  "items": [
-   "火锅",
-   "炒饭"
-  ],
-  "dishes": [
-   {
-    "name": "炒饭",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "火锅",
-    "opinion": "mention",
-    "n": 1
-   }
-  ],
-  "comment": "看完去吃海底捞",
-  "saved_branch_cids": [],
-  "first_seen": "2026-10-24T12:30:39Z",
-  "last_seen": "2026-11-27T14:27:45Z",
-  "mentions": 8,
-  "sources": [
-   "https://www.threads.com/@9ay_69qwq/post/DgPQdztkgDW",
-   "https://www.threads.com/@amandayen22/post/DgP4k9OI8t2",
-   "https://www.threads.com/@chia_0319/post/DgPnJUUkt9j",
-   "https://www.threads.com/@funintaipei/post/DgP5M4dEgbA",
-   "https://www.threads.com/@ting_an_q/post/De4IxgJjy0h",
-   "https://www.threads.com/@zeke_6973/post/DfC2OCCgcLT",
-   "https://www.threads.com/@zeke_6973/post/DgP33dHIGgl",
-   "https://www.threads.com/@zeke_6973/post/DgPRfjfoGpn"
   ],
   "branch_count": null,
   "branches": []
@@ -1765,41 +1766,52 @@
   "branches": []
  },
  {
-  "brand": "春水堂",
+  "brand": "花小小新疆炒米粉",
   "names_in_threads": {
-   "春水堂": 6
+   "花小小新疆炒米粉": 6
   },
   "stance": {
-   "other_user:question": 1,
-   "author:mention": 1,
-   "other_user:recommend": 3,
-   "other_user:negative": 1
+   "author:mention": 4,
+   "author:recommend": 2
   },
-  "experience": "unknown",
-  "author_recommends": false,
+  "experience": "visited",
+  "author_recommends": true,
   "items": [
-   "奶茶"
+   "新疆炒米粉",
+   "酸菜炒鸡蛋",
+   "自制酸菜炒鸡蛋"
   ],
   "dishes": [
    {
-    "name": "奶茶",
-    "opinion": "mention",
+    "name": "酸菜炒鸡蛋",
+    "opinion": "recommend",
+    "n": 3
+   },
+   {
+    "name": "自制酸菜炒鸡蛋",
+    "opinion": "recommend",
     "n": 1
+   },
+   {
+    "name": "新疆炒米粉",
+    "opinion": "mention",
+    "n": 4
    }
   ],
+  "comment": "点的花小小新疆炒米粉外卖",
   "saved_branch_cids": [],
-  "first_seen": "2026-11-03T13:06:52Z",
-  "last_seen": "2026-12-08T13:55:40Z",
+  "first_seen": "2026-12-09T16:39:11Z",
+  "last_seen": "2026-12-09T17:38:01Z",
   "mentions": 6,
   "sources": [
-   "https://www.threads.com/@aran_89429/post/Dgr-AqAkh7n",
-   "https://www.threads.com/@arisu_2868/post/Dgr7r-TkQ8W",
-   "https://www.threads.com/@jjsleepy_0328/post/DfR83hun7Y5",
-   "https://www.threads.com/@venuste/post/Dgr-P4wkel7",
-   "https://www.threads.com/@wang__12.7/post/DgsKRi9k1GZ",
-   "https://www.threads.com/@zeke_6973/post/Dgr-MhEoLTr"
+   "https://www.threads.com/@zeke_6973/post/DgvByFUIJdI",
+   "https://www.threads.com/@zeke_6973/post/DgvCb9GoC8D",
+   "https://www.threads.com/@zeke_6973/post/DgvDCA9oCA1",
+   "https://www.threads.com/@zeke_6973/post/DgvDpP-oGke",
+   "https://www.threads.com/@zeke_6973/post/DgvEw6coI2Q",
+   "https://www.threads.com/@zeke_6973/post/DgvIg8rIAfj"
   ],
-  "branch_count": null,
+  "branch_count": 10,
   "branches": []
  },
  {
@@ -2241,6 +2253,35 @@
   ]
  },
  {
+  "brand": "藏壽司",
+  "names_in_threads": {
+   "藏壽司": 3,
+   "藏寿司": 1
+  },
+  "stance": {
+   "other_user:recommend": 1,
+   "other_user:mention": 1,
+   "other_user:question": 1,
+   "author:mention": 1
+  },
+  "experience": "planned",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-05T12:35:18Z",
+  "last_seen": "2026-12-09T18:01:09Z",
+  "mentions": 4,
+  "sources": [
+   "https://www.threads.com/@hanna._.kaooooo/post/Dgu_CH8komm",
+   "https://www.threads.com/@qw998800/post/DfXKZ4Nmi6P",
+   "https://www.threads.com/@zeke_6973/post/DgvLKV-oJFR",
+   "https://www.threads.com/@ztsc09187575970/post/DfXCwg8AYoH"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "三媽",
   "names_in_threads": {
    "三媽": 3,
@@ -2302,8 +2343,7 @@
    "美芝城": 4
   },
   "stance": {
-   "other_user:recommend": 2,
-   "other_user:mixed": 1,
+   "other_user:recommend": 3,
    "other_user:mention": 1
   },
   "experience": "unknown",
@@ -4077,30 +4117,6 @@
   "branches": []
  },
  {
-  "brand": "藏壽司",
-  "names_in_threads": {
-   "藏壽司": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-05T12:35:18Z",
-  "last_seen": "2026-11-05T13:41:22Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@qw998800/post/DfXKZ4Nmi6P",
-   "https://www.threads.com/@ztsc09187575970/post/DfXCwg8AYoH"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
   "brand": "我家牛排",
   "names_in_threads": {
    "我家牛排": 2
@@ -4304,49 +4320,6 @@
   "branches": []
  },
  {
-  "brand": "一百種味道",
-  "names_in_threads": {
-   "一百種味道": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-08T17:24:21Z",
-  "last_seen": "2026-12-08T17:26:03Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@linda_0207_/post/DgsiWeQE-4o",
-   "https://www.threads.com/@zeke_6973/post/DgsiKC1EyQb"
-  ],
-  "branch_count": 2,
-  "branches": [
-   {
-    "id": "1558302498753604068",
-    "cid": "1558302498753604068",
-    "name": "一百種味道 總店",
-    "address": "300新竹市北區興南里勝利路183號",
-    "lat": 24.801403099999998,
-    "lng": 120.96442169999999,
-    "maps_url": "https://maps.google.com/?cid=1558302498753604068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "14548749976280649440",
-    "cid": "14548749976280649440",
-    "name": "一百種味道 -三民店",
-    "address": "300新竹市東區復中里三民路35號",
-    "lat": 24.808733300000004,
-    "lng": 120.97535510000002,
-    "maps_url": "https://maps.google.com/?cid=14548749976280649440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
   "brand": "一点点",
   "names_in_threads": {
    "一点点": 1,
@@ -4492,48 +4465,6 @@
   "branches": []
  },
  {
-  "brand": "湯棧",
-  "names_in_threads": {
-   "湯棧": 2
-  },
-  "stance": {
-   "other_user:recommend": 2
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-25T17:43:44Z",
-  "last_seen": "2026-12-05T14:03:26Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@lcc.91/post/Dgkcxx9E2Sk",
-   "https://www.threads.com/@ppppplovetzu/post/DgLGCoymegm"
-  ],
-  "branch_count": 2,
-  "branches": [
-   {
-    "id": "7240415808187134202",
-    "cid": "7240415808187134202",
-    "name": "湯棧 公益店",
-    "address": "408臺中市南屯區溝墘里公益路二段248號",
-    "lat": 24.1511334,
-    "lng": 120.64474479999998,
-    "maps_url": "https://maps.google.com/?cid=7240415808187134202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "18393998846576191713",
-    "cid": "18393998846576191713",
-    "name": "湯棧 中清店",
-    "address": "406臺中市北屯區新平里中清路二段1037號",
-    "lat": 24.1901517,
-    "lng": 120.6611688,
-    "maps_url": "https://maps.google.com/?cid=18393998846576191713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
   "brand": "雞柳大人",
   "names_in_threads": {
    "雞柳大人": 2
@@ -4623,6 +4554,29 @@
    "https://www.threads.com/@zeke_6973/post/DgO7uhnoMIt"
   ],
   "branch_count": 10,
+  "branches": []
+ },
+ {
+  "brand": "春水堂",
+  "names_in_threads": {
+   "春水堂": 2
+  },
+  "stance": {
+   "other_user:recommend": 2
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-03T13:06:52Z",
+  "last_seen": "2026-12-08T11:48:12Z",
+  "mentions": 2,
+  "sources": [
+   "https://www.threads.com/@arisu_2868/post/Dgr7r-TkQ8W",
+   "https://www.threads.com/@jjsleepy_0328/post/DfR83hun7Y5"
+  ],
+  "branch_count": null,
   "branches": []
  },
  {
@@ -6898,6 +6852,28 @@
   ]
  },
  {
+  "brand": "湯棧",
+  "names_in_threads": {
+   "湯棧": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-25T17:43:44Z",
+  "last_seen": "2026-11-25T17:43:44Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@ppppplovetzu/post/DgLGCoymegm"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "老江紅茶",
   "names_in_threads": {
    "老江紅茶": 1
@@ -8566,7 +8542,7 @@
    "华莱士": 1
   },
   "stance": {
-   "other_user:negative": 1
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -8581,6 +8557,56 @@
   ],
   "branch_count": 20,
   "branches": []
+ },
+ {
+  "brand": "美墨炸雞",
+  "names_in_threads": {
+   "美墨炸雞": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T08:18:55Z",
+  "last_seen": "2026-12-05T08:18:55Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@ruuu_lee/post/Dgj1WdokwzP"
+  ],
+  "branch_count": 3,
+  "branches": [
+   {
+    "id": "14596500087267352389",
+    "cid": "14596500087267352389",
+    "name": "德州美墨炸雞 DREAM PLAZA店",
+    "address": "11065臺北市信義區興雅里松高路11號B2-103之一",
+    "lat": 25.039782300000002,
+    "lng": 121.56545320000001,
+    "maps_url": "https://maps.google.com/?cid=14596500087267352389&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "770865909740620595",
+    "cid": "770865909740620595",
+    "name": "德州美墨炸雞 京站店",
+    "address": "103臺北市大同區建明里承德路一段1號B2",
+    "lat": 25.0488522,
+    "lng": 121.51833130000001,
+    "maps_url": "https://maps.google.com/?cid=770865909740620595&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "3756619376504609522",
+    "cid": "3756619376504609522",
+    "name": "德州美墨炸雞 天母店",
+    "address": "111台北市士林区天禄里中山北路六段752號1樓",
+    "lat": 25.115713799999998,
+    "lng": 121.52830119999999,
+    "maps_url": "https://maps.google.com/?cid=3756619376504609522&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "淇里思印度餐廳",
@@ -8676,6 +8702,28 @@
     "maps_url": "https://maps.google.com/?cid=618326093217197856&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    }
   ]
+ },
+ {
+  "brand": "偈亭",
+  "names_in_threads": {
+   "偈亭": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-06T16:39:18Z",
+  "last_seen": "2026-12-06T16:39:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@z_y_song_/post/DgnTaRTmadd"
+  ],
+  "branch_count": 6,
+  "branches": []
  },
  {
   "brand": "喜茶",
@@ -8778,6 +8826,91 @@
    "https://www.threads.com/@pandora_ynk/post/DgnDdx9Ewel"
   ],
   "branch_count": 16,
+  "branches": []
+ },
+ {
+  "brand": "一百種味道",
+  "names_in_threads": {
+   "一百種味道": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-08T17:26:03Z",
+  "last_seen": "2026-12-08T17:26:03Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@linda_0207_/post/DgsiWeQE-4o"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "1558302498753604068",
+    "cid": "1558302498753604068",
+    "name": "一百種味道 總店",
+    "address": "300新竹市北區興南里勝利路183號",
+    "lat": 24.801403099999998,
+    "lng": 120.96442169999999,
+    "maps_url": "https://maps.google.com/?cid=1558302498753604068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "14548749976280649440",
+    "cid": "14548749976280649440",
+    "name": "一百種味道 -三民店",
+    "address": "300新竹市東區復中里三民路35號",
+    "lat": 24.808733300000004,
+    "lng": 120.97535510000002,
+    "maps_url": "https://maps.google.com/?cid=14548749976280649440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "君悅排骨",
+  "names_in_threads": {
+   "君悅排骨": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-09T15:44:41Z",
+  "last_seen": "2026-12-09T15:44:41Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@mihua_chanellee0808/post/Dgu7i8RxfNb"
+  ],
+  "branch_count": 11,
+  "branches": []
+ },
+ {
+  "brand": "Sylvie-森林甜點",
+  "names_in_threads": {
+   "Sylvie-森林甜點": 1
+  },
+  "stance": {
+   "other_user:negative": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-09T12:25:02Z",
+  "last_seen": "2026-12-09T12:25:02Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@radiantdot_/post/Dguksm9o0nz"
+  ],
+  "branch_count": 7,
   "branches": []
  },
  {
