@@ -19,20 +19,30 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "起司乳酪狀元餅",
+    "芋泥的",
     "奶凍捲",
+    "麵包",
+    "起司乳酪狀元餅",
     "拔絲奶黃",
     "大菠蘿",
     "蒜蒜包",
-    "乳酪狀元餅",
-    "奶凍卷",
-    "麵包"
+    "乳酪狀元餅"
    ],
    "dishes": [
     {
      "name": "奶凍捲",
      "opinion": "recommend",
      "n": 3
+    },
+    {
+     "name": "芋泥的",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "麵包",
+     "opinion": "recommend",
+     "n": 1
     },
     {
      "name": "起司乳酪狀元餅",
@@ -56,16 +66,6 @@
     },
     {
      "name": "乳酪狀元餅",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "奶凍卷",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "麵包",
      "opinion": "recommend",
      "n": 1
     }
@@ -222,8 +222,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "花生口味",
-    "泡泡冰"
+    "泡泡冰",
+    "花生口味"
    ],
    "dishes": [
     {
@@ -461,19 +461,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "墨西哥起司球",
     "炸雞胗",
     "洋蔥圈",
     "高麗菜沙拉",
     "紅茶",
-    "奶茶"
+    "奶茶",
+    "墨西哥起司球"
    ],
    "dishes": [
-    {
-     "name": "墨西哥起司球",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "炸雞胗",
      "opinion": "recommend",
@@ -496,6 +491,11 @@
     },
     {
      "name": "奶茶",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "墨西哥起司球",
      "opinion": "recommend",
      "n": 1
     }
@@ -540,9 +540,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "鳳梨酥",
     "綠豆碰",
-    "綠豆沙餅"
+    "綠豆沙餅",
+    "鳳梨酥"
    ],
    "dishes": [
     {
@@ -930,8 +930,8 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "奶凍捲",
-    "芋泥的"
+    "芋泥的",
+    "奶凍捲"
    ],
    "dishes": [
     {
@@ -987,16 +987,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "起酥堡臭豆腐",
     "脆皮臭豆腐",
-    "起酥堡"
+    "起酥堡",
+    "起酥堡臭豆腐"
    ],
    "dishes": [
-    {
-     "name": "起酥堡臭豆腐",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "脆皮臭豆腐",
      "opinion": "recommend",
@@ -1004,6 +999,11 @@
     },
     {
      "name": "起酥堡",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "起酥堡臭豆腐",
      "opinion": "recommend",
      "n": 1
     }
@@ -1098,17 +1098,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "紅糟肉圓",
-    "蚵仔煎"
+    "蚵仔煎",
+    "紅糟肉圓"
    ],
    "dishes": [
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -1509,17 +1509,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "呱呱包",
-    "台式炸雞"
+    "台式炸雞",
+    "呱呱包"
    ],
    "dishes": [
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     }
@@ -1641,10 +1641,10 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "蝦仁羹",
-    "豬腳肉",
     "滷肉飯",
-    "蹄髈肉"
+    "蹄髈肉",
+    "蝦仁羹",
+    "豬腳肉"
    ],
    "dishes": [
     {
@@ -2960,6 +2960,50 @@
   "sources": [
    "https://www.threads.com/@hongyu._0326/post/DgS59xokzZk",
    "https://www.threads.com/@quwwwennn/post/DgSs0Skknkg"
+  ]
+ },
+ {
+  "id": "17904999019670999839",
+  "cid": "17904999019670999839",
+  "place_id": "ChIJRTchf2ypQjQRHxM1X75Ve_g",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=17904999019670999839",
+  "name": "滋養和菓子",
+  "address": "臺北市大同區大有里迪化街一段247號",
+  "city": "台北市",
+  "lat": 25.060479,
+  "lng": 121.509449,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "草莓大福"
+   ],
+   "dishes": [
+    {
+     "name": "草莓大福",
+     "opinion": "recommend",
+     "n": 2
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@rainfox2k3/post/DgwogqgjYgZ",
+   "https://www.threads.com/@sakaban0198/post/Dgwq9zckgPk"
   ]
  },
  {
@@ -6515,6 +6559,49 @@
   ]
  },
  {
+  "id": "3164107802313516216",
+  "cid": "3164107802313516216",
+  "place_id": "ChIJYxhak2-rQjQRuGTwM0gr6Ss",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=3164107802313516216",
+  "name": "I'm donut ? Taipei Dunhua",
+  "address": "臺北市大安區光武里敦化南路1段188號",
+  "city": "台北市",
+  "lat": 25.042682,
+  "lng": 121.548482,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "覆盆莓口味"
+   ],
+   "dishes": [
+    {
+     "name": "覆盆莓口味",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@sakaban0198/post/Dgwq9zckgPk"
+  ]
+ },
+ {
   "id": "1971366509624393127",
   "cid": "1971366509624393127",
   "place_id": "ChIJw0szXfsXaTQRp31DUGWzWxs",
@@ -7862,6 +7949,49 @@
   ]
  },
  {
+  "id": "14508383344310969198",
+  "cid": "14508383344310969198",
+  "place_id": "ChIJYYoUwICuQjQRbmPZbsghWMk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14508383344310969198",
+  "name": "三明堂",
+  "address": "臺北市士林區天山里天母東路49之1號",
+  "city": "台北市",
+  "lat": 25.118246,
+  "lng": 121.532838,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "草莓大福"
+   ],
+   "dishes": [
+    {
+     "name": "草莓大福",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@jennifer1215js/post/DgwoV6OEZY_"
+  ]
+ },
+ {
   "id": "6985685691391750868",
   "cid": "6985685691391750868",
   "place_id": "ChIJIbOywPCpQjQR1DLv4x8k8mA",
@@ -8424,6 +8554,49 @@
   },
   "sources": [
    "https://www.threads.com/@001010_lyy/post/Df3ldnogRR7"
+  ]
+ },
+ {
+  "id": "10776096884770699276",
+  "cid": "10776096884770699276",
+  "place_id": "ChIJLx4W1Q6pQjQRDHjzwQVjjJU",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=10776096884770699276",
+  "name": "人性甜點",
+  "address": "臺北市中正區文盛里羅斯福路三段316巷5號",
+  "city": "台北市",
+  "lat": 25.015693,
+  "lng": 121.532276,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "泡芙"
+   ],
+   "dishes": [
+    {
+     "name": "泡芙",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@dannnnnnnniel_2006/post/Dgwq-BAk9mz"
   ]
  },
  {
