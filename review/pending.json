@@ -866,10 +866,10 @@
   }
  },
  {
-  "key": "taiwan|市政府新娘小吃||信義區",
-  "query": "市政府新娘小吃 信義區 吳興街",
+  "key": "taiwan|新娘小吃||市政府",
+  "query": "新娘小吃 市政府",
   "reasons": [
-   "weak_name"
+   "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
@@ -879,22 +879,6 @@
    "cid": "14464122018475456078",
    "place_id": "ChIJ-22mHEurQjQRTrYic1fiusg",
    "maps": "https://maps.google.com/?cid=14464122018475456078"
-  }
- },
- {
-  "key": "taiwan|市政府新娘小吃||市政府",
-  "query": "市政府新娘小吃 市政府",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "市政府",
-   "address": "110臺北市信義區興雅里忠孝東路五段2號",
-   "cid": "8139917704906643734",
-   "place_id": "ChIJ-dJnWbmrQjQRFpnfhQbM9nA",
-   "maps": "https://maps.google.com/?cid=8139917704906643734"
   }
  },
  {

@@ -1670,6 +1670,18 @@ window.LALA_POSTS = {
    "text": "吃过哈哈哈"
   }
  ],
+ "14190431072833714777": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgxk7S0oP7p",
+   "date": "2026-12-10",
+   "text": "優仕紳烘焙館 USS Bakery\n个人感觉这个蛋挞一般，复烤一下应该更好吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgxorHVIPBo",
+   "date": "2026-12-10",
+   "text": "是北车的優仕紳烘焙館 USS Bakery，蛋挞不好吃，面包好吃，复烤一下"
+  }
+ ],
  "616519807584140302": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgOfmC6AU9i",
@@ -2035,6 +2047,18 @@ window.LALA_POSTS = {
    "text": "✅"
   }
  ],
+ "11496230489420672286": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdfpclmoLoh",
+   "date": "2026-09-20",
+   "text": "我一定要吃😋"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgLF8VOgUYS",
+   "date": "2026-11-25",
+   "text": "早上实在起不来"
+  }
+ ],
  "16990795618530835403": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfyjijbIIgo",
@@ -2237,18 +2261,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgKkZT9IDXt",
    "date": "2026-11-25",
    "text": "笑死，还好我今天吃饱了打算下次再吃\n路过阿华热炒倒是有开门欸"
-  }
- ],
- "11496230489420672286": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdfpclmoLoh",
-   "date": "2026-09-20",
-   "text": "我一定要吃😋"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgLF8VOgUYS",
-   "date": "2026-11-25",
-   "text": "早上实在起不来"
   }
  ],
  "3726860299063438492": [
