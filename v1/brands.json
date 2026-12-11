@@ -179,21 +179,20 @@
  {
   "brand": "胖老爹",
   "names_in_threads": {
-   "胖老爹": 43,
+   "胖老爹": 42,
    "胖老爹美式炸雞": 2,
    "胖老爹炸雞": 1,
    "胖老爹炸鸡": 1,
    "胖老爹55台": 1
   },
   "stance": {
-   "author:recommend": 13,
    "other_user:recommend": 15,
-   "author:mention": 10,
-   "other_user:question": 2,
-   "other_user:negative": 1,
+   "author:mention": 9,
    "other_user:mention": 5,
-   "other_user:mixed": 1,
-   "author:negative": 1
+   "author:recommend": 13,
+   "other_user:question": 3,
+   "other_user:negative": 1,
+   "other_user:mixed": 1
   },
   "experience": "visited",
   "author_recommends": true,
@@ -219,11 +218,11 @@
     "n": 1
    }
   ],
-  "comment": "没吃过胖老爹55台杏鲍菇的朋友",
+  "comment": "我还是选胖老爹",
   "saved_branch_cids": [],
   "first_seen": "2026-09-18T01:16:09Z",
-  "last_seen": "2026-12-08T17:08:51Z",
-  "mentions": 48,
+  "last_seen": "2026-12-11T16:24:37Z",
+  "mentions": 47,
   "sources": [
    "https://www.threads.com/@204ac/post/DfonRelIGkB",
    "https://www.threads.com/@83840fod/post/DgdGCKeEu_w",
@@ -239,6 +238,7 @@
    "https://www.threads.com/@fbgjdhsajwjjsxjzjjs/post/De9LXAbk0xa",
    "https://www.threads.com/@hiraeth__1125/post/DeHOKyfE21o",
    "https://www.threads.com/@j.94ls/post/Dgci66_mGHj",
+   "https://www.threads.com/@jiaxind52/post/Dg0JtFamGT7",
    "https://www.threads.com/@kssk_1025/post/De46KNOkyMf",
    "https://www.threads.com/@morris_0718/post/Dgj4I98GmRT",
    "https://www.threads.com/@q840723p/post/DeHcPIzEhdU",
@@ -269,8 +269,6 @@
    "https://www.threads.com/@zeke_6973/post/Dgj2DXDEfi1",
    "https://www.threads.com/@zeke_6973/post/Dgj7KVMoKOr",
    "https://www.threads.com/@zeke_6973/post/Dgj7PNNoJV7",
-   "https://www.threads.com/@zeke_6973/post/DgpiTe4INV8",
-   "https://www.threads.com/@zeke_6973/post/DgsDFaXoCb9",
    "https://www.threads.com/@zeke_6973/post/DgsgYcXkylN"
   ],
   "branch_count": null,
@@ -1034,58 +1032,6 @@
   "branches": []
  },
  {
-  "brand": "鼎泰豐",
-  "names_in_threads": {
-   "鼎泰丰": 8,
-   "鼎泰豐": 4
-  },
-  "stance": {
-   "author:recommend": 3,
-   "other_user:mention": 6,
-   "author:mention": 1,
-   "other_user:question": 2
-  },
-  "experience": "visited",
-  "author_recommends": true,
-  "items": [
-   "牛肉面",
-   "芋泥小笼包"
-  ],
-  "dishes": [
-   {
-    "name": "牛肉面",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "芋泥小笼包",
-    "opinion": "recommend",
-    "n": 1
-   }
-  ],
-  "comment": "除了鼎泰丰最好吃的牛肉面了",
-  "saved_branch_cids": [],
-  "first_seen": "2026-09-13T04:27:08Z",
-  "last_seen": "2026-12-05T15:25:30Z",
-  "mentions": 12,
-  "sources": [
-   "https://www.threads.com/@308__joker_chang/post/DgMYA2lkzaA",
-   "https://www.threads.com/@77o_o49/post/DgMUhT7mMaS",
-   "https://www.threads.com/@bingbingder487/post/DetoVxAnTWG",
-   "https://www.threads.com/@cable.shen/post/Det5JkXD_pA",
-   "https://www.threads.com/@eateatpig/post/DetivGmIEmx",
-   "https://www.threads.com/@mong.gyo/post/DeMGux-jzA7",
-   "https://www.threads.com/@mong.gyo/post/DetQ7dWE5p3",
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG",
-   "https://www.threads.com/@zeke_6973/post/DdNs2StIK_R",
-   "https://www.threads.com/@zeke_6973/post/DdvrLp5IJFn",
-   "https://www.threads.com/@zeke_6973/post/DgMUYHRIIwk",
-   "https://www.threads.com/@zeke_6973/post/DgMaVsUIDqK"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
   "brand": "鮮芋仙",
   "names_in_threads": {
    "鮮芋仙": 8,
@@ -1132,6 +1078,57 @@
    "https://www.threads.com/@zeke_6973/post/DgOyoNvgc5z"
   ],
   "branch_count": 14,
+  "branches": []
+ },
+ {
+  "brand": "鼎泰豐",
+  "names_in_threads": {
+   "鼎泰丰": 8,
+   "鼎泰豐": 3
+  },
+  "stance": {
+   "author:recommend": 3,
+   "other_user:mention": 5,
+   "author:mention": 1,
+   "other_user:question": 2
+  },
+  "experience": "visited",
+  "author_recommends": true,
+  "items": [
+   "牛肉面",
+   "芋泥小笼包"
+  ],
+  "dishes": [
+   {
+    "name": "牛肉面",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "芋泥小笼包",
+    "opinion": "recommend",
+    "n": 1
+   }
+  ],
+  "comment": "除了鼎泰丰最好吃的牛肉面了",
+  "saved_branch_cids": [],
+  "first_seen": "2026-09-13T04:27:08Z",
+  "last_seen": "2026-11-26T06:00:21Z",
+  "mentions": 11,
+  "sources": [
+   "https://www.threads.com/@308__joker_chang/post/DgMYA2lkzaA",
+   "https://www.threads.com/@77o_o49/post/DgMUhT7mMaS",
+   "https://www.threads.com/@bingbingder487/post/DetoVxAnTWG",
+   "https://www.threads.com/@cable.shen/post/Det5JkXD_pA",
+   "https://www.threads.com/@eateatpig/post/DetivGmIEmx",
+   "https://www.threads.com/@mong.gyo/post/DeMGux-jzA7",
+   "https://www.threads.com/@mong.gyo/post/DetQ7dWE5p3",
+   "https://www.threads.com/@zeke_6973/post/DdNs2StIK_R",
+   "https://www.threads.com/@zeke_6973/post/DdvrLp5IJFn",
+   "https://www.threads.com/@zeke_6973/post/DgMUYHRIIwk",
+   "https://www.threads.com/@zeke_6973/post/DgMaVsUIDqK"
+  ],
+  "branch_count": null,
   "branches": []
  },
  {
@@ -1676,6 +1673,39 @@
   "branches": []
  },
  {
+  "brand": "溫州大餛飩",
+  "names_in_threads": {
+   "溫州大餛飩": 6
+  },
+  "stance": {
+   "other_user:recommend": 1,
+   "author:recommend": 1,
+   "other_user:mixed": 1,
+   "other_user:negative": 1,
+   "author:mention": 1,
+   "other_user:question": 1
+  },
+  "experience": "unknown",
+  "author_recommends": true,
+  "items": [],
+  "dishes": [],
+  "comment": "我也觉得还可以",
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-14T14:18:28Z",
+  "last_seen": "2026-12-11T19:28:20Z",
+  "mentions": 6,
+  "sources": [
+   "https://www.threads.com/@assoonasp_/post/Dg0eurSI__P",
+   "https://www.threads.com/@mason1189/post/Dfuiznmo37X",
+   "https://www.threads.com/@moon_moon169/post/DfutH-lAdEo",
+   "https://www.threads.com/@ohnicethunder/post/DfuZzfnE2Xa",
+   "https://www.threads.com/@zeke_6973/post/DfuhMtLAQcZ",
+   "https://www.threads.com/@zeke_6973/post/DfujNmnmnYP"
+  ],
+  "branch_count": 24,
+  "branches": []
+ },
+ {
   "brand": "Sukiya",
   "names_in_threads": {
    "Sukiya": 5,
@@ -1800,37 +1830,6 @@
    "https://www.threads.com/@zeke_6973/post/DefIdx8AQhf"
   ],
   "branch_count": 18,
-  "branches": []
- },
- {
-  "brand": "溫州大餛飩",
-  "names_in_threads": {
-   "溫州大餛飩": 5
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "author:recommend": 1,
-   "other_user:mixed": 1,
-   "other_user:negative": 1,
-   "author:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": true,
-  "items": [],
-  "dishes": [],
-  "comment": "我也觉得还可以",
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-14T14:18:28Z",
-  "last_seen": "2026-11-14T17:07:17Z",
-  "mentions": 5,
-  "sources": [
-   "https://www.threads.com/@mason1189/post/Dfuiznmo37X",
-   "https://www.threads.com/@moon_moon169/post/DfutH-lAdEo",
-   "https://www.threads.com/@ohnicethunder/post/DfuZzfnE2Xa",
-   "https://www.threads.com/@zeke_6973/post/DfuhMtLAQcZ",
-   "https://www.threads.com/@zeke_6973/post/DfujNmnmnYP"
-  ],
-  "branch_count": 24,
   "branches": []
  },
  {
@@ -3093,6 +3092,35 @@
   "branches": []
  },
  {
+  "brand": "老賴",
+  "names_in_threads": {
+   "老賴紅茶": 2,
+   "老賴": 1
+  },
+  "stance": {
+   "author:mention": 1,
+   "other_user:recommend": 1,
+   "other_user:mention": 1
+  },
+  "experience": "visited",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [
+   "2822268166987950583"
+  ],
+  "first_seen": "2026-11-11T14:56:11Z",
+  "last_seen": "2026-12-07T13:44:00Z",
+  "mentions": 3,
+  "sources": [
+   "https://www.threads.com/@rengar5160/post/DfmvvL5o0n6",
+   "https://www.threads.com/@zeke_6973/post/DgpkJP_oI4f",
+   "https://www.threads.com/@zongyan_0924/post/DgphXN9kw8a"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "Subway",
   "names_in_threads": {
    "subway": 1,
@@ -3245,6 +3273,39 @@
   ],
   "branch_count": null,
   "branches": []
+ },
+ {
+  "brand": "霧都",
+  "names_in_threads": {
+   "霧都": 2
+  },
+  "stance": {
+   "other_user:recommend": 2
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-10-14T19:28:50Z",
+  "last_seen": "2026-12-05T15:27:01Z",
+  "mentions": 2,
+  "sources": [
+   "https://www.threads.com/@hyyyy_0422/post/DgkmV7xmnBh",
+   "https://www.threads.com/@jnn0523/post/DefIrqCk1Fp"
+  ],
+  "branch_count": 1,
+  "branches": [
+   {
+    "id": "6485332866339248146",
+    "cid": "6485332866339248146",
+    "name": "霧都老火鍋(大墩店)",
+    "address": "40857臺中市南屯區大興里大墩路28號",
+    "lat": 24.137534100000003,
+    "lng": 120.65004230000001,
+    "maps_url": "https://maps.google.com/?cid=6485332866339248146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "法大炸雞",
@@ -4226,6 +4287,29 @@
   ]
  },
  {
+  "brand": "品燒",
+  "names_in_threads": {
+   "品燒": 2
+  },
+  "stance": {
+   "other_user:recommend": 2
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-07T13:11:11Z",
+  "last_seen": "2026-12-07T13:28:12Z",
+  "mentions": 2,
+  "sources": [
+   "https://www.threads.com/@leviathan50320/post/DgpgY1uE5HD",
+   "https://www.threads.com/@leviathan50320/post/DgpiVbrExON"
+  ],
+  "branch_count": 9,
+  "branches": []
+ },
+ {
   "brand": "一点点",
   "names_in_threads": {
    "一点点": 1,
@@ -4553,33 +4637,6 @@
   "branches": []
  },
  {
-  "brand": "老賴",
-  "names_in_threads": {
-   "老賴": 1,
-   "老賴紅茶": 1
-  },
-  "stance": {
-   "other_user:mention": 1,
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [
-   "2822268166987950583"
-  ],
-  "first_seen": "2026-11-11T14:56:11Z",
-  "last_seen": "2026-12-07T13:19:42Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@rengar5160/post/DfmvvL5o0n6",
-   "https://www.threads.com/@zongyan_0924/post/DgphXN9kw8a"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
   "brand": "麥",
   "names_in_threads": {
    "麥": 1
@@ -4880,38 +4937,6 @@
     "lat": 25.0431071,
     "lng": 121.505162,
     "maps_url": "https://maps.google.com/?cid=1481547297043914908&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
-  "brand": "霧都",
-  "names_in_threads": {
-   "霧都": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-10-14T19:28:50Z",
-  "last_seen": "2026-10-14T19:28:50Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@jnn0523/post/DefIrqCk1Fp"
-  ],
-  "branch_count": 1,
-  "branches": [
-   {
-    "id": "6485332866339248146",
-    "cid": "6485332866339248146",
-    "name": "霧都老火鍋(大墩店)",
-    "address": "40857臺中市南屯區大興里大墩路28號",
-    "lat": 24.137534100000003,
-    "lng": 120.65004230000001,
-    "maps_url": "https://maps.google.com/?cid=6485332866339248146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    }
   ]
  },
@@ -8603,82 +8628,6 @@
   ]
  },
  {
-  "brand": "莊湯包",
-  "names_in_threads": {
-   "莊湯包": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-05T18:39:13Z",
-  "last_seen": "2026-12-05T18:39:13Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@nononosilla/post/Dgk8VwMk7C1"
-  ],
-  "branch_count": 6,
-  "branches": []
- },
- {
-  "brand": "花一番炸豬排",
-  "names_in_threads": {
-   "花一番炸豬排": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-05T14:23:51Z",
-  "last_seen": "2026-12-05T14:23:51Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@chinn.c_/post/DgkfHWjEkPK"
-  ],
-  "branch_count": 1,
-  "branches": [
-   {
-    "id": "12952132084789430633",
-    "cid": "12952132084789430633",
-    "name": "花一番 炸豬排專門店 公益店",
-    "address": "408臺中市南屯區惠中里文心路一段435號",
-    "lat": 24.1506586,
-    "lng": 120.64640500000002,
-    "maps_url": "https://maps.google.com/?cid=12952132084789430633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
-  "brand": "偈亭",
-  "names_in_threads": {
-   "偈亭": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-06T16:39:18Z",
-  "last_seen": "2026-12-06T16:39:18Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@z_y_song_/post/DgnTaRTmadd"
-  ],
-  "branch_count": 6,
-  "branches": []
- },
- {
   "brand": "喜茶",
   "names_in_threads": {
    "喜茶": 1
@@ -8738,12 +8687,34 @@
   ]
  },
  {
+  "brand": "莊湯包",
+  "names_in_threads": {
+   "莊湯包": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T18:39:13Z",
+  "last_seen": "2026-12-05T18:39:13Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@nononosilla/post/Dgk8VwMk7C1"
+  ],
+  "branch_count": 6,
+  "branches": []
+ },
+ {
   "brand": "品嘉茶餐廳",
   "names_in_threads": {
    "品嘉茶餐廳": 1
   },
   "stance": {
-   "other_user:recommend": 1
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -8811,9 +8782,9 @@
   ]
  },
  {
-  "brand": "品燒",
+  "brand": "貓頭鷹茶森林",
   "names_in_threads": {
-   "品燒": 1
+   "貓頭鷹茶森林": 1
   },
   "stance": {
    "other_user:recommend": 1
@@ -8823,13 +8794,57 @@
   "items": [],
   "dishes": [],
   "saved_branch_cids": [],
-  "first_seen": "2026-12-07T15:36:55Z",
-  "last_seen": "2026-12-07T15:36:55Z",
+  "first_seen": "2026-12-06T14:19:58Z",
+  "last_seen": "2026-12-06T14:19:58Z",
   "mentions": 1,
   "sources": [
-   "https://www.threads.com/@larry_wow/post/DgpxENBkqQV"
+   "https://www.threads.com/@pandora_ynk/post/DgnDdx9Ewel"
   ],
-  "branch_count": 9,
+  "branch_count": 16,
+  "branches": []
+ },
+ {
+  "brand": "俊美",
+  "names_in_threads": {
+   "俊美": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-06T14:19:58Z",
+  "last_seen": "2026-12-06T14:19:58Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@pandora_ynk/post/DgnDdx9Ewel"
+  ],
+  "branch_count": 16,
+  "branches": []
+ },
+ {
+  "brand": "古琦園灌湯包",
+  "names_in_threads": {
+   "古琦園灌湯包": 1
+  },
+  "stance": {
+   "author:mention": 1
+  },
+  "experience": "not_yet",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-07T13:48:18Z",
+  "last_seen": "2026-12-07T13:48:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@zeke_6973/post/Dgpkop6oBIL"
+  ],
+  "branch_count": 7,
   "branches": []
  },
  {
@@ -8937,6 +8952,28 @@
    "https://www.threads.com/@hgyuuuuuuuuu/post/DgwMrVAtiJv"
   ],
   "branch_count": 7,
+  "branches": []
+ },
+ {
+  "brand": "花小小新疆炒米粉",
+  "names_in_threads": {
+   "花小小新疆炒米粉": 1
+  },
+  "stance": {
+   "author:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-10T03:35:31Z",
+  "last_seen": "2026-12-10T03:35:31Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@zeke_6973/post/DgwM5NPIDrA"
+  ],
+  "branch_count": 10,
   "branches": []
  },
  {
@@ -9077,6 +9114,38 @@
   ],
   "branch_count": 15,
   "branches": []
+ },
+ {
+  "brand": "一粒萬福",
+  "names_in_threads": {
+   "一粒萬福": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-11T09:51:31Z",
+  "last_seen": "2026-12-11T09:51:31Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@irisx91/post/Dgzct-wpbwl"
+  ],
+  "branch_count": 1,
+  "branches": [
+   {
+    "id": "10968211803901957310",
+    "cid": "10968211803901957310",
+    "name": "一粒萬福 台灣總店",
+    "address": "103臺北市大同區建明里承德路一段21號",
+    "lat": 25.0504791,
+    "lng": 121.51719539999999,
+    "maps_url": "https://maps.google.com/?cid=10968211803901957310&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "青山",
