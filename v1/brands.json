@@ -2,15 +2,15 @@
  {
   "brand": "麥當勞",
   "names_in_threads": {
-   "麥當勞": 76,
-   "麦当劳": 22
+   "麥當勞": 78,
+   "麦当劳": 20
   },
   "stance": {
-   "author:recommend": 10,
+   "author:recommend": 9,
    "other_user:question": 10,
    "other_user:mention": 25,
    "other_user:recommend": 22,
-   "author:mention": 24,
+   "author:mention": 25,
    "other_user:negative": 6,
    "author:mixed": 1
   },
@@ -8769,6 +8769,47 @@
   ]
  },
  {
+  "brand": "吳家莊牛肉麵",
+  "names_in_threads": {
+   "吳家莊牛肉麵": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-06T15:59:58Z",
+  "last_seen": "2026-12-06T15:59:58Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@xxkkaiixx/post/DgnO6P6gSAV"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "7923317449656545225",
+    "cid": "7923317449656545225",
+    "name": "吳家莊頂級牛肉麵",
+    "address": "404臺中市北區頂厝里永興街234號",
+    "lat": 24.1648563,
+    "lng": 120.68246200000002,
+    "maps_url": "https://maps.google.com/?cid=7923317449656545225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "12243545475020125602",
+    "cid": "12243545475020125602",
+    "name": "大莊牛肉麵",
+    "address": "114臺北市內湖區港墘路84號1樓",
+    "lat": 25.0807114,
+    "lng": 121.57759829999999,
+    "maps_url": "https://maps.google.com/?cid=12243545475020125602"
+   }
+  ]
+ },
+ {
   "brand": "品燒",
   "names_in_threads": {
    "品燒": 1
@@ -8830,37 +8871,6 @@
     "maps_url": "https://maps.google.com/?cid=14548749976280649440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    }
   ]
- },
- {
-  "brand": "花小小新疆炒米粉",
-  "names_in_threads": {
-   "花小小新疆炒米粉": 1
-  },
-  "stance": {
-   "author:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": true,
-  "items": [
-   "酸菜炒鸡蛋"
-  ],
-  "dishes": [
-   {
-    "name": "酸菜炒鸡蛋",
-    "opinion": "recommend",
-    "n": 1
-   }
-  ],
-  "comment": "花小小的还不错",
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-09T17:05:15Z",
-  "last_seen": "2026-12-09T17:05:15Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@zeke_6973/post/DgvEw6coI2Q"
-  ],
-  "branch_count": 10,
-  "branches": []
  },
  {
   "brand": "佐藤",

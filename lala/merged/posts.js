@@ -785,23 +785,6 @@ window.LALA_POSTS = {
    "text": "我前两天去吃柑橘，300块套餐居然还送一根哈根达斯！"
   }
  ],
- "15338468298515431934": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdjOeNsAS0s",
-   "date": "2026-09-21",
-   "text": "下次去吃，谢谢乌萨奇"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/De93gVWgb_-",
-   "date": "2026-10-26",
-   "text": "店小二卤肉饭真的很好吃吗\n我今天去新北的那家店\n下午3点还要至少15个人在排内用\n我就只能灰溜溜地走了"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPyk7AINXl",
-   "date": "2026-11-27",
-   "text": "笑死，我知道这家\n超级无敌排啊"
-  }
- ],
  "17579303080629790612": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Df1xHLDIHYU",
@@ -817,6 +800,23 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgLxeCoAbEf",
    "date": "2026-11-26",
    "text": "漂亮 北投早餐你問我 我跟你講 你比問一百個北投人都準 北投早餐來 我先給你來齁 北投早餐 中式先給你來一套 阿輝伯蘿蔔絲餅 A先給你來一套 早上六點就開始排隊了 這個狗幹好吃 記得加蛋加辣先來一份 然後這個你 如果你早上買了這個會餓的話 再去旁邊市場高記 自己路線找一下啦 北投高記茶莊 路線自己找一下 然後這個 你以為結束了 還沒有 還有這招 傳統豆花堂 中式的 這家也穩到不行 這個你再不喜歡 沒關係 再往豆花堂上面走 早安勇士 不用多說包C的 炸雞沙拉直接點起來 再不行 再往上走 都是同一條路 哈柔早餐 卡拉雞腿堡加蛋加辣 過癮 嘎嘣脆 還要是不是 還要是不是 還要去甲S啦 羚羊那麼多tmd 先吃一吃再來講"
+  }
+ ],
+ "15338468298515431934": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdjOeNsAS0s",
+   "date": "2026-09-21",
+   "text": "下次去吃，谢谢乌萨奇"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/De93gVWgb_-",
+   "date": "2026-10-26",
+   "text": "店小二卤肉饭真的很好吃吗\n我今天去新北的那家店\n下午3点还要至少15个人在排内用\n我就只能灰溜溜地走了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPyk7AINXl",
+   "date": "2026-11-27",
+   "text": "笑死，我知道这家\n超级无敌排啊"
   }
  ],
  "694526374424343264": [
@@ -2251,6 +2251,18 @@ window.LALA_POSTS = {
    "text": "早上实在起不来"
   }
  ],
+ "3726860299063438492": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgxMvwcIBf_",
+   "date": "2026-12-10",
+   "text": "查记"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgxNVczoJcj",
+   "date": "2026-12-10",
+   "text": "✅"
+  }
+ ],
  "6431499889792790400": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgaONMZjyil",
@@ -2277,18 +2289,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgMJvPCoFsz",
    "date": "2026-11-26",
    "text": "鈞拉麵\n這里恬冰菓室\n拾梯甜日式舒芙蕾\n这几家有人推，我还没吃过"
-  }
- ],
- "3726860299063438492": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgxMvwcIBf_",
-   "date": "2026-12-10",
-   "text": "查记"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgxNVczoJcj",
-   "date": "2026-12-10",
-   "text": "✅"
   }
  ]
 };
