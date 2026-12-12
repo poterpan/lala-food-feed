@@ -189,9 +189,9 @@
   },
   "stance": {
    "other_user:recommend": 15,
-   "author:mention": 10,
+   "author:mention": 9,
    "other_user:mention": 5,
-   "author:recommend": 13,
+   "author:recommend": 14,
    "other_user:question": 3,
    "other_user:negative": 1,
    "other_user:mixed": 1
@@ -1677,39 +1677,6 @@
   "branches": []
  },
  {
-  "brand": "溫州大餛飩",
-  "names_in_threads": {
-   "溫州大餛飩": 6
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "author:recommend": 1,
-   "other_user:mixed": 1,
-   "other_user:negative": 1,
-   "author:mention": 1,
-   "other_user:question": 1
-  },
-  "experience": "unknown",
-  "author_recommends": true,
-  "items": [],
-  "dishes": [],
-  "comment": "我也觉得还可以",
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-14T14:18:28Z",
-  "last_seen": "2026-12-11T19:28:20Z",
-  "mentions": 6,
-  "sources": [
-   "https://www.threads.com/@assoonasp_/post/Dg0eurSI__P",
-   "https://www.threads.com/@mason1189/post/Dfuiznmo37X",
-   "https://www.threads.com/@moon_moon169/post/DfutH-lAdEo",
-   "https://www.threads.com/@ohnicethunder/post/DfuZzfnE2Xa",
-   "https://www.threads.com/@zeke_6973/post/DfuhMtLAQcZ",
-   "https://www.threads.com/@zeke_6973/post/DfujNmnmnYP"
-  ],
-  "branch_count": 24,
-  "branches": []
- },
- {
   "brand": "Sukiya",
   "names_in_threads": {
    "Sukiya": 5,
@@ -1834,6 +1801,37 @@
    "https://www.threads.com/@zeke_6973/post/DefIdx8AQhf"
   ],
   "branch_count": 18,
+  "branches": []
+ },
+ {
+  "brand": "溫州大餛飩",
+  "names_in_threads": {
+   "溫州大餛飩": 5
+  },
+  "stance": {
+   "other_user:recommend": 1,
+   "author:recommend": 1,
+   "other_user:mixed": 1,
+   "other_user:negative": 1,
+   "author:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": true,
+  "items": [],
+  "dishes": [],
+  "comment": "我也觉得还可以",
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-14T14:18:28Z",
+  "last_seen": "2026-11-14T17:07:17Z",
+  "mentions": 5,
+  "sources": [
+   "https://www.threads.com/@mason1189/post/Dfuiznmo37X",
+   "https://www.threads.com/@moon_moon169/post/DfutH-lAdEo",
+   "https://www.threads.com/@ohnicethunder/post/DfuZzfnE2Xa",
+   "https://www.threads.com/@zeke_6973/post/DfuhMtLAQcZ",
+   "https://www.threads.com/@zeke_6973/post/DfujNmnmnYP"
+  ],
+  "branch_count": 24,
   "branches": []
  },
  {
@@ -4638,39 +4636,6 @@
    "https://www.threads.com/@zeke_6973/post/DfwU-15IASS"
   ],
   "branch_count": 21,
-  "branches": []
- },
- {
-  "brand": "花小小新疆炒米粉",
-  "names_in_threads": {
-   "花小小新疆炒米粉": 2
-  },
-  "stance": {
-   "author:recommend": 1,
-   "author:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": true,
-  "items": [
-   "酸菜炒鸡蛋"
-  ],
-  "dishes": [
-   {
-    "name": "酸菜炒鸡蛋",
-    "opinion": "recommend",
-    "n": 1
-   }
-  ],
-  "comment": "花小小的还不错",
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-09T17:05:15Z",
-  "last_seen": "2026-12-10T03:35:31Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@zeke_6973/post/DgvEw6coI2Q",
-   "https://www.threads.com/@zeke_6973/post/DgwM5NPIDrA"
-  ],
-  "branch_count": 10,
   "branches": []
  },
  {
@@ -8665,6 +8630,38 @@
   ]
  },
  {
+  "brand": "花一番炸豬排",
+  "names_in_threads": {
+   "花一番炸豬排": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T14:23:51Z",
+  "last_seen": "2026-12-05T14:23:51Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@chinn.c_/post/DgkfHWjEkPK"
+  ],
+  "branch_count": 1,
+  "branches": [
+   {
+    "id": "12952132084789430633",
+    "cid": "12952132084789430633",
+    "name": "花一番 炸豬排專門店 公益店",
+    "address": "408臺中市南屯區惠中里文心路一段435號",
+    "lat": 24.1506586,
+    "lng": 120.64640500000002,
+    "maps_url": "https://maps.google.com/?cid=12952132084789430633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
   "brand": "喜茶",
   "names_in_threads": {
    "喜茶": 1
@@ -8724,6 +8721,74 @@
   ]
  },
  {
+  "brand": "如邑堂",
+  "names_in_threads": {
+   "如邑堂": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T18:38:43Z",
+  "last_seen": "2026-12-05T18:38:43Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@cyz.515/post/Dgk8SGPI_vJ"
+  ],
+  "branch_count": 5,
+  "branches": [
+   {
+    "id": "7080971623970321899",
+    "cid": "7080971623970321899",
+    "name": "如邑堂太陽餅",
+    "address": "407臺中市西屯區西安里漢翔路235號",
+    "lat": 24.1849027,
+    "lng": 120.64000769999998,
+    "maps_url": "https://maps.google.com/?cid=7080971623970321899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "9001582534833116002",
+    "cid": "9001582534833116002",
+    "name": "如邑堂餅家-台中二店",
+    "address": "407臺中市西屯區西安里漢翔路220號",
+    "lat": 24.1854192,
+    "lng": 120.64168769999999,
+    "maps_url": "https://maps.google.com/?cid=9001582534833116002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "9588291265168223317",
+    "cid": "9588291265168223317",
+    "name": "如邑堂 台北開封店",
+    "address": "108臺北市萬華區福星里開封街二段22號",
+    "lat": 25.0460966,
+    "lng": 121.50848420000001,
+    "maps_url": "https://maps.google.com/?cid=9588291265168223317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "9868632676352682405",
+    "cid": "9868632676352682405",
+    "name": "如邑堂餅家-台北萬華店",
+    "address": "108臺北市萬華區福星里開封街二段32號",
+    "lat": 25.046241499999997,
+    "lng": 121.50808029999999,
+    "maps_url": "https://maps.google.com/?cid=9868632676352682405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "17482178369197814940",
+    "cid": "17482178369197814940",
+    "name": "如邑堂餅家－高雄博愛店",
+    "address": "807高雄市三民區精華里博愛一路27號",
+    "lat": 22.6421964,
+    "lng": 120.30254829999998,
+    "maps_url": "https://maps.google.com/?cid=17482178369197814940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
   "brand": "莊湯包",
   "names_in_threads": {
    "莊湯包": 1
@@ -8751,7 +8816,7 @@
    "品嘉茶餐廳": 1
   },
   "stance": {
-   "other_user:mention": 1
+   "other_user:recommend": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -8774,47 +8839,6 @@
     "lat": 24.1746919,
     "lng": 120.6882049,
     "maps_url": "https://maps.google.com/?cid=618326093217197856&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
-  "brand": "吳家莊牛肉麵",
-  "names_in_threads": {
-   "吳家莊牛肉麵": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-06T15:59:58Z",
-  "last_seen": "2026-12-06T15:59:58Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@xxkkaiixx/post/DgnO6P6gSAV"
-  ],
-  "branch_count": 2,
-  "branches": [
-   {
-    "id": "7923317449656545225",
-    "cid": "7923317449656545225",
-    "name": "吳家莊頂級牛肉麵",
-    "address": "404臺中市北區頂厝里永興街234號",
-    "lat": 24.1648563,
-    "lng": 120.68246200000002,
-    "maps_url": "https://maps.google.com/?cid=7923317449656545225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "12243545475020125602",
-    "cid": "12243545475020125602",
-    "name": "大莊牛肉麵",
-    "address": "114臺北市內湖區港墘路84號1樓",
-    "lat": 25.0807114,
-    "lng": 121.57759829999999,
-    "maps_url": "https://maps.google.com/?cid=12243545475020125602"
    }
   ]
  },
@@ -8926,28 +8950,6 @@
   ]
  },
  {
-  "brand": "佐藤",
-  "names_in_threads": {
-   "佐藤": 1
-  },
-  "stance": {
-   "other_user:question": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-09T14:25:21Z",
-  "last_seen": "2026-12-09T14:25:21Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@tiffany.vvu/post/Dguyd4XoDAK"
-  ],
-  "branch_count": 8,
-  "branches": []
- },
- {
   "brand": "Sylvie-森林甜點",
   "names_in_threads": {
    "Sylvie-森林甜點": 1
@@ -8989,6 +8991,28 @@
    "https://www.threads.com/@hgyuuuuuuuuu/post/DgwMrVAtiJv"
   ],
   "branch_count": 7,
+  "branches": []
+ },
+ {
+  "brand": "花小小新疆炒米粉",
+  "names_in_threads": {
+   "花小小新疆炒米粉": 1
+  },
+  "stance": {
+   "author:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-10T03:35:31Z",
+  "last_seen": "2026-12-10T03:35:31Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@zeke_6973/post/DgwM5NPIDrA"
+  ],
+  "branch_count": 10,
   "branches": []
  },
  {
@@ -9161,6 +9185,47 @@
   ],
   "branch_count": 20,
   "branches": []
+ },
+ {
+  "brand": "吳家莊牛肉麵",
+  "names_in_threads": {
+   "吳家莊牛肉麵": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-06T15:59:58Z",
+  "last_seen": "2026-12-06T15:59:58Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@xxkkaiixx/post/DgnO6P6gSAV"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "7923317449656545225",
+    "cid": "7923317449656545225",
+    "name": "吳家莊頂級牛肉麵",
+    "address": "404臺中市北區頂厝里永興街234號",
+    "lat": 24.1648563,
+    "lng": 120.68246200000002,
+    "maps_url": "https://maps.google.com/?cid=7923317449656545225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "12243545475020125602",
+    "cid": "12243545475020125602",
+    "name": "大莊牛肉麵",
+    "address": "114臺北市內湖區港墘路84號1樓",
+    "lat": 25.0807114,
+    "lng": 121.57759829999999,
+    "maps_url": "https://maps.google.com/?cid=12243545475020125602"
+   }
+  ]
  },
  {
   "brand": "LOUISA COFFEE",
