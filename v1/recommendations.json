@@ -20,19 +20,34 @@
    "negative": 0,
    "items": [
     "奶凍捲",
+    "麵包",
+    "切達乳酪餅",
+    "玉露狀元餅",
+    "芋泥的",
     "拔絲奶黃",
     "大菠蘿",
-    "蒜蒜包",
-    "乳酪狀元餅",
-    "起司乳酪狀元餅",
-    "拔絲奶皇",
-    "芋泥的"
+    "蒜蒜包"
    ],
    "dishes": [
     {
      "name": "奶凍捲",
      "opinion": "recommend",
      "n": 3
+    },
+    {
+     "name": "麵包",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "切達乳酪餅",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "芋泥的",
+     "opinion": "recommend",
+     "n": 1
     },
     {
      "name": "拔絲奶黃",
@@ -51,21 +66,6 @@
     },
     {
      "name": "乳酪狀元餅",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "起司乳酪狀元餅",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "拔絲奶皇",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "芋泥的",
      "opinion": "recommend",
      "n": 1
     }
@@ -646,9 +646,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "綠豆沙餅",
     "綠豆碰",
-    "鳳梨酥",
-    "綠豆沙餅"
+    "鳳梨酥"
    ],
    "dishes": [
     {
@@ -1680,17 +1680,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "呱呱包",
-    "台式炸雞"
+    "台式炸雞",
+    "呱呱包"
    ],
    "dishes": [
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     }
@@ -1812,10 +1812,10 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "滷肉飯",
-    "蹄髈肉",
     "蝦仁羹",
-    "豬腳肉"
+    "豬腳肉",
+    "滷肉飯",
+    "蹄髈肉"
    ],
    "dishes": [
     {
@@ -13725,7 +13725,6 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@jack100692/post/Dg0ihLdn7Tg",
    "https://www.threads.com/@mugen_qq/post/Dd9FFWjmMKW"
   ]
  },
