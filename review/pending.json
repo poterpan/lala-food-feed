@@ -1,21 +1,5 @@
 [
  {
-  "key": "taiwan|昌平炸雞王||台中",
-  "query": "昌平炸雞王 台中 忠孝路",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 4,
-  "by_author": true,
-  "candidate": {
-   "name": "昌平炸雞王 昌平路總店",
-   "address": "406臺中市北屯區平心里昌平路一段105之9號",
-   "cid": "330895849987778335",
-   "place_id": "cid:330895849987778335",
-   "maps": "https://maps.google.com/?cid=330895849987778335"
-  }
- },
- {
   "key": "taiwan|花小小新疆炒米粉||",
   "query": "花小小新疆炒米粉",
   "reasons": [
@@ -29,6 +13,22 @@
    "cid": "5386010518050422808",
    "place_id": "ChIJA52WAkSoQjQRGMDppAf0vko",
    "maps": "https://maps.google.com/?cid=5386010518050422808"
+  }
+ },
+ {
+  "key": "taiwan|師園||遼寧街",
+  "query": "师园 遼寧街",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 3,
+  "by_author": true,
+  "candidate": {
+   "name": "師園鹽酥雞 本店",
+   "address": "106臺北市大安區龍泉里師大路39巷14號",
+   "cid": "9809195174459561477",
+   "place_id": "ChIJN5sMgIWpQjQRBVYjMgpDIYg",
+   "maps": "https://maps.google.com/?cid=9809195174459561477"
   }
  },
  {
@@ -81,6 +81,22 @@
   }
  },
  {
+  "key": "taiwan|胖老爹||台中",
+  "query": "胖老爹 台中 忠孝路",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "胖老爹美式炸雞-大智店",
+   "address": "401臺中市東區新庄里大智路50號",
+   "cid": "9587381322679139138",
+   "place_id": "ChIJJc8b_RU9aTQRQjuBUIQ4DYU",
+   "maps": "https://maps.google.com/?cid=9587381322679139138"
+  }
+ },
+ {
   "key": "taiwan|哈根達斯||大安",
   "query": "哈根達斯 大安",
   "reasons": [
@@ -113,35 +129,19 @@
   }
  },
  {
-  "key": "taiwan|昌平炸雞王||一中街",
-  "query": "昌平炸鸡王 一中街",
+  "key": "taiwan|苟不理包子||台中",
+  "query": "苟不理包子 台中 台中火車站",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": true,
   "candidate": {
-   "name": "昌平炸雞王 十甲店 ｜無固定公休｜",
-   "address": "401臺中市東區東英里十甲路367號",
-   "cid": "11282156257353166657",
-   "place_id": "ChIJIU8ycjY9aTQRQW_8M1dFkpw",
-   "maps": "https://maps.google.com/?cid=11282156257353166657"
-  }
- },
- {
-  "key": "taiwan|胖老爹||台中",
-  "query": "胖老爹 台中 忠孝路",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "胖老爹美式炸雞-大智店",
-   "address": "401臺中市東區新庄里大智路50號",
-   "cid": "9587381322679139138",
-   "place_id": "ChIJJc8b_RU9aTQRQjuBUIQ4DYU",
-   "maps": "https://maps.google.com/?cid=9587381322679139138"
+   "name": "天津苟不理湯包",
+   "address": "401臺中市東區振興里信義街63號",
+   "cid": "13510832879522260347",
+   "place_id": "ChIJg2YFFxY9aTQRe6WXo-segLs",
+   "maps": "https://maps.google.com/?cid=13510832879522260347"
   }
  },
  {
@@ -158,22 +158,6 @@
    "cid": "7407417252174962033",
    "place_id": "ChIJkzrGXVxFaTQRcR39or5uzGY",
    "maps": "https://maps.google.com/?cid=7407417252174962033"
-  }
- },
- {
-  "key": "taiwan|胖老爹||西門町",
-  "query": "胖老爹 西門町 遼寧街",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "胖老爹美式炸雞 林森長安店",
-   "address": "10491臺北市中山區興亞里吉林路26巷20號",
-   "cid": "12128160545362268551",
-   "place_id": "ChIJrVwOdG-pQjQRh9E5HcLhT6g",
-   "maps": "https://maps.google.com/?cid=12128160545362268551"
   }
  },
  {
@@ -206,6 +190,22 @@
    "cid": null,
    "place_id": "amap:B0LUDZ8PXH",
    "maps": "https://uri.amap.com/poidetail?poiid=B0LUDZ8PXH&callnative=1&src=lala-food-feed"
+  }
+ },
+ {
+  "key": "taiwan|花藏雪||士林夜市",
+  "query": "花藏雪 士林夜市",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "花藏雪 手作雪冰",
+   "address": "111臺北市士林區仁勇里大北路27號",
+   "cid": "8138026615997483628",
+   "place_id": "ChIJo6X2N6WuQjQRbEo0ExcU8HA",
+   "maps": "https://maps.google.com/?cid=8138026615997483628"
   }
  },
  {
@@ -257,6 +257,22 @@
   }
  },
  {
+  "key": "taiwan|大面炒||基隆",
+  "query": "大面炒 基隆 廟口",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "花枝焿·大麵炒",
+   "address": "200基隆市仁愛區玉田里仁三路攤位號第40號",
+   "cid": "5416869853415620618",
+   "place_id": "ChIJZ5RrjBVOXTQRCkBcj26WLEs",
+   "maps": "https://maps.google.com/?cid=5416869853415620618"
+  }
+ },
+ {
   "key": "taiwan|鼎泰豐||羅東",
   "query": "鼎泰豐 羅東",
   "reasons": [
@@ -273,24 +289,24 @@
   }
  },
  {
-  "key": "taiwan|小上海||羅夜",
-  "query": "小上海 羅夜",
+  "key": "taiwan|小上海||羅東",
+  "query": "小上海 羅東 羅夜",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "小上海小吃",
-   "address": "241新北市三重區過田里三寧街1號",
-   "cid": "3867241816870540502",
-   "place_id": "ChIJnSX4qeqpQjQR1tQaY_EzqzU",
-   "maps": "https://maps.google.com/?cid=3867241816870540502"
+   "name": "小上海香酥雞-龍潭店",
+   "address": "325桃園市龍潭區龍潭里東龍路234號",
+   "cid": "11924992777751307038",
+   "place_id": "ChIJryugJX49aDQRHiP3AsAVfqU",
+   "maps": "https://maps.google.com/?cid=11924992777751307038"
   }
  },
  {
-  "key": "taiwan|船來冰店||羅夜",
-  "query": "船來冰店 羅夜",
+  "key": "taiwan|船來冰店||羅東",
+  "query": "船來冰店 羅東 羅夜",
   "reasons": [
    "weak_name"
   ],
@@ -298,10 +314,58 @@
   "by_author": false,
   "candidate": {
    "name": "船來雪淇淋",
-   "address": "265宜蘭縣羅東鎮No37-5號Zhonghua Rd",
+   "address": "265宜蘭縣羅東鎮中華路37-5號No.37-5",
    "cid": "12298630165354125018",
    "place_id": "ChIJHSHScn7mZzQR2hbWdfmCrao",
    "maps": "https://maps.google.com/?cid=12298630165354125018"
+  }
+ },
+ {
+  "key": "taiwan|生火餛飩麵店||礁溪",
+  "query": "生火餛飩麵店 礁溪 羅東",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "老麵店",
+   "address": "103臺北市大同區鄰江里迪化街二段215-8號",
+   "cid": "16436120855669670878",
+   "place_id": "cid:16436120855669670878",
+   "maps": "https://maps.google.com/?cid=16436120855669670878"
+  }
+ },
+ {
+  "key": "taiwan|阿皃傳承美食||礁溪",
+  "query": "阿皃傳承美食 礁溪 羅東",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "阿皃傳承美食",
+   "address": "260宜蘭縣宜蘭市南門里文昌路13號",
+   "cid": "10394557267046990232",
+   "place_id": "ChIJ-_jNFcXkZzQRmIHK-8LiQJA",
+   "maps": "https://maps.google.com/?cid=10394557267046990232"
+  }
+ },
+ {
+  "key": "taiwan|正雄小吃部||礁溪",
+  "query": "正雄小吃部 礁溪 羅東",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "正雄小吃部",
+   "address": "260宜蘭縣宜蘭市南門里文昌路5號",
+   "cid": "4300528993665938642",
+   "place_id": "ChIJoURrPsXkZzQR0vS5pVWMrjs",
+   "maps": "https://maps.google.com/?cid=4300528993665938642"
   }
  },
  {
@@ -626,8 +690,8 @@
   }
  },
  {
-  "key": "taiwan|蕭家||忠孝夜市",
-  "query": "蕭家 忠孝夜市",
+  "key": "taiwan|蕭家||台中",
+  "query": "蕭家 台中 忠孝夜市",
   "reasons": [
    "medium_score"
   ],
@@ -914,35 +978,35 @@
   }
  },
  {
-  "key": "taiwan|熊家湯包||台中",
-  "query": "熊家湯包 台中 向上市場",
+  "key": "taiwan|太郎製菓||台北",
+  "query": "太郎製菓 台北 中山",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "熊家湯包",
-   "address": "402臺中市南區城隍里忠孝路179號",
-   "cid": "16900761337411607555",
-   "place_id": "ChIJud-an0s9aTQRAxwTbuSQi-o",
-   "maps": "https://maps.google.com/?cid=16900761337411607555"
+   "name": "太郎製菓",
+   "address": "106台北市大安区大学里罗斯福路三段283巷38號1樓",
+   "cid": "18015723243541336034",
+   "place_id": "ChIJd6LzWdGpQjQR4o8Hr9a0BPo",
+   "maps": "https://maps.google.com/?cid=18015723243541336034"
   }
  },
  {
-  "key": "taiwan|花藏雪||台北",
-  "query": "花藏雪 台北 士林夜市",
+  "key": "taiwan|曾記鍋貼||廟口",
+  "query": "曾記鍋貼 廟口 慶安宮",
   "reasons": [
-   "not_food_type"
+   "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "花藏雪 手作雪冰",
-   "address": "111臺北市士林區仁勇里大北路27號",
-   "cid": "8138026615997483628",
-   "place_id": "ChIJo6X2N6WuQjQRbEo0ExcU8HA",
-   "maps": "https://maps.google.com/?cid=8138026615997483628"
+   "name": "曾家鍋貼店",
+   "address": "200基隆市仁愛區新店里忠二路3之2號",
+   "cid": "3063692615264304176",
+   "place_id": "ChIJr6u9vBVOXTQRMPzQkTNshCo",
+   "maps": "https://maps.google.com/?cid=3063692615264304176"
   }
  },
  {
@@ -1023,6 +1087,38 @@
    "cid": "4181108701599013915",
    "place_id": "ChIJI41mUBA9aTQRG5waLjZIBjo",
    "maps": "https://maps.google.com/?cid=4181108701599013915"
+  }
+ },
+ {
+  "key": "taiwan|大苑子||新北",
+  "query": "大苑子 新北",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": null,
+   "address": null,
+   "cid": null,
+   "place_id": null,
+   "maps": null
+  }
+ },
+ {
+  "key": "taiwan|老張大碗乾麵||",
+  "query": "老張大碗乾麵",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "老張麵店",
+   "address": "600嘉義市西區新西里平等街105號",
+   "cid": "7535115731061356496",
+   "place_id": "ChIJcfHcoSCUbjQR0Ldeq9Ubkmg",
+   "maps": "https://maps.google.com/?cid=7535115731061356496"
   }
  },
  {
@@ -1119,22 +1215,6 @@
    "cid": "7446116071502659495",
    "place_id": "ChIJTY-QcQCpQjQRpz8-ph3rVWc",
    "maps": "https://maps.google.com/?cid=7446116071502659495"
-  }
- },
- {
-  "key": "taiwan|花藏雪||士林夜市",
-  "query": "花藏雪 士林夜市",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "花藏雪 手作雪冰",
-   "address": "111臺北市士林區仁勇里大北路27號",
-   "cid": "8138026615997483628",
-   "place_id": "ChIJo6X2N6WuQjQRbEo0ExcU8HA",
-   "maps": "https://maps.google.com/?cid=8138026615997483628"
   }
  },
  {
