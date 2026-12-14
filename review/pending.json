@@ -97,22 +97,6 @@
   }
  },
  {
-  "key": "taiwan|哈根達斯||大安",
-  "query": "哈根達斯 大安",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "哈根達斯 敦南旗艦店 (冰淇淋蛋糕.甜點與咖啡專賣)",
-   "address": "106臺北市大安區敦化南路1段179號1樓",
-   "cid": "17381592102800327909",
-   "place_id": "ChIJY90K7LirQjQR5QQmBu3RN_E",
-   "maps": "https://maps.google.com/?cid=17381592102800327909"
-  }
- },
- {
   "key": "taiwan|好小子隔壁||台中火車站附近",
   "query": "好小子隔壁 台中火車站附近 大墩路",
   "reasons": [
@@ -158,6 +142,22 @@
    "cid": "7407417252174962033",
    "place_id": "ChIJkzrGXVxFaTQRcR39or5uzGY",
    "maps": "https://maps.google.com/?cid=7407417252174962033"
+  }
+ },
+ {
+  "key": "taiwan|星巴克||全台",
+  "query": "星巴克 全台",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "星巴克典藏 DREAM PLAZA 台北",
+   "address": "110臺北市信義區興雅里松高路11號6樓",
+   "cid": "4796060651834118383",
+   "place_id": "ChIJlwNNWQCrQjQR7xDNkcAHj0I",
+   "maps": "https://maps.google.com/?cid=4796060651834118383"
   }
  },
  {
@@ -574,6 +574,38 @@
    "cid": "12423360984458838767",
    "place_id": "ChIJ60km_mg9aTQR78IdW_6kaKw",
    "maps": "https://maps.google.com/?cid=12423360984458838767"
+  }
+ },
+ {
+  "key": "taiwan|瑪露連||勤美商圈",
+  "query": "瑪露連 勤美商圈 向上市場",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "瑪露連嫩仙草創始店",
+   "address": "400臺中市中區光復里臺灣大道一段255號",
+   "cid": "4699906063518971548",
+   "place_id": "ChIJ-x9MJRM9aTQRnLbA4alrOUE",
+   "maps": "https://maps.google.com/?cid=4699906063518971548"
+  }
+ },
+ {
+  "key": "taiwan|鮭の大助拉麵||勤美商圈",
+  "query": "鮭の大助拉麵 勤美商圈 向上市場",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "創作麵坊・鮭の大助",
+   "address": "403臺中市西區中興里向上路一段170號",
+   "cid": "5694189700954226004",
+   "place_id": "ChIJQSp-MKg9aTQRVH0QKV3TBU8",
+   "maps": "https://maps.google.com/?cid=5694189700954226004"
   }
  },
  {
@@ -1090,8 +1122,8 @@
   }
  },
  {
-  "key": "taiwan|山本屋日式拉麵||文創園區",
-  "query": "山本屋日式拉麵 文創園區",
+  "key": "taiwan|山本屋日式拉麵||台中",
+  "query": "山本屋日式拉麵 台中 文創園區",
   "reasons": [
    "area_mismatch"
   ],
@@ -1135,6 +1167,38 @@
    "cid": "7535115731061356496",
    "place_id": "ChIJcfHcoSCUbjQR0Ldeq9Ubkmg",
    "maps": "https://maps.google.com/?cid=7535115731061356496"
+  }
+ },
+ {
+  "key": "taiwan|許慶良雞蛋糕||中山",
+  "query": "許慶良雞蛋糕 中山",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "雞蛋糕",
+   "address": "10491, Taipei City, Zhongshan District, 1FNo. 1號, Lane 28, Section 2, Xinsheng N Rd, Kangle Village, Zhongshan DistrictTaipei City",
+   "cid": "16200859708856915645",
+   "place_id": "ChIJF4QRNQCpQjQRvdZawhEE1eA",
+   "maps": "https://maps.google.com/?cid=16200859708856915645"
+  }
+ },
+ {
+  "key": "taiwan|元盅牛肉麵||",
+  "query": "元盅牛肉麵",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "湯神—頂級和牛牛肉麵",
+   "address": "106臺北市大安區民輝里八德路二段11號",
+   "cid": "11086270591147571304",
+   "place_id": "ChIJN6JwEI-pQjQRaPg1dV1Y2pk",
+   "maps": "https://maps.google.com/?cid=11086270591147571304"
   }
  },
  {
