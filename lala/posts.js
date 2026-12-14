@@ -61,6 +61,13 @@ window.LALA_POSTS = {
    "text": "熊比登推介新增1家"
   }
  ],
+ "9817088271776638414": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dg436C-oI3r",
+   "date": "2026-12-13",
+   "text": "熊比登推介新增1家"
+  }
+ ],
  "2008681373296871587": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dg2rhH_IDX0",
@@ -1962,18 +1969,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfUSS7YgZ21",
    "date": "2026-11-04",
    "text": "难怪那么多高中生在吃\n还可以免费加饭加酱\n但是没有想象中的好吃到爆\n大安还是吃curry lab Tokyo吧哈哈哈"
-  }
- ],
- "11496941030989048276": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DfT7IKwICJf",
-   "date": "2026-11-04",
-   "text": "星巴克阿里山蜜柚乌龙茶\n去蔗糖多一泵蜜柚酱\n诚不欺我超好喝"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DfUKO66IIvG",
-   "date": "2026-11-04",
-   "text": "我在思考要不要买一盒星巴克阿里山乌龙茶\n带回去做伴手礼\n因为好像就台湾买得到\n还有没有更好的选择哈哈哈"
   }
  ],
  "7747765916332952201": [

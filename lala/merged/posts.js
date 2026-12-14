@@ -1459,18 +1459,6 @@ window.LALA_POSTS = {
    "text": "吃过了哈哈哈"
   }
  ],
- "11496941030989048276": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DfT7IKwICJf",
-   "date": "2026-11-04",
-   "text": "星巴克阿里山蜜柚乌龙茶\n去蔗糖多一泵蜜柚酱\n诚不欺我超好喝"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DfUKO66IIvG",
-   "date": "2026-11-04",
-   "text": "我在思考要不要买一盒星巴克阿里山乌龙茶\n带回去做伴手礼\n因为好像就台湾买得到\n还有没有更好的选择哈哈哈"
-  }
- ],
  "3420131550126576899": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Deg2523AQhO",
@@ -1598,6 +1586,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgOfByaD95a",
    "date": "2026-11-27",
    "text": "这个盐酥鸡很好吃"
+  }
+ ],
+ "9817088271776638414": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dg436C-oI3r",
+   "date": "2026-12-13",
+   "text": "熊比登推介新增1家"
   }
  ],
  "15219605942573086718": [

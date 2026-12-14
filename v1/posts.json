@@ -114,10 +114,12 @@
   "reply_to": null,
   "venue_ids": [
    "4052656743769332548",
-   "4475263463751799121"
+   "4475263463751799121",
+   "9817088271776638414"
   ],
   "about_venue_ids": [
-   "4475263463751799121"
+   "4475263463751799121",
+   "9817088271776638414"
   ],
   "venues": [
    {
@@ -126,6 +128,10 @@
    },
    {
     "id": "4475263463751799121",
+    "relation": "about"
+   },
+   {
+    "id": "9817088271776638414",
     "relation": "about"
    }
   ]
@@ -9301,24 +9307,6 @@
   ]
  },
  {
-  "url": "https://www.threads.com/@zeke_6973/post/Dfwu8x_oHST",
-  "type": "post",
-  "date": "2026-11-15",
-  "text": "我前两天才发现\n台湾超商关东煮底下柜子里的科学面王子面\n是用来泡在关东煮汤里变成主食的\n但是我刚刚试了一下根本塞不进去啊\n感觉要泡进去的话，要加非常多汤，也不能拿很多串\n所以正确吃法到底是什么样的啊🫢",
-  "thread_url": null,
-  "reply_to": null,
-  "venue_ids": [
-   "11496941030989048276"
-  ],
-  "about_venue_ids": [],
-  "venues": [
-   {
-    "id": "11496941030989048276",
-    "relation": "thread"
-   }
-  ]
- },
- {
   "url": "https://www.threads.com/@zeke_6973/post/DfwtDd5oHD3",
   "type": "reply",
   "date": "2026-11-15",
@@ -10999,24 +10987,6 @@
   ]
  },
  {
-  "url": "https://www.threads.com/@zeke_6973/post/DfUKO66IIvG",
-  "type": "reply",
-  "date": "2026-11-04",
-  "text": "我在思考要不要买一盒星巴克阿里山乌龙茶\n带回去做伴手礼\n因为好像就台湾买得到\n还有没有更好的选择哈哈哈",
-  "thread_url": "https://www.threads.com/@zeke_6973/post/DfT7IKwICJf",
-  "reply_to": null,
-  "venue_ids": [
-   "11496941030989048276"
-  ],
-  "about_venue_ids": [],
-  "venues": [
-   {
-    "id": "11496941030989048276",
-    "relation": "mention"
-   }
-  ]
- },
- {
   "url": "https://www.threads.com/@zeke_6973/post/DfU1UCMgQTn",
   "type": "reply",
   "date": "2026-11-04",
@@ -11057,26 +11027,6 @@
    {
     "id": "7747765916332952201",
     "relation": "thread"
-   }
-  ]
- },
- {
-  "url": "https://www.threads.com/@zeke_6973/post/DfT7IKwICJf",
-  "type": "post",
-  "date": "2026-11-04",
-  "text": "星巴克阿里山蜜柚乌龙茶\n去蔗糖多一泵蜜柚酱\n诚不欺我超好喝",
-  "thread_url": null,
-  "reply_to": null,
-  "venue_ids": [
-   "11496941030989048276"
-  ],
-  "about_venue_ids": [
-   "11496941030989048276"
-  ],
-  "venues": [
-   {
-    "id": "11496941030989048276",
-    "relation": "about"
    }
   ]
  },
