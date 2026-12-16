@@ -837,6 +837,13 @@ window.LALA_POSTS = {
    "text": "我前两天去吃柑橘，300块套餐居然还送一根哈根达斯！"
   }
  ],
+ "11601093992669460662": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhBAxcOoIO5",
+   "date": "2026-12-16",
+   "text": "奕順軒鳳凰酥，很美味"
+  }
+ ],
  "15338468298515431934": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DdjOeNsAS0s",
@@ -1567,6 +1574,18 @@ window.LALA_POSTS = {
    "text": "熊比登推介新增1家"
   }
  ],
+ "2923467209427404550": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
+   "date": "2026-12-07",
+   "text": "https://www.threads.com/share/BAU8dAojuR\n这些先喝，去西门吃师园吧"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhBGquBEp59",
+   "date": "2026-12-16",
+   "text": "那边我只喜欢师园盐酥鸡"
+  }
+ ],
  "3420131550126576899": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Deg2523AQhO",
@@ -1751,18 +1770,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgO5CeeIPP0",
    "date": "2026-11-27",
    "text": "吃过，肯定吃过啊"
-  }
- ],
- "4067760288382155312": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhA3LRtoNC3",
-   "date": "2026-12-16",
-   "text": "老翔记"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhAKjCtIOpT",
-   "date": "2026-12-16",
-   "text": "目前最满意的答案，我想吃这个呀"
   }
  ],
  "12381283617554219835": [
@@ -2342,6 +2349,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/De7UPpDgSxA",
    "date": "2026-10-25",
    "text": "好想吃"
+  }
+ ],
+ "4067760288382155312": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhA3LRtoNC3",
+   "date": "2026-12-16",
+   "text": "老翔记"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhAKjCtIOpT",
+   "date": "2026-12-16",
+   "text": "目前最满意的答案，我想吃这个呀"
   }
  ],
  "7747765916332952201": [
