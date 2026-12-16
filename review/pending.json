@@ -161,6 +161,22 @@
   }
  },
  {
+  "key": "taiwan|晴光紅豆餅||晴光",
+  "query": "晴光紅豆餅 晴光",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "晴光紅豆餅",
+   "address": "10491臺北市中山區恆安里雙城街12巷16之1號",
+   "cid": "7322811764927137317",
+   "place_id": "ChIJSTQIV0SpQjQRJYaIlYDan2U",
+   "maps": "https://maps.google.com/?cid=7322811764927137317"
+  }
+ },
+ {
   "key": "taiwan|oolongteaproject||信義區",
   "query": "OOLONG TEA PROJECT 信義區",
   "reasons": [
@@ -1170,22 +1186,6 @@
   }
  },
  {
-  "key": "taiwan|許慶良雞蛋糕||中山",
-  "query": "許慶良雞蛋糕 中山",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "雞蛋糕",
-   "address": "10491, Taipei City, Zhongshan District, 1FNo. 1號, Lane 28, Section 2, Xinsheng N Rd, Kangle Village, Zhongshan DistrictTaipei City",
-   "cid": "16200859708856915645",
-   "place_id": "ChIJF4QRNQCpQjQRvdZawhEE1eA",
-   "maps": "https://maps.google.com/?cid=16200859708856915645"
-  }
- },
- {
   "key": "taiwan|元盅牛肉麵||",
   "query": "元盅牛肉麵",
   "reasons": [
@@ -1199,6 +1199,86 @@
    "cid": "11086270591147571304",
    "place_id": "ChIJN6JwEI-pQjQRaPg1dV1Y2pk",
    "maps": "https://maps.google.com/?cid=11086270591147571304"
+  }
+ },
+ {
+  "key": "taiwan|葡吉|葡吉|",
+  "query": "葡吉 葡吉",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "【葡吉包子】南京復興捷運站門市",
+   "address": "105臺北市松山區中正里南京東路三段253號B1",
+   "cid": "11613057977629074589",
+   "place_id": "ChIJy0o2zjWrQjQRneSYuLPeKaE",
+   "maps": "https://maps.google.com/?cid=11613057977629074589"
+  }
+ },
+ {
+  "key": "taiwan|福得生活||",
+  "query": "福得生活",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "福德生活股份有限公司",
+   "address": "64057雲林縣斗六市溪洲里科加六路8號",
+   "cid": "18231563527859017348",
+   "place_id": "ChIJtzZ0kwnJbjQRhBYBAm-GA_0",
+   "maps": "https://maps.google.com/?cid=18231563527859017348"
+  }
+ },
+ {
+  "key": "taiwan|來一客||",
+  "query": "來一客",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鴨一客港式燒臘",
+   "address": "100臺北市中正區梅花里八德路一段82巷9弄20號",
+   "cid": "2751311427585769095",
+   "place_id": "ChIJRyjWcQCpQjQRh_64kyqfLiY",
+   "maps": "https://maps.google.com/?cid=2751311427585769095"
+  }
+ },
+ {
+  "key": "taiwan|老家餡餅|三峽老街旁|三峽老街",
+  "query": "老家餡餅 三峽老街旁 三峽老街",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "老家餡餅 三峽老街",
+   "address": "237新北市三峽區永舘里中山路12號",
+   "cid": "17839648814954992728",
+   "place_id": "ChIJl_L2sMQbaDQRWFQcJRQqk_c",
+   "maps": "https://maps.google.com/?cid=17839648814954992728"
+  }
+ },
+ {
+  "key": "taiwan|許慶良雞蛋糕||中山",
+  "query": "許慶良雞蛋糕 中山",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "雞蛋糕",
+   "address": "10491, Taipei City, Zhongshan District, 1FNo. 1號, Lane 28, Section 2, Xinsheng N Rd, Kangle Village, Zhongshan DistrictTaipei City",
+   "cid": "16200859708856915645",
+   "place_id": "ChIJF4QRNQCpQjQRvdZawhEE1eA",
+   "maps": "https://maps.google.com/?cid=16200859708856915645"
   }
  },
  {
