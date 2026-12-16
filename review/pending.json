@@ -177,6 +177,22 @@
   }
  },
  {
+  "key": "taiwan|青山||北科大",
+  "query": "青山 北科大",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "青山-青茶專業製作 光華三創店",
+   "address": "100410臺北市中正區梅花里八德路一段82巷9弄18號",
+   "cid": "243122113882972309",
+   "place_id": "ChIJwWkSbFOpQjQRlWAJQ0a-XwM",
+   "maps": "https://maps.google.com/?cid=243122113882972309"
+  }
+ },
+ {
   "key": "taiwan|oolongteaproject||信義區",
   "query": "OOLONG TEA PROJECT 信義區",
   "reasons": [
@@ -222,22 +238,6 @@
    "cid": "8138026615997483628",
    "place_id": "ChIJo6X2N6WuQjQRbEo0ExcU8HA",
    "maps": "https://maps.google.com/?cid=8138026615997483628"
-  }
- },
- {
-  "key": "taiwan|茶湯會||中山",
-  "query": "茶湯會 中山",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "茶湯會-台北南西三店",
-   "address": "10491臺北市中山區民安里南京西路15號B1",
-   "cid": "5294047428542658832",
-   "place_id": "ChIJ_ww0_X-pQjQREPlaUhY8eEk",
-   "maps": "https://maps.google.com/?cid=5294047428542658832"
   }
  },
  {
@@ -1250,6 +1250,22 @@
   }
  },
  {
+  "key": "taiwan|光華紅豆餅||北投二號口",
+  "query": "光華紅豆餅 北投二号口",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "晴光紅豆餅(北投店)",
+   "address": "112臺北市北投區中央里光明路2巷13號",
+   "cid": "13378233505369279167",
+   "place_id": "ChIJnW3S1lauQjQRv8rDAX4Iqbk",
+   "maps": "https://maps.google.com/?cid=13378233505369279167"
+  }
+ },
+ {
   "key": "taiwan|老家餡餅|三峽老街旁|三峽老街",
   "query": "老家餡餅 三峽老街旁 三峽老街",
   "reasons": [
@@ -1279,6 +1295,22 @@
    "cid": "16200859708856915645",
    "place_id": "ChIJF4QRNQCpQjQRvdZawhEE1eA",
    "maps": "https://maps.google.com/?cid=16200859708856915645"
+  }
+ },
+ {
+  "key": "taiwan|老賴茶棧||北科大",
+  "query": "老賴 北科大",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "老賴茶棧台北晴光店",
+   "address": "104臺北市中山區恆安里農安街24-5號1樓",
+   "cid": "4902180053342715169",
+   "place_id": "ChIJxRj2eVypQjQRIX1_IMkKCEQ",
+   "maps": "https://maps.google.com/?cid=4902180053342715169"
   }
  },
  {

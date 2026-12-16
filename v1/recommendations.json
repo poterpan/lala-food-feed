@@ -19,14 +19,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "ㄚQ餅",
     "奶凍捲",
-    "拔絲奶黃",
-    "大菠蘿",
-    "蒜蒜包",
-    "乳酪狀元餅",
-    "起司乳酪狀元餅",
-    "麵包",
-    "切達乳酪餅"
+    "波蘿",
+    "羅宋麵包",
+    "桂圓紅棗小杯糕",
+    "牛奶核果麵包",
+    "大蒜乳酪包",
+    "純芋奶凍捲"
    ],
    "dishes": [
     {
@@ -35,37 +35,37 @@
      "n": 4
     },
     {
-     "name": "拔絲奶黃",
+     "name": "ㄚQ餅",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "大菠蘿",
+     "name": "波蘿",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蒜蒜包",
+     "name": "羅宋麵包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "乳酪狀元餅",
+     "name": "桂圓紅棗小杯糕",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "起司乳酪狀元餅",
+     "name": "牛奶核果麵包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "麵包",
+     "name": "大蒜乳酪包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "切達乳酪餅",
+     "name": "純芋奶凍捲",
      "opinion": "recommend",
      "n": 1
     }
@@ -342,17 +342,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "鬼馬油條",
-    "油条虾"
+    "油条虾",
+    "鬼馬油條"
    ],
    "dishes": [
     {
-     "name": "鬼馬油條",
+     "name": "油条虾",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "油条虾",
+     "name": "鬼馬油條",
      "opinion": "recommend",
      "n": 1
     }
@@ -711,9 +711,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "綠豆碰",
+    "綠豆沙餅",
     "鳳梨酥",
-    "綠豆沙餅"
+    "綠豆碰"
    ],
    "dishes": [
     {
@@ -811,8 +811,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "頭頓煎蝦餅",
-    "煎蝦餅"
+    "煎蝦餅",
+    "頭頓煎蝦餅"
    ],
    "dishes": [
     {
@@ -1152,8 +1152,8 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
-    "芋泥的",
-    "奶凍捲"
+    "奶凍捲",
+    "芋泥的"
    ],
    "dishes": [
     {
@@ -1210,16 +1210,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "起酥堡臭豆腐",
     "脆皮臭豆腐",
-    "起酥堡"
+    "起酥堡",
+    "起酥堡臭豆腐"
    ],
    "dishes": [
-    {
-     "name": "起酥堡臭豆腐",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "脆皮臭豆腐",
      "opinion": "recommend",
@@ -1227,6 +1222,11 @@
     },
     {
      "name": "起酥堡",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "起酥堡臭豆腐",
      "opinion": "recommend",
      "n": 1
     }
@@ -1274,17 +1274,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "蚵仔煎",
-    "紅糟肉圓"
+    "紅糟肉圓",
+    "蚵仔煎"
    ],
    "dishes": [
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     }
@@ -1362,8 +1362,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "麵線羹",
-    "臭豆腐"
+    "臭豆腐",
+    "麵線羹"
    ],
    "dishes": [
     {
@@ -1643,17 +1643,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "呱呱包",
-    "台式炸雞"
+    "台式炸雞",
+    "呱呱包"
    ],
    "dishes": [
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     }
@@ -3744,6 +3744,57 @@
   ]
  },
  {
+  "id": "7972704621339572830",
+  "cid": "7972704621339572830",
+  "place_id": null,
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=7972704621339572830",
+  "name": "茶湯會 台北八德一店",
+  "address": "臺北市中正區梅花里八德路一段82巷9弄19號",
+  "city": "台北市",
+  "lat": 25.043561,
+  "lng": 121.531265,
+  "category": "其他美食",
+  "brand": "茶湯會",
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "卡士達雞蛋糕"
+   ],
+   "dishes": [
+    {
+     "name": "卡士達雞蛋糕",
+     "opinion": "recommend",
+     "n": 2
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1797407401,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@cjt.214/post/Dg5mCyRkoJE",
+   "https://www.threads.com/@i_joz_z/post/Dg5ablsmI1x",
+   "https://www.threads.com/@rengar5160/post/DfmvvL5o0n6"
+  ]
+ },
+ {
   "id": "9974245764724312370",
   "cid": "9974245764724312370",
   "place_id": "ChIJBU1EzyGrQjQRMknWXK2ja4o",
@@ -5526,42 +5577,6 @@
   "sources": [
    "https://www.threads.com/@mugen_qq/post/DfkP57cmJkR",
    "https://www.threads.com/@zeke_6973/post/DfkP-GaAbrI"
-  ]
- },
- {
-  "id": "4067760288382155312",
-  "cid": "4067760288382155312",
-  "place_id": "ChIJPUKdolCrQjQRMHp1LG6Wczg",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=4067760288382155312",
-  "name": "老翔記麻辣燙滷味店",
-  "address": "臺北市信義區廣居里虎林街132巷27號1樓",
-  "city": "台北市",
-  "lat": 25.040195,
-  "lng": 121.575832,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "planned",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": true,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@sikh_jot/post/DhAKX9ikUDX",
-   "https://www.threads.com/@zeke_6973/post/DhAKjCtIOpT"
   ]
  },
  {
@@ -25003,6 +25018,41 @@
   },
   "sources": [
    "https://www.threads.com/@xulenx/post/DgnH0ENElRH"
+  ]
+ },
+ {
+  "id": "9688362790413575625",
+  "cid": "9688362790413575625",
+  "place_id": "ChIJq0T3oHypQjQRyaW2caD6c4Y",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=9688362790413575625",
+  "name": "銀記手擀刀切牛肉麵",
+  "address": "臺北市中正區梅花里八德路一段82巷9弄17號",
+  "city": "台北市",
+  "lat": 25.0436,
+  "lng": 121.531379,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asahina._0127/post/DhA4mARIz0-"
   ]
  },
  {
