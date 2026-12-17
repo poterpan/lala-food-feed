@@ -129,6 +129,22 @@
   }
  },
  {
+  "key": "taiwan|派克雞排|士林捷運站|士林捷運站",
+  "query": "派克 士林捷运站 士林捷运站",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "2派克脆皮雞排 士林店",
+   "address": "111臺北市士林區福德里文林路404巷21號",
+   "cid": "1942936087814841507",
+   "place_id": "ChIJVa845BKvQjQRo6R95xOy9ho",
+   "maps": "https://maps.google.com/?cid=1942936087814841507"
+  }
+ },
+ {
   "key": "taiwan|好小子隔壁||台中火車站附近",
   "query": "好小子隔壁 台中火車站附近 大墩路",
   "reasons": [
@@ -258,6 +274,22 @@
   }
  },
  {
+  "key": "taiwan|惡魔雞排||江子翠",
+  "query": "惡魔雞排 江子翠",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "惡魔雞排 南雅店-新北板橋必吃雞排｜熱門人氣雞排｜高CP值雞排推薦｜熱門炸物推薦｜下午茶、宵夜雞排推薦｜鹹酥雞推薦",
+   "address": "220新北市板橋區廣德里忠孝路138號",
+   "cid": "9107481326529022394",
+   "place_id": "ChIJ2XeM6KgCaDQRuglEUgNGZH4",
+   "maps": "https://maps.google.com/?cid=9107481326529022394"
+  }
+ },
+ {
   "key": "taiwan|oolongteaproject||信義區",
   "query": "OOLONG TEA PROJECT 信義區",
   "reasons": [
@@ -367,22 +399,6 @@
    "cid": "6422490018342205615",
    "place_id": "ChIJIc1eMZmpQjQRr3jH1KREIVk",
    "maps": "https://maps.google.com/?cid=6422490018342205615"
-  }
- },
- {
-  "key": "taiwan|嗑肉石鍋二代店|二代店|世新",
-  "query": "嗑肉石鍋-二代店 二代店 世新 旁邊",
-  "reasons": [
-   "decision_target_changed"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "嗑肉石鍋-新竹西門店(二代店)",
-   "address": "300新竹市北區石坊里西門街66號",
-   "cid": "8770377116307389887",
-   "place_id": "ChIJuTJ0aBQ1aDQRv323E4Wjtnk",
-   "maps": "https://maps.google.com/?cid=8770377116307389887"
   }
  },
  {
@@ -1459,22 +1475,6 @@
   }
  },
  {
-  "key": "taiwan|阿義||旁邊",
-  "query": "阿義 旁邊",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "阿義炸雞",
-   "address": "221新北市汐止區秀峰里秀峰路與號汐科路交叉口",
-   "cid": "11888384194375465692",
-   "place_id": "cid:11888384194375465692",
-   "maps": "https://maps.google.com/?cid=11888384194375465692"
-  }
- },
- {
   "key": "taiwan|小王滷肉飯||",
   "query": "小王滷肉飯",
   "reasons": [
@@ -1616,6 +1616,54 @@
    "cid": "17848569499085291022",
    "place_id": "ChIJe7JZZxWpQjQRDr7ZxWTbsvc",
    "maps": "https://maps.google.com/?cid=17848569499085291022"
+  }
+ },
+ {
+  "key": "taiwan|三重牛乳大王||天台廣場",
+  "query": "三重牛乳大王 天台廣場 三重",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "三重牛乳大王",
+   "address": "241新北市三重區重新里重新路二段73號",
+   "cid": "3707319209116102881",
+   "place_id": "ChIJn309dEWpQjQR4fBYsC0LczM",
+   "maps": "https://maps.google.com/?cid=3707319209116102881"
+  }
+ },
+ {
+  "key": "taiwan|家鄉炭烤雞排|士林夜市門口|士林夜市",
+  "query": "家乡炭烤鸡排 士林夜市门口 士林夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "家鄉碳烤香雞排 士林店",
+   "address": "111臺北市士林區義信里基河路1號",
+   "cid": "11432354196742184079",
+   "place_id": "ChIJTaZqFbCuQjQRj5xDG5Lhp54",
+   "maps": "https://maps.google.com/?cid=11432354196742184079"
+  }
+ },
+ {
+  "key": "taiwan|統大雞排||斗六夜市",
+  "query": "統大雞排 斗六夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "統大碳烤雞排",
+   "address": "704臺南市北區",
+   "cid": "3938243202823250717",
+   "place_id": "ChIJgwmCVgB3bjQRHWNgx1NzpzY",
+   "maps": "https://maps.google.com/?cid=3938243202823250717"
   }
  },
  {
