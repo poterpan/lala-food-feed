@@ -32,6 +32,22 @@
   }
  },
  {
+  "key": "taiwan|金峰||台北",
+  "query": "金峰 台北 八德",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 3,
+  "by_author": true,
+  "candidate": {
+   "name": "金峰魯肉飯",
+   "address": "100臺北市中正區龍福里羅斯福路一段10-1號",
+   "cid": "15694935650441423724",
+   "place_id": "ChIJ-6uctZ6pQjQRbOssmdGcz9k",
+   "maps": "https://maps.google.com/?cid=15694935650441423724"
+  }
+ },
+ {
   "key": "taiwan|午後紅茶||",
   "query": "午後紅茶",
   "reasons": [
@@ -94,6 +110,22 @@
    "cid": "9587381322679139138",
    "place_id": "ChIJJc8b_RU9aTQRQjuBUIQ4DYU",
    "maps": "https://maps.google.com/?cid=9587381322679139138"
+  }
+ },
+ {
+  "key": "taiwan|大苑子台北八德店|台北八德店|台北",
+  "query": "大苑子台北八德店 台北八德店 台北",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "大苑子台北八德店",
+   "address": "10565臺北市松山區新聚里八德路四段289之3號",
+   "cid": "16424110932620839634",
+   "place_id": "ChIJnT3wB8CrQjQR0op54t8p7uM",
+   "maps": "https://maps.google.com/?cid=16424110932620839634"
   }
  },
  {
@@ -193,6 +225,39 @@
   }
  },
  {
+  "key": "taiwan|呱呱包||北車",
+  "query": "呱呱包 北車",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "頂呱呱 建國店",
+   "address": "104臺北市中山區復華里南京東路三段17號",
+   "cid": "8750970242692647750",
+   "place_id": "ChIJ6dT3jd-rQjQRRou1MxKxcXk",
+   "maps": "https://maps.google.com/?cid=8750970242692647750"
+  }
+ },
+ {
+  "key": "taiwan|冰果專家||",
+  "query": "冰果专家",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "冰果專賣店",
+   "address": "10491臺北市中山區中原里中原街47號",
+   "cid": "10582285177244044632",
+   "place_id": "ChIJHQRfol2pQjQRWE2DJU3U25I",
+   "maps": "https://maps.google.com/?cid=10582285177244044632"
+  }
+ },
+ {
   "key": "taiwan|oolongteaproject||信義區",
   "query": "OOLONG TEA PROJECT 信義區",
   "reasons": [
@@ -206,6 +271,54 @@
    "cid": "2525413527696725708",
    "place_id": "ChIJ1anoFwCrQjQRzFZUJTkSDCM",
    "maps": "https://maps.google.com/?cid=2525413527696725708"
+  }
+ },
+ {
+  "key": "taiwan|老宜記燒餅舖||",
+  "query": "老宜記燒餅舖",
+  "reasons": [
+   "photo_only"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "江蘇老宜記燒餅舖",
+   "address": "100臺北市中正區龍福里南昌路一段59巷14號",
+   "cid": "6422490018342205615",
+   "place_id": "ChIJIc1eMZmpQjQRr3jH1KREIVk",
+   "maps": "https://maps.google.com/?cid=6422490018342205615"
+  }
+ },
+ {
+  "key": "taiwan|大苑子||台北",
+  "query": "大苑子 台北 八德",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 7,
+  "by_author": false,
+  "candidate": {
+   "name": "大苑子台北南昌店",
+   "address": "100臺北市中正區龍福里南昌路一段80號",
+   "cid": "1020636055160489226",
+   "place_id": "cid:1020636055160489226",
+   "maps": "https://maps.google.com/?cid=1020636055160489226"
+  }
+ },
+ {
+  "key": "taiwan|福得生活||",
+  "query": "福得生活",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 4,
+  "by_author": false,
+  "candidate": {
+   "name": "福德生活股份有限公司",
+   "address": "64057雲林縣斗六市溪洲里科加六路8號",
+   "cid": "18231563527859017348",
+   "place_id": "ChIJtzZ0kwnJbjQRhBYBAm-GA_0",
+   "maps": "https://maps.google.com/?cid=18231563527859017348"
   }
  },
  {
@@ -238,6 +351,38 @@
    "cid": "8138026615997483628",
    "place_id": "ChIJo6X2N6WuQjQRbEo0ExcU8HA",
    "maps": "https://maps.google.com/?cid=8138026615997483628"
+  }
+ },
+ {
+  "key": "taiwan|老宜記||台北",
+  "query": "老宜記 台北 八德",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "江蘇老宜記燒餅舖",
+   "address": "100臺北市中正區龍福里南昌路一段59巷14號",
+   "cid": "6422490018342205615",
+   "place_id": "ChIJIc1eMZmpQjQRr3jH1KREIVk",
+   "maps": "https://maps.google.com/?cid=6422490018342205615"
+  }
+ },
+ {
+  "key": "taiwan|嗑肉石鍋二代店|二代店|世新",
+  "query": "嗑肉石鍋-二代店 二代店 世新 旁邊",
+  "reasons": [
+   "decision_target_changed"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "嗑肉石鍋-新竹西門店(二代店)",
+   "address": "300新竹市北區石坊里西門街66號",
+   "cid": "8770377116307389887",
+   "place_id": "ChIJuTJ0aBQ1aDQRv323E4Wjtnk",
+   "maps": "https://maps.google.com/?cid=8770377116307389887"
   }
  },
  {
@@ -1090,22 +1235,6 @@
   }
  },
  {
-  "key": "taiwan|新娘小吃||市政府",
-  "query": "新娘小吃 市政府",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "新娘子小吃（忠孝店）",
-   "address": "110臺北市信義區興雅里忠孝東路五段41號",
-   "cid": "14464122018475456078",
-   "place_id": "ChIJ-22mHEurQjQRTrYic1fiusg",
-   "maps": "https://maps.google.com/?cid=14464122018475456078"
-  }
- },
- {
   "key": "taiwan|溫州大餛飩||景美",
   "query": "溫州大餛飩 景美",
   "reasons": [
@@ -1138,8 +1267,24 @@
   }
  },
  {
-  "key": "taiwan|山本屋日式拉麵||台中",
-  "query": "山本屋日式拉麵 台中 文創園區",
+  "key": "taiwan|台中一蘭||台中",
+  "query": "台中一蘭 台中",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "一蘭 台灣台中朝富店",
+   "address": "407024臺中市西屯區朝富路2號",
+   "cid": "8487010281968592614",
+   "place_id": "ChIJFek42YI9aTQR5mbTpeLqx3U",
+   "maps": "https://maps.google.com/?cid=8487010281968592614"
+  }
+ },
+ {
+  "key": "taiwan|山本屋日式拉麵||文創園區",
+  "query": "山本屋日式拉麵 文創園區",
   "reasons": [
    "area_mismatch"
   ],
@@ -1167,6 +1312,22 @@
    "cid": "15874468569282266199",
    "place_id": "ChIJa7_4sQqrQjQRV0Qspg5xTdw",
    "maps": "https://maps.google.com/?cid=15874468569282266199"
+  }
+ },
+ {
+  "key": "taiwan|麥當勞|那裡|動物園",
+  "query": "麥當勞 那裡 動物園",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "麥當勞-台北動物園三餐廳",
+   "address": "116臺北市文山區萬興里新光路二段30號",
+   "cid": "9892275201869153582",
+   "place_id": "ChIJL-BJs3aqQjQRLgXRc-JrSIk",
+   "maps": "https://maps.google.com/?cid=9892275201869153582"
   }
  },
  {
@@ -1266,6 +1427,22 @@
   }
  },
  {
+  "key": "taiwan|在地欸蘿蔔絲餅||溫州街",
+  "query": "在地欸蘿蔔絲餅 溫州街 師大",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "溫州街蘿蔔絲餅達人",
+   "address": "106臺北市大安區龍泉里和平東路一段186-1號",
+   "cid": "14220416684892591338",
+   "place_id": "ChIJhZVjzIWpQjQR6pQPxaERWcU",
+   "maps": "https://maps.google.com/?cid=14220416684892591338"
+  }
+ },
+ {
   "key": "taiwan|老賴茶棧||北科大",
   "query": "老賴 北科大",
   "reasons": [
@@ -1279,6 +1456,166 @@
    "cid": "4902180053342715169",
    "place_id": "ChIJxRj2eVypQjQRIX1_IMkKCEQ",
    "maps": "https://maps.google.com/?cid=4902180053342715169"
+  }
+ },
+ {
+  "key": "taiwan|阿義||旁邊",
+  "query": "阿義 旁邊",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "阿義炸雞",
+   "address": "221新北市汐止區秀峰里秀峰路與號汐科路交叉口",
+   "cid": "11888384194375465692",
+   "place_id": "cid:11888384194375465692",
+   "maps": "https://maps.google.com/?cid=11888384194375465692"
+  }
+ },
+ {
+  "key": "taiwan|小王滷肉飯||",
+  "query": "小王滷肉飯",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "小王煮瓜",
+   "address": "108臺北市萬華區華西街17之4號攤位153號",
+   "cid": "17975734638609170553",
+   "place_id": "ChIJGaiHCqmpQjQReQD8Dmqjdvk",
+   "maps": "https://maps.google.com/?cid=17975734638609170553"
+  }
+ },
+ {
+  "key": "taiwan|雪球咖啡||台北",
+  "query": "雪球咖啡 台北 八德",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "雪球咖啡(光復北店)",
+   "address": "105臺北市松山區東勢里光復北路152號",
+   "cid": "2449054593830793529",
+   "place_id": "ChIJCQD0zrmrQjQRObHSbC3K_CE",
+   "maps": "https://maps.google.com/?cid=2449054593830793529"
+  }
+ },
+ {
+  "key": "taiwan|大碗公當歸羊肉||雙北",
+  "query": "大碗公當歸羊肉 雙北",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "大碗公當歸羊肉",
+   "address": "220新北市板橋區四維路112巷2號",
+   "cid": "11564122689188178059",
+   "place_id": "ChIJEziblBSoQjQRi6gYBFEEfKA",
+   "maps": "https://maps.google.com/?cid=11564122689188178059"
+  }
+ },
+ {
+  "key": "taiwan|鈺師傅生煎包|裕民夜市樂華夜市|裕民夜市",
+  "query": "鈺師傅生煎包 裕民夜市、樂華夜市 裕民夜市 樂華夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鈺師傅生煎包 樂華店",
+   "address": "23444新北市永和區永平路151號1F",
+   "cid": "12391571781659048151",
+   "place_id": "ChIJj9Md642pQjQR17iKzuG096s",
+   "maps": "https://maps.google.com/?cid=12391571781659048151"
+  }
+ },
+ {
+  "key": "taiwan|麻古||台北",
+  "query": "麻古 台北 八德",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "麻古茶坊 鳳山八德店",
+   "address": "830高雄市鳳山區文衡里八德路287號",
+   "cid": "7008232675797445004",
+   "place_id": "ChIJRetcZCUbbjQRjCkxyHw-QmE",
+   "maps": "https://maps.google.com/?cid=7008232675797445004"
+  }
+ },
+ {
+  "key": "taiwan|青鳥小卷米粉||台北",
+  "query": "青鳥小卷米粉 台北 八德",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "青鳥小卷米粉",
+   "address": "100臺北市中正區龍福里南昌路一段59巷20號一樓",
+   "cid": "7589281026585616815",
+   "place_id": "ChIJU7T8bJapQjQRr2E_SuKKUmk",
+   "maps": "https://maps.google.com/?cid=7589281026585616815"
+  }
+ },
+ {
+  "key": "taiwan|合歡牛肉麵||南門市場",
+  "query": "合歡牛肉麵 南門市場",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "合歡刀削麵館",
+   "address": "100臺北市中正區羅斯福路一段8號2 樓",
+   "cid": "14338201296766778367",
+   "place_id": "ChIJx-xgX5ypQjQR_zvUwxyG-8Y",
+   "maps": "https://maps.google.com/?cid=14338201296766778367"
+  }
+ },
+ {
+  "key": "taiwan|炸雞捲專賣||大稻埕慈聖宮",
+  "query": "炸雞捲專賣 大稻埕慈聖宮",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "昇冠雞排專賣店（民權店）",
+   "address": "103臺北市大同區民權里民權西路144巷7號",
+   "cid": "14769804644281377792",
+   "place_id": "ChIJtw-DFGKpQjQRAGRO-BHj-Mw",
+   "maps": "https://maps.google.com/?cid=14769804644281377792"
+  }
+ },
+ {
+  "key": "taiwan|呷兩嘴米苔目||大稻埕慈聖宮",
+  "query": "呷兩嘴米苔目 大稻埕慈聖宮",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "呷二嘴",
+   "address": "103臺北市大同區延平里甘州街34號",
+   "cid": "17848569499085291022",
+   "place_id": "ChIJe7JZZxWpQjQRDr7ZxWTbsvc",
+   "maps": "https://maps.google.com/?cid=17848569499085291022"
   }
  },
  {
@@ -1407,6 +1744,22 @@
    "cid": "7297953929398799448",
    "place_id": "ChIJXWO6xY6rQjQRWEz7vG6KR2U",
    "maps": "https://maps.google.com/?cid=7297953929398799448"
+  }
+ },
+ {
+  "key": "taiwan|溫州街蘿蔔絲餅||溫州街",
+  "query": "溫州街蘿蔔絲餅 溫州街 師大",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "溫州街蘿蔔絲餅達人",
+   "address": "106臺北市大安區龍泉里和平東路一段186-1號",
+   "cid": "14220416684892591338",
+   "place_id": "ChIJhZVjzIWpQjQR6pQPxaERWcU",
+   "maps": "https://maps.google.com/?cid=14220416684892591338"
   }
  }
 ]
