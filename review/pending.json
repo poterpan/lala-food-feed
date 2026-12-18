@@ -1620,40 +1620,8 @@
   }
  },
  {
-  "key": "taiwan|三重牛乳大王||天台廣場",
-  "query": "三重牛乳大王 天台廣場 三重",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "三重牛乳大王",
-   "address": "241新北市三重區重新里重新路二段73號",
-   "cid": "3707319209116102881",
-   "place_id": "ChIJn309dEWpQjQR4fBYsC0LczM",
-   "maps": "https://maps.google.com/?cid=3707319209116102881"
-  }
- },
- {
   "key": "taiwan|派克雞排|士林|士林",
-  "query": "派克 士林 士林",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "2派克脆皮雞排 士林店",
-   "address": "111臺北市士林區福德里文林路404巷21號",
-   "cid": "1942936087814841507",
-   "place_id": "ChIJVa845BKvQjQRo6R95xOy9ho",
-   "maps": "https://maps.google.com/?cid=1942936087814841507"
-  }
- },
- {
-  "key": "taiwan|士林派克|士林|士林",
-  "query": "士林派克 士林 士林",
+  "query": "派克 士林 士林 士林捷运站",
   "reasons": [
    "medium_score"
   ],
@@ -1745,6 +1713,22 @@
    "cid": "9377173641928078543",
    "place_id": "ChIJn3U03z6pQjQRz3RHtL5pIoI",
    "maps": "https://maps.google.com/?cid=9377173641928078543"
+  }
+ },
+ {
+  "key": "taiwan|六出雪花||台北",
+  "query": "六出雪花 台北 忠孝敦化",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "六出雪花",
+   "address": "106臺北市大安區光武里大安路一段31巷7號",
+   "cid": "17677952599716137444",
+   "place_id": "ChIJNxwfHNurQjQR5AlGRjq0VPU",
+   "maps": "https://maps.google.com/?cid=17677952599716137444"
   }
  },
  {

@@ -2167,6 +2167,13 @@ window.LALA_POSTS = {
    "text": "欸！我经常路过这家店但是没进去吃，笑死"
   }
  ],
+ "11638034153533815637": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DfPH0aSAUIZ",
+   "date": "2026-11-02",
+   "text": "真的假的，那我要去吃哈哈哈。我真心觉得这个天使鸡排已经超好吃"
+  }
+ ],
  "8494257311789252890": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfO1a65ICE6",

@@ -197,9 +197,9 @@
    "胖老爹55台": 1
   },
   "stance": {
-   "other_user:recommend": 16,
+   "other_user:recommend": 15,
    "author:mention": 10,
-   "other_user:mention": 5,
+   "other_user:mention": 6,
    "author:recommend": 13,
    "other_user:question": 3,
    "other_user:negative": 1,
@@ -9371,26 +9371,45 @@
   "branches": []
  },
  {
-  "brand": "豪大大",
+  "brand": "鄭姑媽",
   "names_in_threads": {
-   "豪大大": 1
+   "鄭姑媽": 1
   },
   "stance": {
-   "other_user:negative": 1
+   "other_user:recommend": 1
   },
   "experience": "unknown",
   "author_recommends": false,
   "items": [],
   "dishes": [],
   "saved_branch_cids": [],
-  "first_seen": "2026-12-17T18:24:28Z",
-  "last_seen": "2026-12-17T18:24:28Z",
+  "first_seen": "2026-12-17T18:20:27Z",
+  "last_seen": "2026-12-17T18:20:27Z",
   "mentions": 1,
   "sources": [
-   "https://www.threads.com/@o.ha.na.ni/post/DhD0MNEn9VV"
+   "https://www.threads.com/@alice9221/post/DhDzuwEHVgW"
   ],
-  "branch_count": 13,
-  "branches": []
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "14157166735359249227",
+    "cid": "14157166735359249227",
+    "name": "鄭姑媽快餐",
+    "address": "231新北市新店區安和里安民街307號",
+    "lat": 24.973861,
+    "lng": 121.5174769,
+    "maps_url": "https://maps.google.com/?cid=14157166735359249227&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "16966481202680708936",
+    "cid": "16966481202680708936",
+    "name": "鄭姑媽雞排便當店",
+    "address": "110臺北市信義區大道里忠孝東路五段790巷25弄13號",
+    "lat": 25.0426692,
+    "lng": 121.58312610000002,
+    "maps_url": "https://maps.google.com/?cid=16966481202680708936&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "厚野",
@@ -9435,6 +9454,56 @@
   ],
   "branch_count": 17,
   "branches": []
+ },
+ {
+  "brand": "宙斯雞排",
+  "names_in_threads": {
+   "宙斯雞排": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-18T07:47:13Z",
+  "last_seen": "2026-12-18T07:47:13Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@pacemak0r_/post/DhFQDqJgPYb"
+  ],
+  "branch_count": 3,
+  "branches": [
+   {
+    "id": "6217192524240858829",
+    "cid": "6217192524240858829",
+    "name": "宙斯雞排-林口醒吾店",
+    "address": "244新北市林口區東林里中山路6號",
+    "lat": 25.078474,
+    "lng": 121.3966518,
+    "maps_url": "https://maps.google.com/?cid=6217192524240858829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "11778746937281297016",
+    "cid": "11778746937281297016",
+    "name": "宙斯雞排-新莊中興店-售完打烊(現場為主，忙碌時暫不開放電話&線上預訂）",
+    "address": "242新北市新庄区文圣里中兴街1號NET旁邊巷子內第一間1樓",
+    "lat": 25.035797100000003,
+    "lng": 121.44926749999999,
+    "maps_url": "https://maps.google.com/?cid=11778746937281297016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "11825402201016259682",
+    "cid": "11825402201016259682",
+    "name": "宙斯雞排-林口總店",
+    "address": "333桃園市龜山區大湖里文化二路34巷14弄31號",
+    "lat": 25.059830299999998,
+    "lng": 121.36411249999999,
+    "maps_url": "https://maps.google.com/?cid=11825402201016259682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "LOUISA COFFEE",
