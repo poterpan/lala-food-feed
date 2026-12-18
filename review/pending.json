@@ -327,7 +327,7 @@
   "reasons": [
    "medium_score"
   ],
-  "mentions": 4,
+  "mentions": 3,
   "by_author": false,
   "candidate": {
    "name": "福德生活股份有限公司",
@@ -383,6 +383,22 @@
    "cid": "6422490018342205615",
    "place_id": "ChIJIc1eMZmpQjQRr3jH1KREIVk",
    "maps": "https://maps.google.com/?cid=6422490018342205615"
+  }
+ },
+ {
+  "key": "taiwan|雞哥碳烤土司||三重",
+  "query": "雞哥碳烤土司 三重",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "雞哥炭烤吐司",
+   "address": "241新北市三重區光興街179號",
+   "cid": "5591395122903985835",
+   "place_id": "ChIJcZX5I0KpQjQRqy6LYz2gmE0",
+   "maps": "https://maps.google.com/?cid=5591395122903985835"
   }
  },
  {
@@ -770,38 +786,6 @@
   }
  },
  {
-  "key": "taiwan|鼎泰豐||北區",
-  "query": "鼎泰豐 北區",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "鼎泰豐 新生店",
-   "address": "100臺北市中正區三愛里信義路二段277號",
-   "cid": "6292126131638321145",
-   "place_id": "ChIJA-U6X-epQjQR-T9BLmEfUlc",
-   "maps": "https://maps.google.com/?cid=6292126131638321145"
-  }
- },
- {
-  "key": "taiwan|北方館||中國醫",
-  "query": "北方館 中國醫",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "北方麵館",
-   "address": "403臺中市西區四維街43號",
-   "cid": "16358843442968017812",
-   "place_id": "cid:16358843442968017812",
-   "maps": "https://maps.google.com/?cid=16358843442968017812"
-  }
- },
- {
   "key": "taiwan|偈亭小火鍋||台中",
   "query": "偈亭小火鍋 台中",
   "reasons": [
@@ -864,6 +848,22 @@
    "cid": "1383153611629854402",
    "place_id": "ChIJn-0_CvxTXTQRwv7-quHyMRM",
    "maps": "https://maps.google.com/?cid=1383153611629854402"
+  }
+ },
+ {
+  "key": "taiwan|北方館||中國醫",
+  "query": "北方館 中國醫",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "北方麵館",
+   "address": "403臺中市西區四維街43號",
+   "cid": "16358843442968017812",
+   "place_id": "cid:16358843442968017812",
+   "maps": "https://maps.google.com/?cid=16358843442968017812"
   }
  },
  {
@@ -1203,19 +1203,19 @@
   }
  },
  {
-  "key": "taiwan|曾記鍋貼||廟口",
-  "query": "曾記鍋貼 廟口 慶安宮",
+  "key": "taiwan|阿芬||基隆",
+  "query": "阿芬 基隆 廟口",
   "reasons": [
-   "medium_score"
+   "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "曾家鍋貼店",
-   "address": "200基隆市仁愛區新店里忠二路3之2號",
-   "cid": "3063692615264304176",
-   "place_id": "ChIJr6u9vBVOXTQRMPzQkTNshCo",
-   "maps": "https://maps.google.com/?cid=3063692615264304176"
+   "name": "阿芬炒麵",
+   "address": "202基隆市中正區入船里中船路128號",
+   "cid": "7186543799149080102",
+   "place_id": "ChIJtfORq0VOXTQRJi4RZ4K7u2M",
+   "maps": "https://maps.google.com/?cid=7186543799149080102"
   }
  },
  {
@@ -1267,24 +1267,8 @@
   }
  },
  {
-  "key": "taiwan|台中一蘭||台中",
-  "query": "台中一蘭 台中",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "一蘭 台灣台中朝富店",
-   "address": "407024臺中市西屯區朝富路2號",
-   "cid": "8487010281968592614",
-   "place_id": "ChIJFek42YI9aTQR5mbTpeLqx3U",
-   "maps": "https://maps.google.com/?cid=8487010281968592614"
-  }
- },
- {
-  "key": "taiwan|山本屋日式拉麵||文創園區",
-  "query": "山本屋日式拉麵 文創園區",
+  "key": "taiwan|山本屋日式拉麵||台中",
+  "query": "山本屋日式拉麵 台中 文創園區",
   "reasons": [
    "area_mismatch"
   ],
@@ -1315,8 +1299,8 @@
   }
  },
  {
-  "key": "taiwan|麥當勞|那裡|動物園",
-  "query": "麥當勞 那裡 動物園",
+  "key": "taiwan|麥當勞||動物園門口",
+  "query": "麥當勞 動物園門口",
   "reasons": [
    "medium_score"
   ],
@@ -1379,6 +1363,39 @@
   }
  },
  {
+  "key": "taiwan|來一客混搭||",
+  "query": "來一客混搭",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "來一客民宿",
+   "address": "884澎湖縣白沙鄉通梁村66之15號",
+   "cid": "352127690641650443",
+   "place_id": "ChIJXbe7YfZcbDQRCzNG3EQC4wQ",
+   "maps": "https://maps.google.com/?cid=352127690641650443"
+  }
+ },
+ {
+  "key": "taiwan|來一客||",
+  "query": "來一客",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鴨一客港式燒臘",
+   "address": "100臺北市中正區梅花里八德路一段82巷9弄20號",
+   "cid": "2751311427585769095",
+   "place_id": "ChIJRyjWcQCpQjQRh_64kyqfLiY",
+   "maps": "https://maps.google.com/?cid=2751311427585769095"
+  }
+ },
+ {
   "key": "taiwan|光華紅豆餅||北投二號口",
   "query": "光華紅豆餅 北投二号口",
   "reasons": [
@@ -1427,22 +1444,6 @@
   }
  },
  {
-  "key": "taiwan|在地欸蘿蔔絲餅||溫州街",
-  "query": "在地欸蘿蔔絲餅 溫州街 師大",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "溫州街蘿蔔絲餅達人",
-   "address": "106臺北市大安區龍泉里和平東路一段186-1號",
-   "cid": "14220416684892591338",
-   "place_id": "ChIJhZVjzIWpQjQR6pQPxaERWcU",
-   "maps": "https://maps.google.com/?cid=14220416684892591338"
-  }
- },
- {
   "key": "taiwan|老賴茶棧||北科大",
   "query": "老賴 北科大",
   "reasons": [
@@ -1475,19 +1476,19 @@
   }
  },
  {
-  "key": "taiwan|碳烤||景美夜市",
-  "query": "碳烤 景美夜市",
+  "key": "taiwan|大茗飲料店||",
+  "query": "大茗飲料店",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "微笑碳烤",
-   "address": "116臺北市文山區景行里景美街10號",
-   "cid": "5441014575636098428",
-   "place_id": "ChIJp95W2QCqQjQRfC2Dxu1dgks",
-   "maps": "https://maps.google.com/?cid=5441014575636098428"
+   "name": "大茗本位製茶堂-新光南西",
+   "address": "104臺北市中山區南京西路12號B1F",
+   "cid": "523531007381492929",
+   "place_id": "ChIJM5xjKTipQjQRwVTga630Qwc",
+   "maps": "https://maps.google.com/?cid=523531007381492929"
   }
  },
  {
@@ -1635,6 +1636,38 @@
   }
  },
  {
+  "key": "taiwan|派克雞排|士林|士林",
+  "query": "派克 士林 士林",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "2派克脆皮雞排 士林店",
+   "address": "111臺北市士林區福德里文林路404巷21號",
+   "cid": "1942936087814841507",
+   "place_id": "ChIJVa845BKvQjQRo6R95xOy9ho",
+   "maps": "https://maps.google.com/?cid=1942936087814841507"
+  }
+ },
+ {
+  "key": "taiwan|士林派克|士林|士林",
+  "query": "士林派克 士林 士林",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "2派克脆皮雞排 士林店",
+   "address": "111臺北市士林區福德里文林路404巷21號",
+   "cid": "1942936087814841507",
+   "place_id": "ChIJVa845BKvQjQRo6R95xOy9ho",
+   "maps": "https://maps.google.com/?cid=1942936087814841507"
+  }
+ },
+ {
   "key": "taiwan|家鄉炭烤雞排|士林夜市門口|士林夜市",
   "query": "家乡炭烤鸡排 士林夜市门口 士林夜市",
   "reasons": [
@@ -1664,6 +1697,54 @@
    "cid": "3938243202823250717",
    "place_id": "ChIJgwmCVgB3bjQRHWNgx1NzpzY",
    "maps": "https://maps.google.com/?cid=3938243202823250717"
+  }
+ },
+ {
+  "key": "taiwan|我很餓鹹酥雞||台北",
+  "query": "我很餓鹹酥雞 台北 台中",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "你點我炸-鹹酥雞",
+   "address": "404臺中市北區錦洲里國泰街85號",
+   "cid": "18175328476309657652",
+   "place_id": "ChIJNRZWwi49aTQRNJh6wvO8O_w",
+   "maps": "https://maps.google.com/?cid=18175328476309657652"
+  }
+ },
+ {
+  "key": "taiwan|夾子園||新莊",
+  "query": "夾子園 新莊",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "夾子園新莊旗艦店",
+   "address": "242新北市新莊區中港里幸福路738-1號",
+   "cid": "13947735508936179491",
+   "place_id": "ChIJp3tcanWpQjQRIz8-D4xPkME",
+   "maps": "https://maps.google.com/?cid=13947735508936179491"
+  }
+ },
+ {
+  "key": "taiwan|橋頭||延三",
+  "query": "橋頭 延三",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "大橋頭延三蒸餃",
+   "address": "103台北市大同区延平北路三段37-39號號騎樓",
+   "cid": "9377173641928078543",
+   "place_id": "ChIJn3U03z6pQjQRz3RHtL5pIoI",
+   "maps": "https://maps.google.com/?cid=9377173641928078543"
   }
  },
  {
