@@ -306,22 +306,6 @@
   }
  },
  {
-  "key": "taiwan|老宜記燒餅舖||",
-  "query": "老宜記燒餅舖",
-  "reasons": [
-   "photo_only"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "江蘇老宜記燒餅舖",
-   "address": "100臺北市中正區龍福里南昌路一段59巷14號",
-   "cid": "6422490018342205615",
-   "place_id": "ChIJIc1eMZmpQjQRr3jH1KREIVk",
-   "maps": "https://maps.google.com/?cid=6422490018342205615"
-  }
- },
- {
   "key": "taiwan|大苑子||台北",
   "query": "大苑子 台北 八德",
   "reasons": [
@@ -1488,6 +1472,22 @@
    "cid": "17975734638609170553",
    "place_id": "ChIJGaiHCqmpQjQReQD8Dmqjdvk",
    "maps": "https://maps.google.com/?cid=17975734638609170553"
+  }
+ },
+ {
+  "key": "taiwan|碳烤||景美夜市",
+  "query": "碳烤 景美夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "微笑碳烤",
+   "address": "116臺北市文山區景行里景美街10號",
+   "cid": "5441014575636098428",
+   "place_id": "ChIJp95W2QCqQjQRfC2Dxu1dgks",
+   "maps": "https://maps.google.com/?cid=5441014575636098428"
   }
  },
  {

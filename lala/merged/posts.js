@@ -756,33 +756,6 @@ window.LALA_POSTS = {
    "text": "笑死，我都没看见小编来了，我真的只是刚好去吃了"
   }
  ],
- "7856184268919988168": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWdg5jAVB9",
-   "date": "2026-09-16",
-   "text": "原来mint就是绿薄荷，听说要排队🥹，好想吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdX5mFNoMXq",
-   "date": "2026-09-17",
-   "text": "终于吃到大名鼎鼎的绿薄荷mint，11:00下课之后飞速赶来，不用排队！送餐速度超快，奶香味很浓😋\nbtw今天天气好好"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgLwHojgZos",
-   "date": "2026-11-25",
-   "text": "这家必须吃过了"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNhcZmAeLQ",
-   "date": "2026-11-26",
-   "text": "mint太经典了不得不提"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPKKEjIFjX",
-   "date": "2026-11-27",
-   "text": "这三家真的必吃"
-  }
- ],
  "330895849987778335": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
@@ -823,6 +796,38 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
    "date": "2026-12-17",
    "text": "我目前觉得最好吃的1️⃣台北天使鸡排2️⃣台中昌平炸鸡王无骨腿排3️⃣派克鸡排4️⃣士林夜市炭烤鸡排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
+   "date": "2026-12-18",
+   "text": "我只吃过那间，笑死"
+  }
+ ],
+ "7856184268919988168": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWdg5jAVB9",
+   "date": "2026-09-16",
+   "text": "原来mint就是绿薄荷，听说要排队🥹，好想吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdX5mFNoMXq",
+   "date": "2026-09-17",
+   "text": "终于吃到大名鼎鼎的绿薄荷mint，11:00下课之后飞速赶来，不用排队！送餐速度超快，奶香味很浓😋\nbtw今天天气好好"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgLwHojgZos",
+   "date": "2026-11-25",
+   "text": "这家必须吃过了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNhcZmAeLQ",
+   "date": "2026-11-26",
+   "text": "mint太经典了不得不提"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPKKEjIFjX",
+   "date": "2026-11-27",
+   "text": "这三家真的必吃"
   }
  ],
  "17579303080629790612": [
@@ -1842,6 +1847,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfrxzNhAclw",
    "date": "2026-11-13",
    "text": "都吃过了哈哈哈"
+  }
+ ],
+ "15694935650441423724": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DfCRmh8AShr",
+   "date": "2026-10-28",
+   "text": "超好笑，我是不是又吃错店了\n这貌似不是三重的五灯奖，吃成连锁五灯奖了\n上次吃金峰卤肉饭吃成西门金峰卤肉饭\n（叠甲：没有说这些店不好吃的意思）"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhCjF--oOyI",
+   "date": "2026-12-17",
+   "text": "冒雨抱着一盒鸡蛋糕去上课\n觉得自己超级像一只鸡妈妈"
   }
  ],
  "11924104110035498762": [
