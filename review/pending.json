@@ -419,6 +419,22 @@
   }
  },
  {
+  "key": "taiwan|大碗公牛肉麵||台北",
+  "query": "大碗公牛肉麵 台北 中山站",
+  "reasons": [
+   "decision_target_changed"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "廖家牛肉麵",
+   "address": "104臺北市中山區中原里中原街41號",
+   "cid": "17515336633636355456",
+   "place_id": "ChIJ7XZhmV2pQjQRgP1HOd75EvM",
+   "maps": "https://maps.google.com/?cid=17515336633636355456"
+  }
+ },
+ {
   "key": "taiwan|白家||通化",
   "query": "白家 通化 信義",
   "reasons": [
