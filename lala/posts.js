@@ -692,13 +692,6 @@ window.LALA_POSTS = {
    "text": "我前两天去吃柑橘，300块套餐居然还送一根哈根达斯！"
   }
  ],
- "18355099792701113205": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dgsi8gHEy8D",
-   "date": "2026-12-08",
-   "text": "这家看起来不错"
-  }
- ],
  "1530406546831378402": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgnMCSJoNWK",
@@ -928,6 +921,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfEPZk4IGxq",
    "date": "2026-10-29",
    "text": "十一香，在景美捷运2号口旁边"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgH-zLCILLU",
+   "date": "2026-11-24",
+   "text": "不如我的爱店：竣师傅、十一香"
   },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgNhqUHAbdi",
@@ -2205,13 +2203,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfCF5-_IECw",
    "date": "2026-10-28",
    "text": "burntburger"
-  }
- ],
- "17547649838957110203": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/De_vhjiAVUA",
-   "date": "2026-10-27",
-   "text": "老饕是什么意思？"
   }
  ],
  "11924104110035498762": [

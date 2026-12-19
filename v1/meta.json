@@ -1,46 +1,46 @@
 {
  "schema": "lala-food-feed/v1",
- "generated_at": "2026-12-19T10:17:33+00:00",
+ "generated_at": "2026-12-19T15:39:31+00:00",
  "source_account": "zeke_6973",
  "counts": {
-  "venues": 1236,
-  "venues_from_threads": 1044,
-  "venues_saved_only": 192,
-  "author_visited": 175,
-  "author_recommends": 144,
+  "venues": 1248,
+  "venues_from_threads": 1057,
+  "venues_saved_only": 191,
+  "author_visited": 174,
+  "author_recommends": 143,
   "author_saved": 404,
   "author_listed_recommended": 16,
-  "brands": 285,
-  "evidence": 3305,
-  "posts": 552,
-  "posts_about": 85,
+  "brands": 284,
+  "evidence": 3343,
+  "posts": 553,
+  "posts_about": 84,
   "venues_from_threads_without_post": 61,
-  "recommendations": 721,
+  "recommendations": 732,
   "by_tier": {
-   "author_endorsed": 14,
+   "author_endorsed": 13,
    "author_saved": 211,
-   "author_visited": 175,
-   "community_recommended": 721,
-   "mentioned": 115
+   "author_visited": 174,
+   "community_recommended": 732,
+   "mentioned": 118
   }
  },
  "withheld": {
-  "name_mismatch": 112,
-  "chain_branch_unverified": 3,
-  "only_review_mentions": 14,
+  "name_mismatch": 114,
+  "chain_branch_unverified": 2,
+  "only_review_mentions": 13,
   "generic_name": 2,
-  "community_negative_only": 7
+  "community_negative_only": 9
  },
- "review_pending": 117,
+ "review_pending": 123,
  "lala_overlay": {
   "visited_from_wish": 74,
-  "visited_add": 85,
+  "visited_add": 84,
   "visited_not_in_base": 1,
-  "posts": 413,
-  "notes": 90,
-  "posts_cids": 201,
+  "posts": 412,
+  "notes": 89,
+  "posts_cids": 199,
   "merged_visited": 180,
-  "merged_posts_cids": 209,
+  "merged_posts_cids": 207,
   "base_updated": "2026-12-19"
  }
 }
