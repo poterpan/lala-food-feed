@@ -81,6 +81,22 @@
   }
  },
  {
+  "key": "taiwan|蘋果溫蛋糕||",
+  "query": "蘋果溫蛋糕",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "金蘋果西點麵包店",
+   "address": "545南投縣埔里鎮北門里北環路148號",
+   "cid": "6510584573299063627",
+   "place_id": "ChIJJ3wAgFbZaDQRS_ugwyw-Wlo",
+   "maps": "https://maps.google.com/?cid=6510584573299063627"
+  }
+ },
+ {
   "key": "taiwan|午後紅茶||",
   "query": "午後紅茶",
   "reasons": [
@@ -608,6 +624,22 @@
    "cid": "4300528993665938642",
    "place_id": "ChIJoURrPsXkZzQR0vS5pVWMrjs",
    "maps": "https://maps.google.com/?cid=4300528993665938642"
+  }
+ },
+ {
+  "key": "taiwan|鮮茶道||礁溪",
+  "query": "鮮茶道 礁溪",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鮮茶道礁溪店",
+   "address": "262宜蘭縣礁溪鄉德陽村中山路二段198號",
+   "cid": "14997812539761922365",
+   "place_id": "ChIJA13zFeH7ZzQRPZFoCAvvItA",
+   "maps": "https://maps.google.com/?cid=14997812539761922365"
   }
  },
  {
