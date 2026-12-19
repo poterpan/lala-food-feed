@@ -134,29 +134,24 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "生菜沙拉",
-    "台式牛排",
     "起司牛排",
     "湯",
     "冰淇淋",
     "爆米花",
     "飲料機",
-    "冰品"
+    "冰品",
+    "台式牛排",
+    "生菜沙拉"
    ],
    "dishes": [
-    {
-     "name": "台式牛排",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "冰品",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "生菜沙拉",
-     "opinion": "mention",
+     "name": "台式牛排",
+     "opinion": "recommend",
      "n": 1
     },
     {
@@ -181,6 +176,11 @@
     },
     {
      "name": "飲料機",
+     "opinion": "mention",
+     "n": 1
+    },
+    {
+     "name": "生菜沙拉",
      "opinion": "mention",
      "n": 1
     }
@@ -697,8 +697,8 @@
    "negative": 0,
    "items": [
     "鳳梨酥",
-    "綠豆碰",
-    "綠豆沙餅"
+    "綠豆沙餅",
+    "綠豆碰"
    ],
    "dishes": [
     {
@@ -1510,8 +1510,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "麵線羹",
-    "臭豆腐"
+    "臭豆腐",
+    "麵線羹"
    ],
    "dishes": [
     {
@@ -1791,17 +1791,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "台式炸雞",
-    "呱呱包"
+    "呱呱包",
+    "台式炸雞"
    ],
    "dishes": [
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     }
@@ -2414,19 +2414,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "餛飩湯",
+    "雙醬麵",
     "麻醬麵",
     "綜合湯",
     "餛飩",
-    "貢丸",
-    "餛飩湯",
-    "雙醬麵"
+    "貢丸"
    ],
    "dishes": [
-    {
-     "name": "麻醬麵",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "餛飩湯",
      "opinion": "recommend",
@@ -2434,6 +2429,11 @@
     },
     {
      "name": "雙醬麵",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "麻醬麵",
      "opinion": "recommend",
      "n": 1
     },
@@ -3308,17 +3308,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "仙草",
-    "冷的小湯圓"
+    "冷的小湯圓",
+    "仙草"
    ],
    "dishes": [
     {
-     "name": "仙草",
+     "name": "冷的小湯圓",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "冷的小湯圓",
+     "name": "仙草",
      "opinion": "recommend",
      "n": 1
     }
@@ -4635,12 +4635,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "煎餃",
     "鍋貼",
     "白干絲",
-    "牛肉蛋花湯",
-    "煎餃"
+    "牛肉蛋花湯"
    ],
    "dishes": [
+    {
+     "name": "煎餃",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "鍋貼",
      "opinion": "recommend",
@@ -4648,11 +4653,6 @@
     },
     {
      "name": "白干絲",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "煎餃",
      "opinion": "recommend",
      "n": 1
     },
@@ -11314,6 +11314,49 @@
   ]
  },
  {
+  "id": "2016638327042448311",
+  "cid": "2016638327042448311",
+  "place_id": "ChIJGV3BCnipQjQRt5vNs9-J_Bs",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=2016638327042448311",
+  "name": "利隆餅店",
+  "address": "臺北市中正區文祥里信義路二段79巷15號",
+  "city": "台北市",
+  "lat": 25.035303,
+  "lng": 121.526916,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "麵龜"
+   ],
+   "dishes": [
+    {
+     "name": "麵龜",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@shianga/post/DgL5cdeAhWU"
+  ]
+ },
+ {
   "id": "16661450769989967110",
   "cid": "16661450769989967110",
   "place_id": "ChIJRfcDoBEXaTQRBh3p-zJdOec",
@@ -11578,6 +11621,49 @@
   },
   "sources": [
    "https://www.threads.com/@helloskyjazz/post/Dg5cMjTkz6Q"
+  ]
+ },
+ {
+  "id": "13959990392697350075",
+  "cid": "13959990392697350075",
+  "place_id": "ChIJzw_ny9mpQjQRu2eXiEzZu8E",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=13959990392697350075",
+  "name": "卜卜商店",
+  "address": "臺北市大同區光能里赤峰街49巷2號2樓",
+  "city": "台北市",
+  "lat": 25.055561,
+  "lng": 121.519694,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "蛋糕"
+   ],
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@yizhen_13/post/Dgsllgyk6gq"
   ]
  },
  {

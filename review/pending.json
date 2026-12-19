@@ -48,6 +48,22 @@
   }
  },
  {
+  "key": "taiwan|魏祥記麻糬冰||寧夏夜市",
+  "query": "魏祥記麻糬冰 寧夏夜市",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "魏祥記．麻糬冰",
+   "address": "103臺北市大同區星明里寧夏路56號",
+   "cid": "7029998028097886480",
+   "place_id": "ChIJ7QeTTGKpQjQREJl4xPWRj2E",
+   "maps": "https://maps.google.com/?cid=7029998028097886480"
+  }
+ },
+ {
   "key": "taiwan|午後紅茶||",
   "query": "午後紅茶",
   "reasons": [
@@ -1075,22 +1091,6 @@
   }
  },
  {
-  "key": "taiwan|卜卜商店||中山",
-  "query": "卜卜商店 中山",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "卜卜商店",
-   "address": "103臺北市大同區光能里赤峰街49巷2號2樓",
-   "cid": "13959990392697350075",
-   "place_id": "ChIJzw_ny9mpQjQRu2eXiEzZu8E",
-   "maps": "https://maps.google.com/?cid=13959990392697350075"
-  }
- },
- {
   "key": "taiwan|鄉間座||台北",
   "query": "鄉間座 台北 中山",
   "reasons": [
@@ -1428,19 +1428,19 @@
   }
  },
  {
-  "key": "taiwan|許慶良雞蛋糕||中山",
-  "query": "許慶良雞蛋糕 中山",
+  "key": "taiwan|大苑子|市府店|中山",
+  "query": "大苑子 市府店 中山",
   "reasons": [
-   "area_mismatch"
+   "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "雞蛋糕",
-   "address": "10491, Taipei City, Zhongshan District, 1FNo. 1號, Lane 28, Section 2, Xinsheng N Rd, Kangle Village, Zhongshan DistrictTaipei City",
-   "cid": "16200859708856915645",
-   "place_id": "ChIJF4QRNQCpQjQRvdZawhEE1eA",
-   "maps": "https://maps.google.com/?cid=16200859708856915645"
+   "name": "大苑子台北南昌店",
+   "address": "100臺北市中正區龍福里南昌路一段80號",
+   "cid": "1020636055160489226",
+   "place_id": "cid:1020636055160489226",
+   "maps": "https://maps.google.com/?cid=1020636055160489226"
   }
  },
  {
@@ -1783,7 +1783,7 @@
   "key": "taiwan|卜卜商店||台北",
   "query": "卜卜商店 台北 中山",
   "reasons": [
-   "area_mismatch"
+   "not_author_verified"
   ],
   "mentions": 1,
   "by_author": false,
