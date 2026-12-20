@@ -531,6 +531,22 @@
   }
  },
  {
+  "key": "taiwan|麵屋雞金||科技大樓站附近",
+  "query": "麵屋雞金 科技大樓站附近 中山",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "麵屋武藏-神山",
+   "address": "104臺北市中山區正得里中山北路一段121巷18號",
+   "cid": "13682231502518768148",
+   "place_id": "ChIJg-MBO2-pQjQRFFJKWg8N4b0",
+   "maps": "https://maps.google.com/?cid=13682231502518768148"
+  }
+ },
+ {
   "key": "taiwan|大碗公牛肉麵||台北",
   "query": "大碗公牛肉麵 台北 中山站",
   "reasons": [
@@ -1508,6 +1524,23 @@
   }
  },
  {
+  "key": "taiwan|德芙||",
+  "query": "德芙",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "德芙生醫 DFON",
+   "address": "110臺北市信義區信義路五段5號3樓3F22室",
+   "cid": "5296223824697582613",
+   "place_id": "ChIJHfwb7Q6pQjQRFWQPCoL3f0k",
+   "maps": "https://maps.google.com/?cid=5296223824697582613"
+  }
+ },
+ {
   "key": "taiwan|元盅牛肉麵||",
   "query": "元盅牛肉麵",
   "reasons": [
@@ -1540,22 +1573,6 @@
   }
  },
  {
-  "key": "taiwan|這個布丁||",
-  "query": "這個布丁",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "布丁腰手作烘焙",
-   "address": "115臺北市南港區九如里研究院路二段186號",
-   "cid": "366772349153110470",
-   "place_id": "ChIJ6Y6fFQCrQjQRxum0IIIJFwU",
-   "maps": "https://maps.google.com/?cid=366772349153110470"
-  }
- },
- {
   "key": "taiwan|這家布丁||",
   "query": "這家布丁",
   "reasons": [
@@ -1569,38 +1586,6 @@
    "cid": "5432485925601965205",
    "place_id": "ChIJTb6ugLx3bjQRlXTQsioRZEs",
    "maps": "https://maps.google.com/?cid=5432485925601965205"
-  }
- },
- {
-  "key": "taiwan|那個布丁||",
-  "query": "那個布丁",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "木曰布丁",
-   "address": "403臺中市西區昇平里向上南路一段55號",
-   "cid": "13670212305890151967",
-   "place_id": "ChIJVVVVVZU9aTQRH47BEKpZtr0",
-   "maps": "https://maps.google.com/?cid=13670212305890151967"
-  }
- },
- {
-  "key": "taiwan|檸檬香茅茶||",
-  "query": "檸檬香茅茶",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "檸檬草美食茶房 板橋店",
-   "address": "220新北市板橋區鄉雲里館前西路7號",
-   "cid": "1210587206078372488",
-   "place_id": "ChIJdQwoxqcCaDQRiBrvY6bezBA",
-   "maps": "https://maps.google.com/?cid=1210587206078372488"
   }
  },
  {
@@ -1733,6 +1718,22 @@
   }
  },
  {
+  "key": "taiwan|大碗公當歸羊肉||雙北",
+  "query": "大碗公當歸羊肉 雙北",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "大碗公當歸羊肉",
+   "address": "220新北市板橋區四維路112巷2號",
+   "cid": "11564122689188178059",
+   "place_id": "ChIJEziblBSoQjQRi6gYBFEEfKA",
+   "maps": "https://maps.google.com/?cid=11564122689188178059"
+  }
+ },
+ {
   "key": "taiwan|雪球咖啡||台北",
   "query": "雪球咖啡 台北 八德",
   "reasons": [
@@ -1762,22 +1763,6 @@
    "cid": "15346118089937632146",
    "place_id": "ChIJyYKfM6mpQjQRkrvtdxhd-NQ",
    "maps": "https://maps.google.com/?cid=15346118089937632146"
-  }
- },
- {
-  "key": "taiwan|四方阿九||附近",
-  "query": "四方阿九 附近",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "四方阿九魯肉飯 萬華店",
-   "address": "108臺北市萬華區青山里廣州街225號",
-   "cid": "10138415663564982424",
-   "place_id": "ChIJhdX4M6mpQjQRmAgMlFTjsow",
-   "maps": "https://maps.google.com/?cid=10138415663564982424"
   }
  },
  {
@@ -1990,6 +1975,22 @@
   }
  },
  {
+  "key": "taiwan|大茗飲料店||",
+  "query": "大茗飲料店",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "大茗本位製茶堂-新光南西",
+   "address": "104臺北市中山區南京西路12號B1F",
+   "cid": "523531007381492929",
+   "place_id": "ChIJM5xjKTipQjQRwVTga630Qwc",
+   "maps": "https://maps.google.com/?cid=523531007381492929"
+  }
+ },
+ {
   "key": "taiwan|橋頭||延三",
   "query": "橋頭 延三",
   "reasons": [
@@ -2022,6 +2023,39 @@
   }
  },
  {
+  "key": "taiwan|水源市場鹽酥雞攤|水源市場鹽酥雞攤|台北",
+  "query": "水源市场盐酥鸡摊 水源市场盐酥鸡摊 台北 水源市场",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "水源市場",
+   "address": "100臺北市中正區水源里羅斯福路四段92號",
+   "cid": "798891478315285261",
+   "place_id": "ChIJ_fgu74qpQjQRDbsRG5E7Fgs",
+   "maps": "https://maps.google.com/?cid=798891478315285261"
+  }
+ },
+ {
+  "key": "taiwan|七二||濟南路",
+  "query": "七二 濟南路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "七十二牛肉麵",
+   "address": "100臺北市中正區幸市里濟南路二段71號",
+   "cid": "808481463540316867",
+   "place_id": "ChIJr9eTFHypQjQRw_rOiZtNOAs",
+   "maps": "https://maps.google.com/?cid=808481463540316867"
+  }
+ },
+ {
   "key": "taiwan|三媽||景美",
   "query": "三媽 景美 大坪林",
   "reasons": [
@@ -2051,6 +2085,38 @@
    "cid": "10912915634690899141",
    "place_id": "ChIJ3TwLHvgBaDQRxbyOXfN2cpc",
    "maps": "https://maps.google.com/?cid=10912915634690899141"
+  }
+ },
+ {
+  "key": "taiwan|桂冠湯圓||",
+  "query": "桂冠湯圓",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "桂冠實業股份有限公司",
+   "address": "100臺北市中正區林興里羅斯福路三段126號",
+   "cid": "16894769970632060194",
+   "place_id": "ChIJ4TJDXI6pQjQRIu11pcZHduo",
+   "maps": "https://maps.google.com/?cid=16894769970632060194"
+  }
+ },
+ {
+  "key": "taiwan|西北麻糬燒||",
+  "query": "西北麻糬燒",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "周式燒麻糬",
+   "address": "241新北市三重區中央里文化北路130號",
+   "cid": "18159906514862805895",
+   "place_id": "ChIJ5fwGIsCpQjQRhxOzjMLyBPw",
+   "maps": "https://maps.google.com/?cid=18159906514862805895"
   }
  },
  {

@@ -530,6 +530,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg7moXGIArJ",
    "date": "2026-12-14",
    "text": "池音真的好吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhK8APVkX9k",
+   "date": "2026-12-20",
+   "text": "之前吃过，我一直觉得他家最好吃哈哈哈"
   }
  ],
  "13036630902482771915": [
@@ -788,6 +793,65 @@ window.LALA_POSTS = {
    "text": "吃过了，今天去吃鸡排准备吃店小二"
   }
  ],
+ "16924871813805623339": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
+   "date": "2026-09-16",
+   "text": "嚴肅記下"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
+   "date": "2026-09-16",
+   "text": "碼住"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
+   "date": "2026-09-18",
+   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
+   "date": "2026-10-01",
+   "text": "已排已吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
+   "date": "2026-11-26",
+   "text": "这个不行，本来就超排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
+   "date": "2026-12-18",
+   "text": "不错，花枝丸也蛮好吃的，但是太排了"
+  }
+ ],
+ "7856184268919988168": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdWdg5jAVB9",
+   "date": "2026-09-16",
+   "text": "原来mint就是绿薄荷，听说要排队🥹，好想吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdX5mFNoMXq",
+   "date": "2026-09-17",
+   "text": "终于吃到大名鼎鼎的绿薄荷mint，11:00下课之后飞速赶来，不用排队！送餐速度超快，奶香味很浓😋\nbtw今天天气好好"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgLwHojgZos",
+   "date": "2026-11-25",
+   "text": "这家必须吃过了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNhcZmAeLQ",
+   "date": "2026-11-26",
+   "text": "mint太经典了不得不提"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgPKKEjIFjX",
+   "date": "2026-11-27",
+   "text": "这三家真的必吃"
+  }
+ ],
  "330895849987778335": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
@@ -828,38 +892,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
    "date": "2026-12-17",
    "text": "我目前觉得最好吃的1️⃣台北天使鸡排2️⃣台中昌平炸鸡王无骨腿排3️⃣派克鸡排4️⃣士林夜市炭烤鸡排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
-   "date": "2026-12-18",
-   "text": "我只吃过那间，笑死"
-  }
- ],
- "7856184268919988168": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWdg5jAVB9",
-   "date": "2026-09-16",
-   "text": "原来mint就是绿薄荷，听说要排队🥹，好想吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdX5mFNoMXq",
-   "date": "2026-09-17",
-   "text": "终于吃到大名鼎鼎的绿薄荷mint，11:00下课之后飞速赶来，不用排队！送餐速度超快，奶香味很浓😋\nbtw今天天气好好"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgLwHojgZos",
-   "date": "2026-11-25",
-   "text": "这家必须吃过了"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNhcZmAeLQ",
-   "date": "2026-11-26",
-   "text": "mint太经典了不得不提"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgPKKEjIFjX",
-   "date": "2026-11-27",
-   "text": "这三家真的必吃"
   }
  ],
  "17579303080629790612": [
@@ -1484,6 +1516,23 @@ window.LALA_POSTS = {
    "text": "好远，但是我去看过海豚\n招弟不错"
   }
  ],
+ "1144883667007461288": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DejkOcMAZmF",
+   "date": "2026-10-16",
+   "text": "我现在完全理解有人说“完全不如我家巷口啊”的心情了\n世新旁边这个牛排是真好吃啊！还便宜，还很新鲜\n店里还有凉凉的蜂蜜红茶和玉米汤喝，除了店里热热的没有缺点了"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgNOHmPIMET",
+   "date": "2026-11-26",
+   "text": "不是门口的，是往里面一点的一家，叫同一家牛排"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhC_OVzoGWE",
+   "date": "2026-12-17",
+   "text": "景美夜市雨天我必须吃的两家▓\n1、上海生煎包 因为不排队，平常都大排长龙\n2、同一家牛排 这个平常也能吃，雨天吃比较有氛围"
+  }
+ ],
  "14796615381474180397": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfuyBwegW2V",
@@ -1501,23 +1550,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfrxzNhAclw",
    "date": "2026-11-13",
    "text": "都吃过了哈哈哈"
-  }
- ],
- "1144883667007461288": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DejkOcMAZmF",
-   "date": "2026-10-16",
-   "text": "我现在完全理解有人说“完全不如我家巷口啊”的心情了\n世新旁边这个牛排是真好吃啊！还便宜，还很新鲜\n店里还有凉凉的蜂蜜红茶和玉米汤喝，除了店里热热的没有缺点了"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNOHmPIMET",
-   "date": "2026-11-26",
-   "text": "不是门口的，是往里面一点的一家，叫同一家牛排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhC_OVzoGWE",
-   "date": "2026-12-17",
-   "text": "景美夜市雨天我必须吃的两家▓\n1、上海生煎包 因为不排队，平常都大排长龙\n2、同一家牛排 这个平常也能吃，雨天吃比较有氛围"
   }
  ],
  "207776848065512137": [
@@ -2291,6 +2323,13 @@ window.LALA_POSTS = {
    "text": "留己吃"
   }
  ],
+ "12913962327631982128": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhFjUKQkXZh",
+   "date": "2026-12-18",
+   "text": "好早关门呀这间，我刚刚下课哈哈哈"
+  }
+ ],
  "3482488932888708341": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfnDnkpAW5D",
@@ -2374,6 +2413,13 @@ window.LALA_POSTS = {
    "text": "鈞拉麵\n這里恬冰菓室\n拾梯甜日式舒芙蕾\n这几家有人推，我还没吃过"
   }
  ],
+ "2555508192712092212": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dgh1-GioGFM",
+   "date": "2026-12-04",
+   "text": "这个也好早之前就在名单里"
+  }
+ ],
  "8695316315518563940": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/De7UPpDgSxA",
@@ -2447,13 +2493,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgLHGBqAUcZ",
    "date": "2026-11-25",
    "text": "笔记"
-  }
- ],
- "2555508192712092212": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dgh1-GioGFM",
-   "date": "2026-12-04",
-   "text": "这个也好早之前就在名单里"
   }
  ],
  "16489398118686264930": [
