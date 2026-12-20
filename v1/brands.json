@@ -823,6 +823,106 @@
   "branches": []
  },
  {
+  "brand": "星巴克",
+  "names_in_threads": {
+   "星巴克": 21
+  },
+  "stance": {
+   "author:recommend": 3,
+   "other_user:negative": 1,
+   "other_user:recommend": 1,
+   "author:mention": 5,
+   "other_user:mention": 11
+  },
+  "experience": "visited",
+  "author_recommends": true,
+  "items": [
+   "阿里山蜜柚乌龙茶",
+   "千层",
+   "巧克力的部分",
+   "杜拜巧克力",
+   "图一饮品",
+   "调酒",
+   "抹茶三式",
+   "柠檬磅蛋糕"
+  ],
+  "dishes": [
+   {
+    "name": "阿里山蜜柚乌龙茶",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "千层",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "巧克力的部分",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "抹茶三式",
+    "opinion": "recommend",
+    "n": 1
+   },
+   {
+    "name": "图一饮品",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "柠檬磅蛋糕",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "阿里山乌龙茶",
+    "opinion": "mention",
+    "n": 1
+   },
+   {
+    "name": "杜拜巧克力",
+    "opinion": "negative",
+    "n": 1
+   }
+  ],
+  "comment": "星巴克阿里山蜜柚乌龙茶",
+  "saved_branch_cids": [
+   "11496941030989048276",
+   "4796060651834118383"
+  ],
+  "first_seen": "2026-09-20T14:41:54Z",
+  "last_seen": "2026-12-20T17:28:54Z",
+  "mentions": 21,
+  "sources": [
+   "https://www.threads.com/@crazybear4427/post/Dg7l5UNGDsQ",
+   "https://www.threads.com/@euchingyi/post/DhLcN25k0p4",
+   "https://www.threads.com/@hanxin_606pika/post/Dg-vwsZkpHr",
+   "https://www.threads.com/@i3.lyhr/post/Dg7k-LVkwTO",
+   "https://www.threads.com/@jarvisummer/post/Dg79icxkoo3",
+   "https://www.threads.com/@liiiu006/post/Dg7k0KvkyWE",
+   "https://www.threads.com/@pen.sheriff.tw/post/Dg9aJ7OGgPf",
+   "https://www.threads.com/@rainfox2k3/post/Dfww9TtE0X_",
+   "https://www.threads.com/@ricosama_no_inu/post/Ddg0xChE0f3",
+   "https://www.threads.com/@sj0907__joker/post/Dg7lJ8Mk6CJ",
+   "https://www.threads.com/@vertigophobia_/post/Dg8DtxWExcl",
+   "https://www.threads.com/@whereismykombucha1/post/Dg7k4uoFc5i",
+   "https://www.threads.com/@yingiseating/post/Dg7lLtRk1zl",
+   "https://www.threads.com/@zeke_6973/post/DfT7IKwICJf",
+   "https://www.threads.com/@zeke_6973/post/DfUKO66IIvG",
+   "https://www.threads.com/@zeke_6973/post/Dg7-3BmoI3I",
+   "https://www.threads.com/@zeke_6973/post/Dg7kleZIPZ9",
+   "https://www.threads.com/@zeke_6973/post/Dg7l6udIDOw",
+   "https://www.threads.com/@zeke_6973/post/Dg7lCpSIOmH",
+   "https://www.threads.com/@zeke_6973/post/Dg7lGe1IMc9",
+   "https://www.threads.com/@zeke_6973/post/Dg7mAS6IDsp"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "甘蔗妈妈",
   "names_in_threads": {
    "甘蔗妈妈": 11,
@@ -892,105 +992,6 @@
    "https://www.threads.com/@zeke_6973/post/DgQSVdCE58l",
    "https://www.threads.com/@zeke_6973/post/DgQS_RTEy0A",
    "https://www.threads.com/@zeke_6973/post/DgRSN2nk0H-"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
-  "brand": "星巴克",
-  "names_in_threads": {
-   "星巴克": 20
-  },
-  "stance": {
-   "author:recommend": 3,
-   "other_user:negative": 1,
-   "other_user:recommend": 1,
-   "author:mention": 5,
-   "other_user:mention": 10
-  },
-  "experience": "visited",
-  "author_recommends": true,
-  "items": [
-   "阿里山蜜柚乌龙茶",
-   "千层",
-   "巧克力的部分",
-   "杜拜巧克力",
-   "图一饮品",
-   "调酒",
-   "抹茶三式",
-   "柠檬磅蛋糕"
-  ],
-  "dishes": [
-   {
-    "name": "阿里山蜜柚乌龙茶",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "千层",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "巧克力的部分",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "抹茶三式",
-    "opinion": "recommend",
-    "n": 1
-   },
-   {
-    "name": "图一饮品",
-    "opinion": "mention",
-    "n": 1
-   },
-   {
-    "name": "柠檬磅蛋糕",
-    "opinion": "mention",
-    "n": 1
-   },
-   {
-    "name": "阿里山乌龙茶",
-    "opinion": "mention",
-    "n": 1
-   },
-   {
-    "name": "杜拜巧克力",
-    "opinion": "negative",
-    "n": 1
-   }
-  ],
-  "comment": "星巴克阿里山蜜柚乌龙茶",
-  "saved_branch_cids": [
-   "11496941030989048276",
-   "4796060651834118383"
-  ],
-  "first_seen": "2026-09-20T14:41:54Z",
-  "last_seen": "2026-12-15T19:09:34Z",
-  "mentions": 20,
-  "sources": [
-   "https://www.threads.com/@crazybear4427/post/Dg7l5UNGDsQ",
-   "https://www.threads.com/@hanxin_606pika/post/Dg-vwsZkpHr",
-   "https://www.threads.com/@i3.lyhr/post/Dg7k-LVkwTO",
-   "https://www.threads.com/@jarvisummer/post/Dg79icxkoo3",
-   "https://www.threads.com/@liiiu006/post/Dg7k0KvkyWE",
-   "https://www.threads.com/@pen.sheriff.tw/post/Dg9aJ7OGgPf",
-   "https://www.threads.com/@rainfox2k3/post/Dfww9TtE0X_",
-   "https://www.threads.com/@ricosama_no_inu/post/Ddg0xChE0f3",
-   "https://www.threads.com/@sj0907__joker/post/Dg7lJ8Mk6CJ",
-   "https://www.threads.com/@vertigophobia_/post/Dg8DtxWExcl",
-   "https://www.threads.com/@whereismykombucha1/post/Dg7k4uoFc5i",
-   "https://www.threads.com/@yingiseating/post/Dg7lLtRk1zl",
-   "https://www.threads.com/@zeke_6973/post/DfT7IKwICJf",
-   "https://www.threads.com/@zeke_6973/post/DfUKO66IIvG",
-   "https://www.threads.com/@zeke_6973/post/Dg7-3BmoI3I",
-   "https://www.threads.com/@zeke_6973/post/Dg7kleZIPZ9",
-   "https://www.threads.com/@zeke_6973/post/Dg7l6udIDOw",
-   "https://www.threads.com/@zeke_6973/post/Dg7lCpSIOmH",
-   "https://www.threads.com/@zeke_6973/post/Dg7lGe1IMc9",
-   "https://www.threads.com/@zeke_6973/post/Dg7mAS6IDsp"
   ],
   "branch_count": null,
   "branches": []
