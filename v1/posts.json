@@ -129,6 +129,7 @@
   "thread_url": null,
   "reply_to": null,
   "venue_ids": [
+   "11856442414451961711",
    "12986093059307603800",
    "13630522499522066507",
    "15768264418996985588",
@@ -138,6 +139,10 @@
   ],
   "about_venue_ids": [],
   "venues": [
+   {
+    "id": "11856442414451961711",
+    "relation": "thread"
+   },
    {
     "id": "12986093059307603800",
     "relation": "thread"
@@ -2486,6 +2491,28 @@
   ]
  },
  {
+  "url": "https://www.threads.com/@zeke_6973/post/DgpkJP_oI4f",
+  "type": "reply",
+  "date": "2026-12-07",
+  "text": "喝了",
+  "thread_url": "https://www.threads.com/@zeke_6973/post/Dgpg8H2oGpP",
+  "reply_to": {
+   "handle": "zongyan_0924",
+   "text": "老賴紅茶要喝啦，反正都是水（？",
+   "url": "https://www.threads.com/@zongyan_0924/post/DgphXN9kw8a"
+  },
+  "venue_ids": [
+   "2822268166987950583"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "2822268166987950583",
+    "relation": "mention"
+   }
+  ]
+ },
+ {
   "url": "https://www.threads.com/@zeke_6973/post/DgpkFBfIEl2",
   "type": "reply",
   "date": "2026-12-07",
@@ -2619,6 +2646,7 @@
    "18142436463703369862",
    "18327881923220205532",
    "1971366509624393127",
+   "2822268166987950583",
    "330895849987778335",
    "358545939478982801",
    "7635805146856519706",
@@ -2672,6 +2700,10 @@
    },
    {
     "id": "1971366509624393127",
+    "relation": "thread"
+   },
+   {
+    "id": "2822268166987950583",
     "relation": "thread"
    },
    {

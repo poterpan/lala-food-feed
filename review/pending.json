@@ -1,5 +1,22 @@
 [
  {
+  "key": "taiwan|一沐日||",
+  "query": "一沐日",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 8,
+  "by_author": true,
+  "candidate": {
+   "name": "一沐日 中山南西店",
+   "address": "104臺北市中山區民安里南京西路12巷1號1樓",
+   "cid": "1918348658063214112",
+   "place_id": "ChIJYQAYtPKpQjQRIIY0z_BXnxo",
+   "maps": "https://maps.google.com/?cid=1918348658063214112"
+  }
+ },
+ {
   "key": "taiwan|花小小新疆炒米粉||",
   "query": "花小小新疆炒米粉",
   "reasons": [
@@ -528,22 +545,6 @@
    "cid": "17050764044093336236",
    "place_id": "ChIJ9_LGnAaqQjQRrKovLY97oOw",
    "maps": "https://maps.google.com/?cid=17050764044093336236"
-  }
- },
- {
-  "key": "taiwan|麵屋雞金||科技大樓站附近",
-  "query": "麵屋雞金 科技大樓站附近 中山",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "麵屋武藏-神山",
-   "address": "104臺北市中山區正得里中山北路一段121巷18號",
-   "cid": "13682231502518768148",
-   "place_id": "ChIJg-MBO2-pQjQRFFJKWg8N4b0",
-   "maps": "https://maps.google.com/?cid=13682231502518768148"
   }
  },
  {
@@ -1554,6 +1555,22 @@
    "cid": "11086270591147571304",
    "place_id": "ChIJN6JwEI-pQjQRaPg1dV1Y2pk",
    "maps": "https://maps.google.com/?cid=11086270591147571304"
+  }
+ },
+ {
+  "key": "taiwan|雞金||國父紀念館",
+  "query": "雞金 國父紀念館",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "麵屋雞金 延吉店",
+   "address": "106臺北市大安區華聲里延吉街135-1號1樓",
+   "cid": "10795019227606091244",
+   "place_id": "ChIJgQ7QqL6rQjQR7AX5BMucz5U",
+   "maps": "https://maps.google.com/?cid=10795019227606091244"
   }
  },
  {

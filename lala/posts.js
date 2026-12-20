@@ -784,6 +784,13 @@ window.LALA_POSTS = {
    "text": "接受一下艺术的熏陶"
   }
  ],
+ "2822268166987950583": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpkJP_oI4f",
+   "date": "2026-12-07",
+   "text": "喝了"
+  }
+ ],
  "14431212973797834017": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4",
