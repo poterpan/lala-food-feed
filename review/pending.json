@@ -65,6 +65,38 @@
   }
  },
  {
+  "key": "taiwan|mint義大利麵||世新",
+  "query": "Mint義大利麵 世新",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "Mint Pasta 中原店",
+   "address": "320桃園市中壢區普仁里新中北路61號",
+   "cid": "4718752785849787925",
+   "place_id": "ChIJt7vctAkiaDQRFSZ2X6hgfEE",
+   "maps": "https://maps.google.com/?cid=4718752785849787925"
+  }
+ },
+ {
+  "key": "taiwan|風月堂||小南門",
+  "query": "風月堂 小南門",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "神戶風月堂 新光三越A8",
+   "address": "110臺北市信義區西村里松高路12號B2樓",
+   "cid": "6715172149130046544",
+   "place_id": "ChIJ20NfFwCrQjQRUCx-un0VMV0",
+   "maps": "https://maps.google.com/?cid=6715172149130046544"
+  }
+ },
+ {
   "key": "taiwan|魏祥記麻糬冰||寧夏夜市",
   "query": "魏祥記麻糬冰 寧夏夜市",
   "reasons": [
@@ -223,6 +255,22 @@
    "cid": "1942936087814841507",
    "place_id": "ChIJVa845BKvQjQRo6R95xOy9ho",
    "maps": "https://maps.google.com/?cid=1942936087814841507"
+  }
+ },
+ {
+  "key": "taiwan|加分||景美",
+  "query": "加分 景美 大坪林",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "加分昆布鍋物-食べ放題-新生店",
+   "address": "10491臺北市中山區正守里新生北路一段90號",
+   "cid": "8192632189460164793",
+   "place_id": "ChIJBbsvhLypQjQRuTA05JETsnE",
+   "maps": "https://maps.google.com/?cid=8192632189460164793"
   }
  },
  {
@@ -435,6 +483,54 @@
   }
  },
  {
+  "key": "taiwan|三媽臭臭鍋||景美",
+  "query": "三妈臭臭锅 景美 大坪林",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "三媽臭臭鍋 民權店",
+   "address": "231新北市新店區復興里民權路42巷6弄1號",
+   "cid": "3498698915627443070",
+   "place_id": "ChIJ6zsHJPkBaDQRfqMEeiDgjTA",
+   "maps": "https://maps.google.com/?cid=3498698915627443070"
+  }
+ },
+ {
+  "key": "taiwan|莊家班麻油雞||七張捷運站",
+  "query": "莊家班麻油雞 七張捷運站",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "莊家班麻油雞-新店北新店",
+   "address": "231新北市新店區忠誠里北新路二段125號",
+   "cid": "14452949498672632711",
+   "place_id": "ChIJExzciLcBaDQRh9MKef4wk8g",
+   "maps": "https://maps.google.com/?cid=14452949498672632711"
+  }
+ },
+ {
+  "key": "taiwan|景美湯媽||景美",
+  "query": "景美湯媽 景美",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "湯媽精緻小火鍋",
+   "address": "116臺北市文山區景東里景興路155號",
+   "cid": "17050764044093336236",
+   "place_id": "ChIJ9_LGnAaqQjQRrKovLY97oOw",
+   "maps": "https://maps.google.com/?cid=17050764044093336236"
+  }
+ },
+ {
   "key": "taiwan|大碗公牛肉麵||台北",
   "query": "大碗公牛肉麵 台北 中山站",
   "reasons": [
@@ -464,6 +560,38 @@
    "cid": "17547649838957110203",
    "place_id": "ChIJxegqPXmrQjQRu6P6nY7GhfM",
    "maps": "https://maps.google.com/?cid=17547649838957110203"
+  }
+ },
+ {
+  "key": "taiwan|85c||",
+  "query": "85°C",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "85度C 萬華廣州店",
+   "address": "108臺北市萬華區富民里廣州街207號",
+   "cid": "2093208064380964775",
+   "place_id": "ChIJ56dQHrupQjQRpw9p7qSRDB0",
+   "maps": "https://maps.google.com/?cid=2093208064380964775"
+  }
+ },
+ {
+  "key": "taiwan|白水豆花||板橋車站",
+  "query": "白水豆花 板橋車站",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "白水豆花 台北永康旗艦店",
+   "address": "106臺北市大安區永康里永康街34號",
+   "cid": "2012842663185658568",
+   "place_id": "ChIJ1Tg9WyCpQjQRyLLu17wN7xs",
+   "maps": "https://maps.google.com/?cid=2012842663185658568"
   }
  },
  {
@@ -1894,6 +2022,38 @@
   }
  },
  {
+  "key": "taiwan|三媽||景美",
+  "query": "三媽 景美 大坪林",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "三媽臭臭鍋 民權店",
+   "address": "231新北市新店區復興里民權路42巷6弄1號",
+   "cid": "3498698915627443070",
+   "place_id": "ChIJ6zsHJPkBaDQRfqMEeiDgjTA",
+   "maps": "https://maps.google.com/?cid=3498698915627443070"
+  }
+ },
+ {
+  "key": "taiwan|錢都||景美",
+  "query": "錢都 景美 大坪林",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "錢都日式涮涮鍋 新店民權店",
+   "address": "231新北市新店區復興里民權路38號",
+   "cid": "10912915634690899141",
+   "place_id": "ChIJ3TwLHvgBaDQRxbyOXfN2cpc",
+   "maps": "https://maps.google.com/?cid=10912915634690899141"
+  }
+ },
+ {
   "key": "taiwan|好小子|大墩路|台中火車站附近",
   "query": "好小子 大墩路 台中火車站附近 大墩路",
   "reasons": [
@@ -2019,6 +2179,38 @@
    "cid": "7297953929398799448",
    "place_id": "ChIJXWO6xY6rQjQRWEz7vG6KR2U",
    "maps": "https://maps.google.com/?cid=7297953929398799448"
+  }
+ },
+ {
+  "key": "taiwan|大麒麟涮涮鍋||",
+  "query": "大麒麟涮涮鍋",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "大麒麟涮涮鍋",
+   "address": "10491臺北市中山區中原里長春路110號",
+   "cid": "9872317735202257987",
+   "place_id": "ChIJ9UyJn2epQjQRQ_yEpKyEAYk",
+   "maps": "https://maps.google.com/?cid=9872317735202257987"
+  }
+ },
+ {
+  "key": "taiwan|加分義式白醬鍋||",
+  "query": "加分義式白醬鍋",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "加分昆布鍋物-食べ放題-新生店",
+   "address": "10491臺北市中山區正守里新生北路一段90號",
+   "cid": "8192632189460164793",
+   "place_id": "ChIJBbsvhLypQjQRuTA05JETsnE",
+   "maps": "https://maps.google.com/?cid=8192632189460164793"
   }
  }
 ]
