@@ -420,6 +420,39 @@
   }
  },
  {
+  "key": "taiwan|popmart||市政府",
+  "query": "popmart 市政府",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "POP MART 台北三創店",
+   "address": "10491臺北市中正區正守里市民大道三段2號",
+   "cid": "925038261603574081",
+   "place_id": "ChIJSbhITwCpQjQRQaGG2mVl1gw",
+   "maps": "https://maps.google.com/?cid=925038261603574081"
+  }
+ },
+ {
+  "key": "taiwan|popyes||市政府捷運站",
+  "query": "popyes 市政府捷運站 信義區",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "Popeyes Chicken 光復店",
+   "address": "106臺北市大安區正聲里光復南路244號",
+   "cid": "6104936013292066530",
+   "place_id": "ChIJ4zMq--urQjQR4lbDcPUWuVQ",
+   "maps": "https://maps.google.com/?cid=6104936013292066530"
+  }
+ },
+ {
   "key": "taiwan|oolongteaproject||信義區",
   "query": "OOLONG TEA PROJECT 信義區",
   "reasons": [
@@ -465,6 +498,22 @@
    "cid": "1020636055160489226",
    "place_id": "cid:1020636055160489226",
    "maps": "https://maps.google.com/?cid=1020636055160489226"
+  }
+ },
+ {
+  "key": "taiwan|十巷咖哩||大安",
+  "query": "十巷咖哩 大安",
+  "reasons": [
+   "decision_target_changed"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "農粹日式咖哩 / 漫拾泡芙",
+   "address": "106臺北市大安區住安里信義路四段30巷3號",
+   "cid": "12381283617554219835",
+   "place_id": "ChIJqcZzsiGrQjQRO8Ou79kn06s",
+   "maps": "https://maps.google.com/?cid=12381283617554219835"
   }
  },
  {
@@ -516,6 +565,22 @@
   }
  },
  {
+  "key": "taiwan|老漿家||市政府",
+  "query": "老漿家 市政府",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "老漿家 台北延吉店",
+   "address": "106臺北市大安區延吉街110號1F",
+   "cid": "4458855599058640709",
+   "place_id": "ChIJZ4TUOv2rQjQRRd-mFosJ4T0",
+   "maps": "https://maps.google.com/?cid=4458855599058640709"
+  }
+ },
+ {
   "key": "taiwan|大碗公牛肉麵||台北",
   "query": "大碗公牛肉麵 台北 中山站",
   "reasons": [
@@ -545,6 +610,22 @@
    "cid": "17547649838957110203",
    "place_id": "ChIJxegqPXmrQjQRu6P6nY7GhfM",
    "maps": "https://maps.google.com/?cid=17547649838957110203"
+  }
+ },
+ {
+  "key": "taiwan|丹丹漢堡|鼓山區捷運站外|高雄",
+  "query": "丹丹漢堡 鼓山區捷運站外 高雄 鼓山區",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "丹丹漢堡 西子灣店",
+   "address": "804高雄市鼓山區新民里臨海二路24號高雄捷運哈瑪星站1號出口",
+   "cid": "9016688436049668482",
+   "place_id": "ChIJAcqWpAoEbjQRgukcMVy2IX0",
+   "maps": "https://maps.google.com/?cid=9016688436049668482"
   }
  },
  {
@@ -2106,6 +2187,103 @@
   }
  },
  {
+  "key": "taiwan|御果子花語||",
+  "query": "御果子花語",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "御菓子花雨",
+   "address": "110臺北市信義區新仁里忠孝東路四段553巷16弄3號",
+   "cid": "5197782596628393729",
+   "place_id": "ChIJkW_VVFirQjQRAS--i7s7Ikg",
+   "maps": "https://maps.google.com/?cid=5197782596628393729"
+  }
+ },
+ {
+  "key": "taiwan|魚中魚||",
+  "query": "魚中魚",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "魚中魚貓狗水族大賣場-文化店",
+   "address": "220新北市板橋區莒光里文化路二段28號",
+   "cid": "287918141502039487",
+   "place_id": "ChIJe85fzT-oQjQRv6WeNAbk_gM",
+   "maps": "https://maps.google.com/?cid=287918141502039487"
+  }
+ },
+ {
+  "key": "taiwan|愛爾蘭瘋薯||市政府",
+  "query": "愛爾蘭瘋薯 市政府",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "愛爾蘭瘋薯 信義威秀店",
+   "address": "110臺北市信義區松壽路18號",
+   "cid": "12166309666456496596",
+   "place_id": "ChIJrzpC67arQjQR1GmKiC5q16g",
+   "maps": "https://maps.google.com/?cid=12166309666456496596"
+  }
+ },
+ {
+  "key": "taiwan|新村站著吃烤肉||市政府",
+  "query": "新村站著吃烤肉 市政府",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "新村站著吃烤肉 台北市府店",
+   "address": "110臺北市信義區忠孝東路五段159號",
+   "cid": "5158200060664874268",
+   "place_id": "ChIJIWk2Q_qrQjQRHAVUOKCblUc",
+   "maps": "https://maps.google.com/?cid=5158200060664874268"
+  }
+ },
+ {
+  "key": "taiwan|焦糖楓||市政府",
+  "query": "焦糖楓 市政府",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "焦糖楓 永吉直營店",
+   "address": "110臺北市信義區敦厚里永吉路30巷120號",
+   "cid": "1066084599101770740",
+   "place_id": "ChIJO_0g9LyrQjQR9Mv5ZUt-yw4",
+   "maps": "https://maps.google.com/?cid=1066084599101770740"
+  }
+ },
+ {
+  "key": "taiwan|雞湯榮||市政府",
+  "query": "鸡汤荣 市政府",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "雞湯榮麵食館",
+   "address": "104臺北市中山區聚盛里錦州街14號",
+   "cid": "14779126292044256209",
+   "place_id": "ChIJzUmjNN-pQjQR0RPvNw8BGs0",
+   "maps": "https://maps.google.com/?cid=14779126292044256209"
+  }
+ },
+ {
   "key": "taiwan|好小子|大墩路|台中火車站附近",
   "query": "好小子 大墩路 台中火車站附近 大墩路",
   "reasons": [
@@ -2231,6 +2409,38 @@
    "cid": "7297953929398799448",
    "place_id": "ChIJXWO6xY6rQjQRWEz7vG6KR2U",
    "maps": "https://maps.google.com/?cid=7297953929398799448"
+  }
+ },
+ {
+  "key": "taiwan|美墨||",
+  "query": "美墨",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": null,
+   "address": null,
+   "cid": null,
+   "place_id": null,
+   "maps": null
+  }
+ },
+ {
+  "key": "taiwan|芝香||市政府捷運站",
+  "query": "芝香 市政府捷運站 信義區",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "芝香雞肉飯 涼麵",
+   "address": "110台北市信義區興雅里忠孝東路五段143號1樓",
+   "cid": "3357481888888724581",
+   "place_id": "ChIJf8IogburQjQRZRwFP_0rmC4",
+   "maps": "https://maps.google.com/?cid=3357481888888724581"
   }
  }
 ]

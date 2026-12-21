@@ -1648,6 +1648,50 @@
   "branches": []
  },
  {
+  "brand": "大苑子",
+  "names_in_threads": {
+   "大苑子": 8
+  },
+  "stance": {
+   "other_user:mention": 3,
+   "author:recommend": 3,
+   "other_user:recommend": 1,
+   "other_user:question": 1
+  },
+  "experience": "visited",
+  "author_recommends": true,
+  "items": [
+   "莓好时光"
+  ],
+  "dishes": [
+   {
+    "name": "莓好时光",
+    "opinion": "recommend",
+    "n": 1
+   }
+  ],
+  "comment": "个人最爱，大苑子，要点半糖",
+  "saved_branch_cids": [
+   "1020636055160489226",
+   "9817088271776638414"
+  ],
+  "first_seen": "2026-11-11T14:56:11Z",
+  "last_seen": "2026-12-21T06:19:15Z",
+  "mentions": 8,
+  "sources": [
+   "https://www.threads.com/@lauratseng01/post/DhLcbaCk-tU",
+   "https://www.threads.com/@lauratseng01/post/DhM0YATH1uZ",
+   "https://www.threads.com/@lcnn.1998/post/Dg6BFB_EfVm",
+   "https://www.threads.com/@rengar5160/post/DfmvvL5o0n6",
+   "https://www.threads.com/@yu_uy229/post/Dg46JPWk53h",
+   "https://www.threads.com/@zeke_6973/post/Dg436C-oI3r",
+   "https://www.threads.com/@zeke_6973/post/DhE64X8kXwE",
+   "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "大茗",
   "names_in_threads": {
    "大茗": 7
@@ -1721,48 +1765,6 @@
    "https://www.threads.com/@latitude0824/post/Df9e35RkpuZ",
    "https://www.threads.com/@yulisleeping/post/Df9TZsWErqa",
    "https://www.threads.com/@zeke_6973/post/Df9S2pRIGDU"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
-  "brand": "大苑子",
-  "names_in_threads": {
-   "大苑子": 7
-  },
-  "stance": {
-   "other_user:mention": 3,
-   "author:recommend": 3,
-   "other_user:question": 1
-  },
-  "experience": "visited",
-  "author_recommends": true,
-  "items": [
-   "莓好时光"
-  ],
-  "dishes": [
-   {
-    "name": "莓好时光",
-    "opinion": "recommend",
-    "n": 1
-   }
-  ],
-  "comment": "个人最爱，大苑子，要点半糖",
-  "saved_branch_cids": [
-   "1020636055160489226",
-   "9817088271776638414"
-  ],
-  "first_seen": "2026-11-11T14:56:11Z",
-  "last_seen": "2026-12-21T06:19:15Z",
-  "mentions": 7,
-  "sources": [
-   "https://www.threads.com/@lauratseng01/post/DhM0YATH1uZ",
-   "https://www.threads.com/@lcnn.1998/post/Dg6BFB_EfVm",
-   "https://www.threads.com/@rengar5160/post/DfmvvL5o0n6",
-   "https://www.threads.com/@yu_uy229/post/Dg46JPWk53h",
-   "https://www.threads.com/@zeke_6973/post/Dg436C-oI3r",
-   "https://www.threads.com/@zeke_6973/post/DhE64X8kXwE",
-   "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs"
   ],
   "branch_count": null,
   "branches": []
@@ -5907,28 +5909,6 @@
   "branches": []
  },
  {
-  "brand": "劉家肉粽",
-  "names_in_threads": {
-   "劉家肉粽": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-10T10:07:32Z",
-  "last_seen": "2026-11-10T10:07:32Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@koujishinjyo/post/Dfjp6GQk4ct"
-  ],
-  "branch_count": 14,
-  "branches": []
- },
- {
   "brand": "鶴茶樓",
   "names_in_threads": {
    "鶴茶樓": 1
@@ -9684,6 +9664,74 @@
   ]
  },
  {
+  "brand": "藍象廷",
+  "names_in_threads": {
+   "藍象廷": 1
+  },
+  "stance": {
+   "other_user:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-21T03:29:21Z",
+  "last_seen": "2026-12-21T03:29:21Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@syuan_1____19/post/DhMg7smBzUE"
+  ],
+  "branch_count": 5,
+  "branches": [
+   {
+    "id": "10086072771960291762",
+    "cid": "10086072771960291762",
+    "name": "藍象廷泰式火鍋 台北站前店",
+    "address": "100臺北市中正區黎明里忠孝西路一段66號地下一樓",
+    "lat": 25.0459441,
+    "lng": 121.5153112,
+    "maps_url": "https://maps.google.com/?cid=10086072771960291762&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "1690045270329871636",
+    "cid": "1690045270329871636",
+    "name": "藍象廷泰式火鍋 行天宮店",
+    "address": "104臺北市中山區松江里松江路275號",
+    "lat": 25.0599848,
+    "lng": 121.53344870000001,
+    "maps_url": "https://maps.google.com/?cid=1690045270329871636&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "4242256941993235942",
+    "cid": "4242256941993235942",
+    "name": "藍象廷林口三井店",
+    "address": "244新北市林口區南勢里文化二路一段123號3樓",
+    "lat": 25.068737499999997,
+    "lng": 121.36479119999998,
+    "maps_url": "https://maps.google.com/?cid=4242256941993235942&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "16857041318850148980",
+    "cid": "16857041318850148980",
+    "name": "藍象廷泰式火鍋 台中中友店",
+    "address": "404臺中市北區錦平里三民路三段161號c 棟 b3",
+    "lat": 24.152100599999997,
+    "lng": 120.6849397,
+    "maps_url": "https://maps.google.com/?cid=16857041318850148980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "7058360676035412074",
+    "cid": "7058360676035412074",
+    "name": "藍象廷泰式火鍋 新竹巨城店",
+    "address": "300新竹市東區復中里中央路229號8樓",
+    "lat": 24.809486099999997,
+    "lng": 120.974721,
+    "maps_url": "https://maps.google.com/?cid=7058360676035412074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
   "brand": "UG",
   "names_in_threads": {
    "UG": 1
@@ -9701,6 +9749,28 @@
   "mentions": 1,
   "sources": [
    "https://www.threads.com/@pmp3132001/post/DhNaZEImlQl"
+  ],
+  "branch_count": 20,
+  "branches": []
+ },
+ {
+  "brand": "桂冠",
+  "names_in_threads": {
+   "桂冠": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-21T14:31:59Z",
+  "last_seen": "2026-12-21T14:31:59Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@calistagram_1/post/DhNsw7Zn2nm"
   ],
   "branch_count": 20,
   "branches": []
