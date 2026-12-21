@@ -6,7 +6,7 @@
    "medium_score",
    "not_food_type"
   ],
-  "mentions": 8,
+  "mentions": 9,
   "by_author": true,
   "candidate": {
    "name": "一沐日 中山南西店",
@@ -275,22 +275,6 @@
   }
  },
  {
-  "key": "taiwan|加分||景美",
-  "query": "加分 景美 大坪林",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "加分昆布鍋物-食べ放題-新生店",
-   "address": "10491臺北市中山區正守里新生北路一段90號",
-   "cid": "8192632189460164793",
-   "place_id": "ChIJBbsvhLypQjQRuTA05JETsnE",
-   "maps": "https://maps.google.com/?cid=8192632189460164793"
-  }
- },
- {
   "key": "taiwan|好小子隔壁||台中火車站附近",
   "query": "好小子隔壁 台中火車站附近 大墩路",
   "reasons": [
@@ -420,6 +404,22 @@
   }
  },
  {
+  "key": "taiwan|義美專賣店||學校旁邊",
+  "query": "義美专卖店 学校旁边",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "義美食品 台中美村南門市",
+   "address": "402臺中市南區永興里美村南路193號",
+   "cid": "5737918180573213363",
+   "place_id": "ChIJnaGFfPg8aTQRs3JSNy8uoU8",
+   "maps": "https://maps.google.com/?cid=5737918180573213363"
+  }
+ },
+ {
   "key": "taiwan|oolongteaproject||信義區",
   "query": "OOLONG TEA PROJECT 信義區",
   "reasons": [
@@ -433,6 +433,22 @@
    "cid": "2525413527696725708",
    "place_id": "ChIJ1anoFwCrQjQRzFZUJTkSDCM",
    "maps": "https://maps.google.com/?cid=2525413527696725708"
+  }
+ },
+ {
+  "key": "taiwan|雞道樂||",
+  "query": "雞道樂",
+  "reasons": [
+   "photo_only"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "鷄道樂",
+   "address": "251新北市淡水區草東里公明街55-2號",
+   "cid": "4233751521367612116",
+   "place_id": "ChIJucLSih-lQjQR1NpiypNOwTo",
+   "maps": "https://maps.google.com/?cid=4233751521367612116"
   }
  },
  {
@@ -497,54 +513,6 @@
    "cid": "6422490018342205615",
    "place_id": "ChIJIc1eMZmpQjQRr3jH1KREIVk",
    "maps": "https://maps.google.com/?cid=6422490018342205615"
-  }
- },
- {
-  "key": "taiwan|三媽臭臭鍋||景美",
-  "query": "三妈臭臭锅 景美 大坪林",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "三媽臭臭鍋 民權店",
-   "address": "231新北市新店區復興里民權路42巷6弄1號",
-   "cid": "3498698915627443070",
-   "place_id": "ChIJ6zsHJPkBaDQRfqMEeiDgjTA",
-   "maps": "https://maps.google.com/?cid=3498698915627443070"
-  }
- },
- {
-  "key": "taiwan|莊家班麻油雞||七張捷運站",
-  "query": "莊家班麻油雞 七張捷運站",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "莊家班麻油雞-新店北新店",
-   "address": "231新北市新店區忠誠里北新路二段125號",
-   "cid": "14452949498672632711",
-   "place_id": "ChIJExzciLcBaDQRh9MKef4wk8g",
-   "maps": "https://maps.google.com/?cid=14452949498672632711"
-  }
- },
- {
-  "key": "taiwan|景美湯媽||景美",
-  "query": "景美湯媽 景美",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "湯媽精緻小火鍋",
-   "address": "116臺北市文山區景東里景興路155號",
-   "cid": "17050764044093336236",
-   "place_id": "ChIJ9_LGnAaqQjQRrKovLY97oOw",
-   "maps": "https://maps.google.com/?cid=17050764044093336236"
   }
  },
  {
@@ -676,40 +644,40 @@
   }
  },
  {
-  "key": "taiwan|鼎泰豐||羅東",
-  "query": "鼎泰豐 羅東",
+  "key": "taiwan|鼎泰豐||礁溪",
+  "query": "鼎泰豐 礁溪 羅東",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "鼎泰豐 新生店",
-   "address": "100臺北市中正區三愛里信義路二段277號",
-   "cid": "6292126131638321145",
-   "place_id": "ChIJA-U6X-epQjQR-T9BLmEfUlc",
-   "maps": "https://maps.google.com/?cid=6292126131638321145"
+   "name": "鼎泰豐 信義店",
+   "address": "106臺北市大安區福住里信義路二段194號",
+   "cid": "10663098530229991004",
+   "place_id": "ChIJbTKSE4KpQjQRXDZZI57v-pM",
+   "maps": "https://maps.google.com/?cid=10663098530229991004"
   }
  },
  {
-  "key": "taiwan|小上海||羅東",
-  "query": "小上海 羅東 羅夜",
+  "key": "taiwan|羅夜窩嚐||羅東",
+  "query": "羅夜窩嚐 羅東",
   "reasons": [
-   "area_mismatch"
+   "weak_name"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "小上海香酥雞-龍潭店",
-   "address": "325桃園市龍潭區龍潭里東龍路234號",
-   "cid": "11924992777751307038",
-   "place_id": "ChIJryugJX49aDQRHiP3AsAVfqU",
-   "maps": "https://maps.google.com/?cid=11924992777751307038"
+   "name": "窩嚐雞蛋糕",
+   "address": "265宜蘭縣羅東鎮民權路1098攤號",
+   "cid": "6800810963905495767",
+   "place_id": "ChIJHZUfCDDnZzQR10IrGIpVYV4",
+   "maps": "https://maps.google.com/?cid=6800810963905495767"
   }
  },
  {
   "key": "taiwan|船來冰店||羅東",
-  "query": "船來冰店 羅東 羅夜",
+  "query": "船來冰店 羅東",
   "reasons": [
    "weak_name"
   ],
@@ -721,54 +689,6 @@
    "cid": "12298630165354125018",
    "place_id": "ChIJHSHScn7mZzQR2hbWdfmCrao",
    "maps": "https://maps.google.com/?cid=12298630165354125018"
-  }
- },
- {
-  "key": "taiwan|生火餛飩麵店||礁溪",
-  "query": "生火餛飩麵店 礁溪 羅東",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "老麵店",
-   "address": "103臺北市大同區鄰江里迪化街二段215-8號",
-   "cid": "16436120855669670878",
-   "place_id": "cid:16436120855669670878",
-   "maps": "https://maps.google.com/?cid=16436120855669670878"
-  }
- },
- {
-  "key": "taiwan|阿皃傳承美食||礁溪",
-  "query": "阿皃傳承美食 礁溪 羅東",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "阿皃傳承美食",
-   "address": "260宜蘭縣宜蘭市南門里文昌路13號",
-   "cid": "10394557267046990232",
-   "place_id": "ChIJ-_jNFcXkZzQRmIHK-8LiQJA",
-   "maps": "https://maps.google.com/?cid=10394557267046990232"
-  }
- },
- {
-  "key": "taiwan|正雄小吃部||礁溪",
-  "query": "正雄小吃部 礁溪 羅東",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "正雄小吃部",
-   "address": "260宜蘭縣宜蘭市南門里文昌路5號",
-   "cid": "4300528993665938642",
-   "place_id": "ChIJoURrPsXkZzQR0vS5pVWMrjs",
-   "maps": "https://maps.google.com/?cid=4300528993665938642"
   }
  },
  {
@@ -1943,6 +1863,22 @@
   }
  },
  {
+  "key": "taiwan|台灣麥當勞||",
+  "query": "台灣麥當勞",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "麥當勞-台北濟南餐廳",
+   "address": "100臺北市中正區幸市里濟南路二段66號1樓",
+   "cid": "1279141434158481585",
+   "place_id": "ChIJ-Y7icHOpQjQRsQCAcFtswBE",
+   "maps": "https://maps.google.com/?cid=1279141434158481585"
+  }
+ },
+ {
   "key": "taiwan|木瓜牛乳||三重",
   "query": "木瓜牛乳 三重",
   "reasons": [
@@ -1957,6 +1893,23 @@
    "cid": "3707319209116102881",
    "place_id": "ChIJn309dEWpQjQR4fBYsC0LczM",
    "maps": "https://maps.google.com/?cid=3707319209116102881"
+  }
+ },
+ {
+  "key": "taiwan|夾子園||",
+  "query": "夾子園",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "夾子園 X 彈珠園 萬華旗艦店",
+   "address": "108臺北市萬華區富福里艋舺大道101號",
+   "cid": "888225102901405297",
+   "place_id": "ChIJleeiUn6pQjQRceYFawacUww",
+   "maps": "https://maps.google.com/?cid=888225102901405297"
   }
  },
  {
@@ -2073,35 +2026,35 @@
   }
  },
  {
-  "key": "taiwan|三媽||景美",
-  "query": "三媽 景美 大坪林",
+  "key": "taiwan|莊家班麻油雞||七張捷運站",
+  "query": "莊家班麻油雞 七張捷運站",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "三媽臭臭鍋 民權店",
-   "address": "231新北市新店區復興里民權路42巷6弄1號",
-   "cid": "3498698915627443070",
-   "place_id": "ChIJ6zsHJPkBaDQRfqMEeiDgjTA",
-   "maps": "https://maps.google.com/?cid=3498698915627443070"
+   "name": "莊家班麻油雞-新店北新店",
+   "address": "231新北市新店區忠誠里北新路二段125號",
+   "cid": "14452949498672632711",
+   "place_id": "ChIJExzciLcBaDQRh9MKef4wk8g",
+   "maps": "https://maps.google.com/?cid=14452949498672632711"
   }
  },
  {
-  "key": "taiwan|錢都||景美",
-  "query": "錢都 景美 大坪林",
+  "key": "taiwan|景美湯媽||景美",
+  "query": "景美湯媽 景美",
   "reasons": [
-   "medium_score"
+   "weak_name"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "錢都日式涮涮鍋 新店民權店",
-   "address": "231新北市新店區復興里民權路38號",
-   "cid": "10912915634690899141",
-   "place_id": "ChIJ3TwLHvgBaDQRxbyOXfN2cpc",
-   "maps": "https://maps.google.com/?cid=10912915634690899141"
+   "name": "湯媽精緻小火鍋",
+   "address": "116臺北市文山區景東里景興路155號",
+   "cid": "17050764044093336236",
+   "place_id": "ChIJ9_LGnAaqQjQRrKovLY97oOw",
+   "maps": "https://maps.google.com/?cid=17050764044093336236"
   }
  },
  {
@@ -2278,38 +2231,6 @@
    "cid": "7297953929398799448",
    "place_id": "ChIJXWO6xY6rQjQRWEz7vG6KR2U",
    "maps": "https://maps.google.com/?cid=7297953929398799448"
-  }
- },
- {
-  "key": "taiwan|大麒麟涮涮鍋||",
-  "query": "大麒麟涮涮鍋",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "大麒麟涮涮鍋",
-   "address": "10491臺北市中山區中原里長春路110號",
-   "cid": "9872317735202257987",
-   "place_id": "ChIJ9UyJn2epQjQRQ_yEpKyEAYk",
-   "maps": "https://maps.google.com/?cid=9872317735202257987"
-  }
- },
- {
-  "key": "taiwan|加分義式白醬鍋||",
-  "query": "加分義式白醬鍋",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "加分昆布鍋物-食べ放題-新生店",
-   "address": "10491臺北市中山區正守里新生北路一段90號",
-   "cid": "8192632189460164793",
-   "place_id": "ChIJBbsvhLypQjQRuTA05JETsnE",
-   "maps": "https://maps.google.com/?cid=8192632189460164793"
   }
  }
 ]
