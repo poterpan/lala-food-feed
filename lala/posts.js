@@ -7,6 +7,23 @@ window.LALA_POSTS = {
    "text": "下港吔羊肉專賣店。羊肉串非常非常小份，就一口的量，别点羊肉串"
   }
  ],
+ "10636327050471126616": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhA0QoGoISm",
+   "date": "2026-12-16",
+   "text": "青山"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhDNcxgoFgi",
+   "date": "2026-12-17",
+   "text": "苹果玉露青，我觉得一般般。推一个青山的春青菊花无糖"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs",
+   "date": "2026-12-21",
+   "text": "更新：\n青山 — 菊花/春青菊花/菊花冬露\n乌弄 — 蔗是冬露\n天仁 — 醇蜜四季乌龙\n（均为最低甜度，不加配料）\n大苑子 — 莓好时光（半糖）\n小七/全家 — 每朝健康红茶、午后红茶、韩国玉米须茶、茅根涼茶\n以及没有具体店家的苹果牛奶、木瓜牛奶"
+  }
+ ],
  "9042420724587109494": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgPtwC2IJ3x",
@@ -1966,13 +1983,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DfwtDd5oHD3",
    "date": "2026-11-15",
    "text": "这家 https://maps.app.goo.gl/1uMgPjufGVxU5fFy6?g_st=ic"
-  }
- ],
- "3817323599474295370": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dfw6jF2oFXe",
-   "date": "2026-11-15",
-   "text": "今天晚上在板桥车站吃的这个豆花还不错\n花生是那种花生糖酥和豆花好配哦"
   }
  ],
  "4197356680263944533": [

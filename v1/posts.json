@@ -135,13 +135,19 @@
   "thread_url": null,
   "reply_to": null,
   "venue_ids": [
+   "10636327050471126616",
    "7461393670493520752",
    "9042420724587109494"
   ],
   "about_venue_ids": [
+   "10636327050471126616",
    "9042420724587109494"
   ],
   "venues": [
+   {
+    "id": "10636327050471126616",
+    "relation": "about"
+   },
    {
     "id": "7461393670493520752",
     "relation": "thread"
@@ -932,6 +938,28 @@
   ]
  },
  {
+  "url": "https://www.threads.com/@zeke_6973/post/DhDNcxgoFgi",
+  "type": "reply",
+  "date": "2026-12-17",
+  "text": "苹果玉露青，我觉得一般般。推一个青山的春青菊花无糖",
+  "thread_url": "https://www.threads.com/@zeke_6973/post/DhDL1n8oNcf",
+  "reply_to": {
+   "handle": "iiqqteo",
+   "text": "阿熊 請問大茗喝什麼好喝的",
+   "url": "https://www.threads.com/@iiqqteo/post/DhDM2c8mCE1"
+  },
+  "venue_ids": [
+   "10636327050471126616"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "10636327050471126616",
+    "relation": "mention"
+   }
+  ]
+ },
+ {
   "url": "https://www.threads.com/@zeke_6973/post/DhDL1n8oNcf",
   "type": "post",
   "date": "2026-12-17",
@@ -1381,6 +1409,28 @@
   "venues": [
    {
     "id": "11366981156611272927",
+    "relation": "mention"
+   }
+  ]
+ },
+ {
+  "url": "https://www.threads.com/@zeke_6973/post/DhA0QoGoISm",
+  "type": "reply",
+  "date": "2026-12-16",
+  "text": "青山",
+  "thread_url": "https://www.threads.com/@zeke_6973/post/DhAvlaYIElH",
+  "reply_to": {
+   "handle": "juju_juliabox",
+   "text": "有人知道菊花茶哪家嗎",
+   "url": "https://www.threads.com/@juju_juliabox/post/DhAz0cvEZWY"
+  },
+  "venue_ids": [
+   "10636327050471126616"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "10636327050471126616",
     "relation": "mention"
    }
   ]
@@ -1966,10 +2016,15 @@
    "url": "https://www.threads.com/@wangcycy/post/DgzBF8DFuN9"
   },
   "venue_ids": [
+   "10636327050471126616",
    "1236933829147710694"
   ],
   "about_venue_ids": [],
   "venues": [
+   {
+    "id": "10636327050471126616",
+    "relation": "thread"
+   },
    {
     "id": "1236933829147710694",
     "relation": "thread"
@@ -3818,12 +3873,17 @@
   "reply_to": null,
   "venue_ids": [
    "12897512321784146719",
+   "14596500087267352389",
    "6470290088348870816"
   ],
   "about_venue_ids": [],
   "venues": [
    {
     "id": "12897512321784146719",
+    "relation": "thread"
+   },
+   {
+    "id": "14596500087267352389",
     "relation": "thread"
    },
    {
@@ -11041,12 +11101,9 @@
    "17334489540996209898",
    "2012842663185658568",
    "207776848065512137",
-   "3817323599474295370",
    "7754962606621351201"
   ],
-  "about_venue_ids": [
-   "3817323599474295370"
-  ],
+  "about_venue_ids": [],
   "venues": [
    {
     "id": "14306023320467912323",
@@ -11063,10 +11120,6 @@
    {
     "id": "207776848065512137",
     "relation": "thread"
-   },
-   {
-    "id": "3817323599474295370",
-    "relation": "about"
    },
    {
     "id": "7754962606621351201",

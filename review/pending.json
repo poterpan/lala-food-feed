@@ -355,22 +355,6 @@
   }
  },
  {
-  "key": "taiwan|青山||北科大",
-  "query": "青山 北科大",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "青山-青茶專業製作 光華三創店",
-   "address": "100410臺北市中正區梅花里八德路一段82巷9弄18號",
-   "cid": "243122113882972309",
-   "place_id": "ChIJwWkSbFOpQjQRlWAJQ0a-XwM",
-   "maps": "https://maps.google.com/?cid=243122113882972309"
-  }
- },
- {
   "key": "taiwan|冰果專家||",
   "query": "冰果专家",
   "reasons": [
@@ -450,6 +434,22 @@
    "cid": "6104936013292066530",
    "place_id": "ChIJ4zMq--urQjQR4lbDcPUWuVQ",
    "maps": "https://maps.google.com/?cid=6104936013292066530"
+  }
+ },
+ {
+  "key": "taiwan|勺海八豆花||板橋車站",
+  "query": "勺海八豆花 板橋車站",
+  "reasons": [
+   "decision_target_changed"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "板橋極品豆花",
+   "address": "220新北市板橋區陽明里四維路99號",
+   "cid": "16527061628517319305",
+   "place_id": "ChIJi8KrShSoQjQRiYLDrPzqW-U",
+   "maps": "https://maps.google.com/?cid=16527061628517319305"
   }
  },
  {
@@ -2409,22 +2409,6 @@
    "cid": "7297953929398799448",
    "place_id": "ChIJXWO6xY6rQjQRWEz7vG6KR2U",
    "maps": "https://maps.google.com/?cid=7297953929398799448"
-  }
- },
- {
-  "key": "taiwan|美墨||",
-  "query": "美墨",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": null,
-   "address": null,
-   "cid": null,
-   "place_id": null,
-   "maps": null
   }
  },
  {

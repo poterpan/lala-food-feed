@@ -139,14 +139,19 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "台式牛排",
+    "生菜沙拉",
     "生菜",
     "起司牛排",
-    "台式牛排",
     "飲料機",
-    "冰品",
-    "生菜沙拉"
+    "冰品"
    ],
    "dishes": [
+    {
+     "name": "台式牛排",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "生菜",
      "opinion": "recommend",
@@ -158,22 +163,17 @@
      "n": 1
     },
     {
-     "name": "台式牛排",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
      "name": "冰品",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "飲料機",
+     "name": "生菜沙拉",
      "opinion": "mention",
      "n": 1
     },
     {
-     "name": "生菜沙拉",
+     "name": "飲料機",
      "opinion": "mention",
      "n": 1
     }
@@ -764,8 +764,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "綠豆沙餅",
     "鳳梨酥",
+    "綠豆沙餅",
     "綠豆碰"
    ],
    "dishes": [
@@ -997,6 +997,83 @@
    "https://www.threads.com/@awang00500/post/DfhubPHkzGv",
    "https://www.threads.com/@chrisishao/post/Dfg07y5n3KP",
    "https://www.threads.com/@yulunc.c/post/Dfgsl9Zkt14"
+  ]
+ },
+ {
+  "id": "14596500087267352389",
+  "cid": "14596500087267352389",
+  "place_id": "ChIJXR0PBwCrQjQRRV-HaX4vkco",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14596500087267352389",
+  "name": "德州美墨炸雞 DREAM PLAZA店",
+  "address": "臺北市信義區興雅里松高路11號B2-103之一",
+  "city": "台北市",
+  "lat": 25.039782,
+  "lng": 121.565453,
+  "category": "異國料理",
+  "brand": null,
+  "community": {
+   "recommendations": 3,
+   "recommenders": 3,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [
+    "炸雞胗",
+    "雞柳",
+    "炸墨西哥辣椒起司",
+    "肉醬起司薯條",
+    "炸雞"
+   ],
+   "dishes": [
+    {
+     "name": "炸雞胗",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "炸墨西哥辣椒起司",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "肉醬起司薯條",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "炸雞",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "雞柳",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1797830522,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@_viiiiivian_/post/DhNxyO0EeiE",
+   "https://www.threads.com/@ruuu_lee/post/Dgj1WdokwzP",
+   "https://www.threads.com/@xiaoren6521/post/DhNwwa7GPy3",
+   "https://www.threads.com/@zeke_6973/post/DhNvpoRoBbP",
+   "https://www.threads.com/@zs_0423/post/DhMLiL8CI8Q"
   ]
  },
  {
@@ -1233,17 +1310,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "紅糟肉圓",
-    "蚵仔煎"
+    "蚵仔煎",
+    "紅糟肉圓"
    ],
    "dishes": [
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -1321,8 +1398,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "麵線羹",
-    "臭豆腐"
+    "臭豆腐",
+    "麵線羹"
    ],
    "dishes": [
     {
@@ -1671,17 +1748,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "呱呱包",
-    "台式炸雞"
+    "台式炸雞",
+    "呱呱包"
    ],
    "dishes": [
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     }
@@ -1722,13 +1799,18 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "不規則小湯圓",
     "花生",
     "芋頭",
     "醃鳳梨",
-    "脆圓",
-    "不規則小湯圓"
+    "脆圓"
    ],
    "dishes": [
+    {
+     "name": "不規則小湯圓",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "花生",
      "opinion": "recommend",
@@ -1746,11 +1828,6 @@
     },
     {
      "name": "脆圓",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "不規則小湯圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -1878,10 +1955,10 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "蝦仁羹",
-    "豬腳肉",
     "滷肉飯",
-    "蹄髈肉"
+    "蹄髈肉",
+    "蝦仁羹",
+    "豬腳肉"
    ],
    "dishes": [
     {
@@ -2326,16 +2403,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "pizza",
     "辣楓糖培根",
-    "魯本辣牛"
+    "魯本辣牛",
+    "pizza"
    ],
    "dishes": [
-    {
-     "name": "pizza",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -2343,6 +2415,11 @@
     },
     {
      "name": "魯本辣牛",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
@@ -2444,17 +2521,12 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "雞白湯",
     "雞白湯拉麵",
     "燒肉飯",
-    "布丁"
+    "布丁",
+    "雞白湯"
    ],
    "dishes": [
-    {
-     "name": "雞白湯",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "燒肉飯",
      "opinion": "recommend",
@@ -2462,6 +2534,11 @@
     },
     {
      "name": "布丁",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "雞白湯",
      "opinion": "recommend",
      "n": 1
     },
@@ -3308,69 +3385,6 @@
   ]
  },
  {
-  "id": "14596500087267352389",
-  "cid": "14596500087267352389",
-  "place_id": "ChIJXR0PBwCrQjQRRV-HaX4vkco",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=14596500087267352389",
-  "name": "德州美墨炸雞 DREAM PLAZA店",
-  "address": "臺北市信義區興雅里松高路11號B2-103之一",
-  "city": "台北市",
-  "lat": 25.039782,
-  "lng": 121.565453,
-  "category": "異國料理",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 2,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "雞柳",
-    "炸墨西哥辣椒起司",
-    "肉醬起司薯條",
-    "炸雞胗"
-   ],
-   "dishes": [
-    {
-     "name": "炸墨西哥辣椒起司",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "肉醬起司薯條",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "炸雞胗",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "雞柳",
-     "opinion": "mention",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@_viiiiivian_/post/DhNxyO0EeiE",
-   "https://www.threads.com/@xiaoren6521/post/DhNwwa7GPy3",
-   "https://www.threads.com/@zs_0423/post/DhMLiL8CI8Q"
-  ]
- },
- {
   "id": "17698183587083585090",
   "cid": "17698183587083585090",
   "place_id": "ChIJceYgr72rQjQRQgbEFTSUnPU",
@@ -3426,17 +3440,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "仙草",
-    "冷的小湯圓"
+    "冷的小湯圓",
+    "仙草"
    ],
    "dishes": [
     {
-     "name": "仙草",
+     "name": "冷的小湯圓",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "冷的小湯圓",
+     "name": "仙草",
      "opinion": "recommend",
      "n": 1
     }
@@ -4424,11 +4438,16 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
+    "起酥堡臭豆腐",
     "脆皮臭豆腐",
-    "起酥堡",
-    "起酥堡臭豆腐"
+    "起酥堡"
    ],
    "dishes": [
+    {
+     "name": "起酥堡臭豆腐",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "脆皮臭豆腐",
      "opinion": "recommend",
@@ -4436,11 +4455,6 @@
     },
     {
      "name": "起酥堡",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "起酥堡臭豆腐",
      "opinion": "recommend",
      "n": 1
     }
@@ -24800,10 +24814,16 @@
    "visited": false,
    "recommends": null,
    "planned": false,
-   "saved": false,
-   "saved_at": null,
+   "saved": true,
+   "saved_at": 1797859228,
    "saved_note": null,
-   "lists": []
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
   },
   "sources": [
    "https://www.threads.com/@me.todayyy_/post/DhNtUBwk8jl",
