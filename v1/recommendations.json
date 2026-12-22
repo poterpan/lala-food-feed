@@ -141,10 +141,10 @@
    "items": [
     "生菜",
     "起司牛排",
-    "台式牛排",
     "飲料機",
     "冰品",
-    "生菜沙拉"
+    "生菜沙拉",
+    "台式牛排"
    ],
    "dishes": [
     {
@@ -158,12 +158,12 @@
      "n": 1
     },
     {
-     "name": "台式牛排",
+     "name": "冰品",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "冰品",
+     "name": "台式牛排",
      "opinion": "recommend",
      "n": 1
     },
@@ -326,17 +326,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "鬼馬油條",
-    "油条虾"
+    "油条虾",
+    "鬼馬油條"
    ],
    "dishes": [
     {
-     "name": "鬼馬油條",
+     "name": "油条虾",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "油条虾",
+     "name": "鬼馬油條",
      "opinion": "recommend",
      "n": 1
     }
@@ -822,9 +822,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "綠豆沙餅",
+    "綠豆碰",
     "鳳梨酥",
-    "綠豆碰"
+    "綠豆沙餅"
    ],
    "dishes": [
     {
@@ -879,8 +879,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "頭頓煎蝦餅",
-    "煎蝦餅"
+    "煎蝦餅",
+    "頭頓煎蝦餅"
    ],
    "dishes": [
     {
@@ -1233,8 +1233,8 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
-    "芋泥的",
-    "奶凍捲"
+    "奶凍捲",
+    "芋泥的"
    ],
    "dishes": [
     {
@@ -1940,9 +1940,9 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "客家自製湯圓",
     "蜜芋頭",
-    "燒麻糬",
-    "客家自製湯圓"
+    "燒麻糬"
    ],
    "dishes": [
     {
@@ -2382,16 +2382,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "pizza",
     "辣楓糖培根",
-    "魯本辣牛"
+    "魯本辣牛",
+    "pizza"
    ],
    "dishes": [
-    {
-     "name": "pizza",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -2399,6 +2394,11 @@
     },
     {
      "name": "魯本辣牛",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
@@ -2889,15 +2889,20 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "鴛鴦",
     "義式白醬鍋",
     "仙草凍",
-    "芋泥",
-    "鴛鴦"
+    "芋泥"
    ],
    "dishes": [
     {
      "name": "義式白醬鍋",
      "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "鴛鴦",
+     "opinion": "mention",
      "n": 1
     },
     {
@@ -2907,11 +2912,6 @@
     },
     {
      "name": "芋泥",
-     "opinion": "mention",
-     "n": 1
-    },
-    {
-     "name": "鴛鴦",
      "opinion": "mention",
      "n": 1
     }
@@ -3427,17 +3427,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "冷的小湯圓",
-    "仙草"
+    "仙草",
+    "冷的小湯圓"
    ],
    "dishes": [
     {
-     "name": "冷的小湯圓",
+     "name": "仙草",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "仙草",
+     "name": "冷的小湯圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -4461,11 +4461,16 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
+    "起酥堡臭豆腐",
     "脆皮臭豆腐",
-    "起酥堡",
-    "起酥堡臭豆腐"
+    "起酥堡"
    ],
    "dishes": [
+    {
+     "name": "起酥堡臭豆腐",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "脆皮臭豆腐",
      "opinion": "recommend",
@@ -4473,11 +4478,6 @@
     },
     {
      "name": "起酥堡",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "起酥堡臭豆腐",
      "opinion": "recommend",
      "n": 1
     }
@@ -4888,12 +4888,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "煎餃",
     "鍋貼",
     "白干絲",
-    "牛肉蛋花湯",
-    "煎餃"
+    "牛肉蛋花湯"
    ],
    "dishes": [
+    {
+     "name": "煎餃",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "鍋貼",
      "opinion": "recommend",
@@ -4906,11 +4911,6 @@
     },
     {
      "name": "牛肉蛋花湯",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "煎餃",
      "opinion": "recommend",
      "n": 1
     }
@@ -6010,7 +6010,7 @@
  {
   "id": "8695316315518563940",
   "cid": "8695316315518563940",
-  "place_id": null,
+  "place_id": "ChIJKcACMgCpQjQRZHYkhB74q3g",
   "amap_id": null,
   "maps_url": "https://maps.google.com/?cid=8695316315518563940",
   "name": "穗月 手工脆皮蛋餅｜寵物友善｜咖啡",
@@ -6018,7 +6018,7 @@
   "city": "台北市",
   "lat": 25.058204,
   "lng": 121.53179,
-  "category": "其他美食",
+  "category": "早午餐・漢堡・麵包",
   "brand": null,
   "community": {
    "recommendations": 1,
@@ -10543,41 +10543,6 @@
   },
   "sources": [
    "https://www.threads.com/@lin1111eeee/post/DgKSH_XkW_9"
-  ]
- },
- {
-  "id": "1297186062339185484",
-  "cid": "1297186062339185484",
-  "place_id": "ChIJ-Tfl-3mpQjQRTJtQ1dmHABI",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=1297186062339185484",
-  "name": "佐藤咖哩 西門店",
-  "address": "臺北市萬華區西門里成都路27巷15號",
-  "city": "台北市",
-  "lat": 25.043107,
-  "lng": 121.506914,
-  "category": "異國料理",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@lovely_yuyu_0115/post/De7Hh0vI4zM"
   ]
  },
  {
