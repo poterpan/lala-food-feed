@@ -130,6 +130,22 @@
   }
  },
  {
+  "key": "taiwan|派克雞排||台灣",
+  "query": "派克鸡排 台湾",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "派脆雞排",
+   "address": "10050臺北市中正區幸福里紹興南街",
+   "cid": "1914973798072865254",
+   "place_id": "ChIJa2aNHHKpQjQR5lFQ_IVakxo",
+   "maps": "https://maps.google.com/?cid=1914973798072865254"
+  }
+ },
+ {
   "key": "taiwan|蘋果溫蛋糕||",
   "query": "蘋果溫蛋糕",
   "reasons": [
@@ -385,22 +401,6 @@
    "cid": "9107481326529022394",
    "place_id": "ChIJ2XeM6KgCaDQRuglEUgNGZH4",
    "maps": "https://maps.google.com/?cid=9107481326529022394"
-  }
- },
- {
-  "key": "taiwan|義美專賣店||學校旁邊",
-  "query": "義美专卖店 学校旁边",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "義美食品 台中美村南門市",
-   "address": "402臺中市南區永興里美村南路193號",
-   "cid": "5737918180573213363",
-   "place_id": "ChIJnaGFfPg8aTQRs3JSNy8uoU8",
-   "maps": "https://maps.google.com/?cid=5737918180573213363"
   }
  },
  {
@@ -1446,24 +1446,8 @@
   }
  },
  {
-  "key": "taiwan|台中一蘭||台中",
-  "query": "台中一蘭 台中",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "一蘭 台灣台中朝富店",
-   "address": "407024臺中市西屯區朝富路2號",
-   "cid": "8487010281968592614",
-   "place_id": "ChIJFek42YI9aTQR5mbTpeLqx3U",
-   "maps": "https://maps.google.com/?cid=8487010281968592614"
-  }
- },
- {
-  "key": "taiwan|山本屋日式拉麵||台中",
-  "query": "山本屋日式拉麵 台中 文創園區",
+  "key": "taiwan|山本屋日式拉麵||文創園區",
+  "query": "山本屋日式拉麵 文創園區",
   "reasons": [
    "area_mismatch"
   ],
@@ -1944,22 +1928,6 @@
   }
  },
  {
-  "key": "taiwan|台灣麥當勞||",
-  "query": "台灣麥當勞",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "麥當勞-台北濟南餐廳",
-   "address": "100臺北市中正區幸市里濟南路二段66號1樓",
-   "cid": "1279141434158481585",
-   "place_id": "ChIJ-Y7icHOpQjQRsQCAcFtswBE",
-   "maps": "https://maps.google.com/?cid=1279141434158481585"
-  }
- },
- {
   "key": "taiwan|木瓜牛乳||三重",
   "query": "木瓜牛乳 三重",
   "reasons": [
@@ -1974,23 +1942,6 @@
    "cid": "3707319209116102881",
    "place_id": "ChIJn309dEWpQjQR4fBYsC0LczM",
    "maps": "https://maps.google.com/?cid=3707319209116102881"
-  }
- },
- {
-  "key": "taiwan|夾子園||",
-  "query": "夾子園",
-  "reasons": [
-   "medium_score",
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "夾子園 X 彈珠園 萬華旗艦店",
-   "address": "108臺北市萬華區富福里艋舺大道101號",
-   "cid": "888225102901405297",
-   "place_id": "ChIJleeiUn6pQjQRceYFawacUww",
-   "maps": "https://maps.google.com/?cid=888225102901405297"
   }
  },
  {
@@ -2058,6 +2009,22 @@
   }
  },
  {
+  "key": "taiwan|協力香雞排|忠孝敦化或復興附近|台北",
+  "query": "協力香雞排 忠孝敦化（或復興）附近 台北 忠孝敦化",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "協力香雞排",
+   "address": "106臺北市大安區黎孝里安居街46巷1號",
+   "cid": "534154384873006838",
+   "place_id": "ChIJBQOdLDeqQjQR9qaSPZWyaQc",
+   "maps": "https://maps.google.com/?cid=534154384873006838"
+  }
+ },
+ {
   "key": "taiwan|六出雪花||台北",
   "query": "六出雪花 台北 忠孝敦化",
   "reasons": [
@@ -2071,23 +2038,6 @@
    "cid": "17677952599716137444",
    "place_id": "ChIJNxwfHNurQjQR5AlGRjq0VPU",
    "maps": "https://maps.google.com/?cid=17677952599716137444"
-  }
- },
- {
-  "key": "taiwan|水源市場鹽酥雞攤|水源市場鹽酥雞攤|台北",
-  "query": "水源市场盐酥鸡摊 水源市场盐酥鸡摊 台北 水源市场",
-  "reasons": [
-   "medium_score",
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "水源市場",
-   "address": "100臺北市中正區水源里羅斯福路四段92號",
-   "cid": "798891478315285261",
-   "place_id": "ChIJ_fgu74qpQjQRDbsRG5E7Fgs",
-   "maps": "https://maps.google.com/?cid=798891478315285261"
   }
  },
  {
@@ -2281,6 +2231,22 @@
    "cid": "14779126292044256209",
    "place_id": "ChIJzUmjNN-pQjQR0RPvNw8BGs0",
    "maps": "https://maps.google.com/?cid=14779126292044256209"
+  }
+ },
+ {
+  "key": "taiwan|甜先生||龍山寺站",
+  "query": "甜先生 龍山寺站",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "甜先生",
+   "address": "108臺北市萬華區富民里和平西路三段109巷9號",
+   "cid": "18201911495117352705",
+   "place_id": "ChIJ3R-aLa-pQjQRAa-RIxEumvw",
+   "maps": "https://maps.google.com/?cid=18201911495117352705"
   }
  },
  {
