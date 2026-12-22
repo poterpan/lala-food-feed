@@ -1170,6 +1170,13 @@ window.LALA_POSTS = {
    "text": "接受一下艺术的熏陶"
   }
  ],
+ "3726860299063438492": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgxMvwcIBf_",
+   "date": "2026-12-10",
+   "text": "查记"
+  }
+ ],
  "808481463540316867": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DhIZrZJIH7p",
@@ -1207,13 +1214,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgM8QnwICvf",
    "date": "2026-11-26",
    "text": "可以去店里买那个小小的也好吃，大的太大了我觉得"
-  }
- ],
- "3726860299063438492": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgxMvwcIBf_",
-   "date": "2026-12-10",
-   "text": "查记"
   }
  ],
  "17328940969545409368": [
@@ -1836,6 +1836,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg7qbQ5oNHy",
    "date": "2026-12-14",
    "text": "对，我去的a13店"
+  }
+ ],
+ "1167507014984250191": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhQYGiyIKRC",
+   "date": "2026-12-22",
+   "text": "可以在隔壁买一杯坪林手带去喝，萬壽綠超级好喝，百香果香气感觉在嘴巴里爆开…"
   }
  ],
  "15314875807022343279": [

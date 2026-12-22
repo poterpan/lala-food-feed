@@ -404,25 +404,8 @@
   }
  },
  {
-  "key": "taiwan|popmart||市政府",
-  "query": "popmart 市政府",
-  "reasons": [
-   "medium_score",
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "POP MART 台北三創店",
-   "address": "10491臺北市中正區正守里市民大道三段2號",
-   "cid": "925038261603574081",
-   "place_id": "ChIJSbhITwCpQjQRQaGG2mVl1gw",
-   "maps": "https://maps.google.com/?cid=925038261603574081"
-  }
- },
- {
-  "key": "taiwan|popyes||市政府捷運站",
-  "query": "popyes 市政府捷運站 信義區",
+  "key": "taiwan|popyes||吉林路",
+  "query": "popyes 吉林路",
   "reasons": [
    "medium_score"
   ],
@@ -482,6 +465,22 @@
    "cid": "4233751521367612116",
    "place_id": "ChIJucLSih-lQjQR1NpiypNOwTo",
    "maps": "https://maps.google.com/?cid=4233751521367612116"
+  }
+ },
+ {
+  "key": "taiwan|泰緬姐妹小館||台北市信義區吳興街112號",
+  "query": "泰緬姐妹小館 台北市信義區吳興街112號 吳興街",
+  "reasons": [
+   "photo_only"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "泰緬姐妹小館（吳興店）",
+   "address": "110臺北市信義區景聯里吳興街112號",
+   "cid": "1576912342202350789",
+   "place_id": "ChIJSUFRLvqrQjQRxXzmnmtR4hU",
+   "maps": "https://maps.google.com/?cid=1576912342202350789"
   }
  },
  {
@@ -565,6 +564,54 @@
   }
  },
  {
+  "key": "taiwan|西北麻糬燒||",
+  "query": "西北麻糬燒",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "周式燒麻糬",
+   "address": "241新北市三重區中央里文化北路130號",
+   "cid": "18159906514862805895",
+   "place_id": "ChIJ5fwGIsCpQjQRhxOzjMLyBPw",
+   "maps": "https://maps.google.com/?cid=18159906514862805895"
+  }
+ },
+ {
+  "key": "taiwan|comebuy||吉林路",
+  "query": "COMEBUY 吉林路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "COMEBUY_林森欣欣店",
+   "address": "10447臺北市中山區康樂里林森北路247號櫃位1樓 1-17",
+   "cid": "12542342720526355352",
+   "place_id": "ChIJcS0jf2ipQjQRmAsujEBaD64",
+   "maps": "https://maps.google.com/?cid=12542342720526355352"
+  }
+ },
+ {
+  "key": "taiwan|美墨||吉林路",
+  "query": "美墨 吉林路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "Oldies Burger 歐帝斯美墨餐廳",
+   "address": "103臺北市大同區建明里華陰街57號",
+   "cid": "16043721951543085318",
+   "place_id": "ChIJeSBRxm2pQjQRBsnclBzApt4",
+   "maps": "https://maps.google.com/?cid=16043721951543085318"
+  }
+ },
+ {
   "key": "taiwan|老漿家||市政府",
   "query": "老漿家 市政府",
   "reasons": [
@@ -626,6 +673,22 @@
    "cid": "9016688436049668482",
    "place_id": "ChIJAcqWpAoEbjQRgukcMVy2IX0",
    "maps": "https://maps.google.com/?cid=9016688436049668482"
+  }
+ },
+ {
+  "key": "taiwan|曼谷小舖||",
+  "query": "曼谷小舖",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "曼谷下班｜涼麵製造所",
+   "address": "104013臺北市中山區聚葉里林森北路487號1樓210室",
+   "cid": "7403997492365544474",
+   "place_id": "ChIJU1XaLsypQjQRGsxUwn1IwGY",
+   "maps": "https://maps.google.com/?cid=7403997492365544474"
   }
  },
  {
@@ -786,6 +849,22 @@
    "cid": "14997812539761922365",
    "place_id": "ChIJA13zFeH7ZzQRPZFoCAvvItA",
    "maps": "https://maps.google.com/?cid=14997812539761922365"
+  }
+ },
+ {
+  "key": "taiwan|茶理王||",
+  "query": "茶理王",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "茶李王子茶莊",
+   "address": "812高雄市小港區103號",
+   "cid": "16138696396049834033",
+   "place_id": "ChIJJ49-IGIDbjQRMWBtoN0q-N8",
+   "maps": "https://maps.google.com/?cid=16138696396049834033"
   }
  },
  {
@@ -2105,22 +2184,6 @@
   }
  },
  {
-  "key": "taiwan|西北麻糬燒||",
-  "query": "西北麻糬燒",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "周式燒麻糬",
-   "address": "241新北市三重區中央里文化北路130號",
-   "cid": "18159906514862805895",
-   "place_id": "ChIJ5fwGIsCpQjQRhxOzjMLyBPw",
-   "maps": "https://maps.google.com/?cid=18159906514862805895"
-  }
- },
- {
   "key": "taiwan|紫琳鍋貼||東區",
   "query": "紫琳鍋貼 東區",
   "reasons": [
@@ -2167,6 +2230,22 @@
    "cid": "287918141502039487",
    "place_id": "ChIJe85fzT-oQjQRv6WeNAbk_gM",
    "maps": "https://maps.google.com/?cid=287918141502039487"
+  }
+ },
+ {
+  "key": "taiwan|爆q美式炸雞||吉林路",
+  "query": "爆Q美式炸雞 吉林路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "爆Q美式炸雞台北中原店",
+   "address": "10491臺北市中山區新福里中原街123-3號",
+   "cid": "1248485221940453923",
+   "place_id": "ChIJ-6Qp-GSpQjQRI-IV0bGCUxE",
+   "maps": "https://maps.google.com/?cid=1248485221940453923"
   }
  },
  {
@@ -2247,6 +2326,22 @@
    "cid": "18201911495117352705",
    "place_id": "ChIJ3R-aLa-pQjQRAa-RIxEumvw",
    "maps": "https://maps.google.com/?cid=18201911495117352705"
+  }
+ },
+ {
+  "key": "taiwan|銀魚泰式料理||松江南京站",
+  "query": "銀魚泰式料理 松江南京站",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "銀魚泰國料理-松江店",
+   "address": "10491臺北市中山區中吉里松江路140巷7-1號",
+   "cid": "13292991760556718764",
+   "place_id": "ChIJjdBQiA2sQjQRrHotspMxerg",
+   "maps": "https://maps.google.com/?cid=13292991760556718764"
   }
  },
  {
@@ -2378,19 +2473,35 @@
   }
  },
  {
-  "key": "taiwan|芝香||市政府捷運站",
-  "query": "芝香 市政府捷運站 信義區",
+  "key": "taiwan|下港吔|吉林路|吉林路",
+  "query": "下港吔 吉林路 吉林路",
   "reasons": [
    "not_author_verified"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "芝香雞肉飯 涼麵",
-   "address": "110台北市信義區興雅里忠孝東路五段143號1樓",
-   "cid": "3357481888888724581",
-   "place_id": "ChIJf8IogburQjQRZRwFP_0rmC4",
-   "maps": "https://maps.google.com/?cid=3357481888888724581"
+   "name": "下港吔羊肉專賣店",
+   "address": "No. 286號, 吉林路中山區臺北市104",
+   "cid": "1113275362516539745",
+   "place_id": "ChIJdT1Nz0OpQjQRYRn-Nwsmcw8",
+   "maps": "https://maps.google.com/?cid=1113275362516539745"
+  }
+ },
+ {
+  "key": "taiwan|comebuy||",
+  "query": "COMEBUY",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": null,
+   "address": null,
+   "cid": null,
+   "place_id": null,
+   "maps": null
   }
  }
 ]
