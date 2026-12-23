@@ -308,6 +308,22 @@
   }
  },
  {
+  "key": "taiwan|甘蔗媽媽||通化夜市",
+  "query": "甘蔗妈妈 通化夜市 吳興街",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "甘蔗媽媽-通化店",
+   "address": "106臺北市大安區通化里通化街11號",
+   "cid": "14720707199575396824",
+   "place_id": "ChIJkVSgXqSrQjQR2BE6UTR1Ssw",
+   "maps": "https://maps.google.com/?cid=14720707199575396824"
+  }
+ },
+ {
   "key": "taiwan|好小子隔壁||台中火車站附近",
   "query": "好小子隔壁 台中火車站附近 大墩路",
   "reasons": [
@@ -468,22 +484,6 @@
   }
  },
  {
-  "key": "taiwan|泰緬姐妹小館||台北市信義區吳興街112號",
-  "query": "泰緬姐妹小館 台北市信義區吳興街112號 吳興街",
-  "reasons": [
-   "photo_only"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "泰緬姐妹小館（吳興店）",
-   "address": "110臺北市信義區景聯里吳興街112號",
-   "cid": "1576912342202350789",
-   "place_id": "ChIJSUFRLvqrQjQRxXzmnmtR4hU",
-   "maps": "https://maps.google.com/?cid=1576912342202350789"
-  }
- },
- {
   "key": "taiwan|大苑子||台北",
   "query": "大苑子 台北 八德",
   "reasons": [
@@ -577,38 +577,6 @@
    "cid": "16894769970632060194",
    "place_id": "ChIJ4TJDXI6pQjQRIu11pcZHduo",
    "maps": "https://maps.google.com/?cid=16894769970632060194"
-  }
- },
- {
-  "key": "taiwan|西北麻糬燒||",
-  "query": "西北麻糬燒",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "周式燒麻糬",
-   "address": "241新北市三重區中央里文化北路130號",
-   "cid": "18159906514862805895",
-   "place_id": "ChIJ5fwGIsCpQjQRhxOzjMLyBPw",
-   "maps": "https://maps.google.com/?cid=18159906514862805895"
-  }
- },
- {
-  "key": "taiwan|comebuy||吉林路",
-  "query": "COMEBUY 吉林路",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "COMEBUY_林森欣欣店",
-   "address": "10447臺北市中山區康樂里林森北路247號櫃位1樓 1-17",
-   "cid": "12542342720526355352",
-   "place_id": "ChIJcS0jf2ipQjQRmAsujEBaD64",
-   "maps": "https://maps.google.com/?cid=12542342720526355352"
   }
  },
  {
@@ -2344,6 +2312,22 @@
   }
  },
  {
+  "key": "taiwan|西北麻糬燒||",
+  "query": "西北麻糬燒",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "周式燒麻糬",
+   "address": "241新北市三重區中央里文化北路130號",
+   "cid": "18159906514862805895",
+   "place_id": "ChIJ5fwGIsCpQjQRhxOzjMLyBPw",
+   "maps": "https://maps.google.com/?cid=18159906514862805895"
+  }
+ },
+ {
   "key": "taiwan|紫琳鍋貼||東區",
   "query": "紫琳鍋貼 東區",
   "reasons": [
@@ -2360,24 +2344,8 @@
   }
  },
  {
-  "key": "taiwan|御果子花語||",
-  "query": "御果子花語",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "御菓子花雨",
-   "address": "110臺北市信義區新仁里忠孝東路四段553巷16弄3號",
-   "cid": "5197782596628393729",
-   "place_id": "ChIJkW_VVFirQjQRAS--i7s7Ikg",
-   "maps": "https://maps.google.com/?cid=5197782596628393729"
-  }
- },
- {
-  "key": "taiwan|魚中魚||",
-  "query": "魚中魚",
+  "key": "taiwan|誠品電影院||",
+  "query": "誠品電影院",
   "reasons": [
    "medium_score",
    "not_food_type"
@@ -2385,11 +2353,11 @@
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "魚中魚貓狗水族大賣場-文化店",
-   "address": "220新北市板橋區莒光里文化路二段28號",
-   "cid": "287918141502039487",
-   "place_id": "ChIJe85fzT-oQjQRv6WeNAbk_gM",
-   "maps": "https://maps.google.com/?cid=287918141502039487"
+   "name": "誠品電影院",
+   "address": "110臺北市信義區新仁里菸廠路80號B1",
+   "cid": "6028871810592208542",
+   "place_id": "ChIJq9_caL-rQjQRnva2KvjaqlM",
+   "maps": "https://maps.google.com/?cid=6028871810592208542"
   }
  },
  {
@@ -2410,6 +2378,38 @@
   }
  },
  {
+  "key": "taiwan|comebuy||吉林路",
+  "query": "COMEBUY 吉林路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "COMEBUY_林森欣欣店",
+   "address": "10447臺北市中山區康樂里林森北路247號櫃位1樓 1-17",
+   "cid": "12542342720526355352",
+   "place_id": "ChIJcS0jf2ipQjQRmAsujEBaD64",
+   "maps": "https://maps.google.com/?cid=12542342720526355352"
+  }
+ },
+ {
+  "key": "taiwan|鹽酥雞店||天祥路",
+  "query": "鹽酥雞店 天祥路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "雞旺旺炸雞(鹹酥雞)",
+   "address": "242新北市新莊區丹鳳里天祥街68號1樓",
+   "cid": "18164791388048466219",
+   "place_id": "ChIJTzzhVW6nQjQRKyG0t4ZNFvw",
+   "maps": "https://maps.google.com/?cid=18164791388048466219"
+  }
+ },
+ {
   "key": "taiwan|爆q美式炸雞||吉林路",
   "query": "爆Q美式炸雞 吉林路",
   "reasons": [
@@ -2423,6 +2423,22 @@
    "cid": "1248485221940453923",
    "place_id": "ChIJ-6Qp-GSpQjQRI-IV0bGCUxE",
    "maps": "https://maps.google.com/?cid=1248485221940453923"
+  }
+ },
+ {
+  "key": "taiwan|御果子花語||",
+  "query": "御果子花語",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "御菓子花雨",
+   "address": "110臺北市信義區新仁里忠孝東路四段553巷16弄3號",
+   "cid": "5197782596628393729",
+   "place_id": "ChIJkW_VVFirQjQRAS--i7s7Ikg",
+   "maps": "https://maps.google.com/?cid=5197782596628393729"
   }
  },
  {
@@ -2490,6 +2506,22 @@
   }
  },
  {
+  "key": "taiwan|登豐臭豆腐||通化街",
+  "query": "登豐臭豆腐 通化街",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "登豐港式麻辣鍋",
+   "address": "106臺北市大安區通安里通化街54號",
+   "cid": "3154320606465599161",
+   "place_id": "ChIJ_x6HYsurQjQRuaYTGOFlxis",
+   "maps": "https://maps.google.com/?cid=3154320606465599161"
+  }
+ },
+ {
   "key": "taiwan|明池豆花||政大",
   "query": "明池豆花 政大",
   "reasons": [
@@ -2503,6 +2535,70 @@
    "cid": "5564311924094664121",
    "place_id": "ChIJgz6Z7s6rQjQRuf0hxzZoOE0",
    "maps": "https://maps.google.com/?cid=5564311924094664121"
+  }
+ },
+ {
+  "key": "taiwan|卓莉jolly衡陽店|衡陽店|衡陽店",
+  "query": "卓莉Jolly衡陽店 衡陽店 衡陽店",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "Jolly 手工釀啤 酒泰食餐廳-衡陽店",
+   "address": "100臺北市中正區建國里衡陽路60號",
+   "cid": "11423284243831276857",
+   "place_id": "ChIJMVWwDwupQjQROUXhIX-oh54",
+   "maps": "https://maps.google.com/?cid=11423284243831276857"
+  }
+ },
+ {
+  "key": "taiwan|李園||華興街",
+  "query": "李園 華興街",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "786李園清真小吃",
+   "address": "235新北市中和區正南里華新街12號",
+   "cid": "2857560992167829012",
+   "place_id": "ChIJNQOObm4CaDQRFB4tFpUYqCc",
+   "maps": "https://maps.google.com/?cid=2857560992167829012"
+  }
+ },
+ {
+  "key": "taiwan|旺旺來||華興街",
+  "query": "旺旺來 華興街",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "旺旺來亞洲咖哩屋",
+   "address": "235新北市中和區忠孝里華新街23號",
+   "cid": "1754091611132003243",
+   "place_id": "ChIJu2ovgG4CaDQRqwME2QbJVxg",
+   "maps": "https://maps.google.com/?cid=1754091611132003243"
+  }
+ },
+ {
+  "key": "taiwan|西北麻糬燒||大橋頭",
+  "query": "西北麻糬燒 大橋頭 延三夜市",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "魏祥記純糖麻糬",
+   "address": "103臺北市大同區景星里延平北路三段30號",
+   "cid": "4606388197162173067",
+   "place_id": "ChIJIzjD4z6pQjQRi0Jn3agt7T8",
+   "maps": "https://maps.google.com/?cid=4606388197162173067"
   }
  },
  {
@@ -2551,6 +2647,38 @@
    "cid": "1369843729194869969",
    "place_id": "ChIJz3jeBN6rQjQR0eR0LJ2pAhM",
    "maps": "https://maps.google.com/?cid=1369843729194869969"
+  }
+ },
+ {
+  "key": "taiwan|馬可先生||吳興街",
+  "query": "馬可先生 吳興街",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "馬可先生健康烘焙雜糧麵包 莊敬門市",
+   "address": "110臺北市信義區景新里莊敬路238號",
+   "cid": "13609678674122879306",
+   "place_id": "ChIJv5gtqLWrQjQRSrFNnqVK37w",
+   "maps": "https://maps.google.com/?cid=13609678674122879306"
+  }
+ },
+ {
+  "key": "taiwan|通化街鴨蛋糕||通化街",
+  "query": "通化街鴨蛋糕 通化街",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "ㄚ心蛋糕-鴨蛋糕",
+   "address": "10678臺北市大安區臨江街100-9號1樓",
+   "cid": "7999064405621416405",
+   "place_id": "ChIJ5T5KQsurQjQR1SGJMLJiAm8",
+   "maps": "https://maps.google.com/?cid=7999064405621416405"
   }
  },
  {
