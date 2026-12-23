@@ -1092,7 +1092,7 @@
  {
   "venue_id": "15338468298515431934",
   "speaker": "other_user",
-  "stance": "mention",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -1172,7 +1172,7 @@
  {
   "venue_id": "15338468298515431934",
   "speaker": "other_user",
-  "stance": "recommend",
+  "stance": "negative",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -1612,6 +1612,16 @@
  {
   "venue_id": "9974453540217416184",
   "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@anniehan0221/post/DhGOdnOEtL8",
+  "date": "2026-12-18"
+ },
+ {
+  "venue_id": "9974453540217416184",
+  "speaker": "other_user",
   "stance": "negative",
   "experience": "unknown",
   "kind": "text",
@@ -1647,16 +1657,6 @@
   "kind": "text",
   "quote": null,
   "url": "https://www.threads.com/@1_3.rn/post/DhGJdIgE3Nq",
-  "date": "2026-12-18"
- },
- {
-  "venue_id": "9974453540217416184",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@anniehan0221/post/DhGOdnOEtL8",
   "date": "2026-12-18"
  },
  {
@@ -2171,6 +2171,16 @@
  },
  {
   "venue_id": "15166992437633658954",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "planned",
+  "kind": "text",
+  "quote": "今天吃饱了只能下次再来吃麒麟了",
+  "url": "https://www.threads.com/@zeke_6973/post/DeWWbKJoFSS",
+  "date": "2026-10-11"
+ },
+ {
+  "venue_id": "15166992437633658954",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
@@ -2231,6 +2241,26 @@
  },
  {
   "venue_id": "15166992437633658954",
+  "speaker": "author",
+  "stance": "mixed",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "今天终于吃到了麒麟！",
+  "url": "https://www.threads.com/@zeke_6973/post/DeY8Oo0oAVR",
+  "date": "2026-10-12"
+ },
+ {
+  "venue_id": "15166992437633658954",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DgU_Z6hoCq2",
+  "date": "2026-11-29"
+ },
+ {
+  "venue_id": "15166992437633658954",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
@@ -2268,36 +2298,6 @@
   "quote": "麒麟的叉烧饭更是美味",
   "url": "https://www.threads.com/@zeke_6973/post/Dedo2ZFIEdQ",
   "date": "2026-10-14"
- },
- {
-  "venue_id": "15166992437633658954",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "planned",
-  "kind": "text",
-  "quote": "今天吃饱了只能下次再来吃麒麟了",
-  "url": "https://www.threads.com/@zeke_6973/post/DeWWbKJoFSS",
-  "date": "2026-10-11"
- },
- {
-  "venue_id": "15166992437633658954",
-  "speaker": "author",
-  "stance": "mixed",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "今天终于吃到了麒麟！",
-  "url": "https://www.threads.com/@zeke_6973/post/DeY8Oo0oAVR",
-  "date": "2026-10-12"
- },
- {
-  "venue_id": "15166992437633658954",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgU_Z6hoCq2",
-  "date": "2026-11-29"
  },
  {
   "venue_id": "15166992437633658954",
@@ -2952,7 +2952,7 @@
  {
   "venue_id": "8369438642297747883",
   "speaker": "other_user",
-  "stance": "mention",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -2980,6 +2980,126 @@
   "date": "2026-11-25"
  },
  {
+  "venue_id": "11202105771563939112",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DgVOlyygfyi",
+  "date": "2026-11-29"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": "御品元",
+  "url": "https://www.threads.com/@zeke_6973/post/Dg5fMAkIOYO",
+  "date": "2026-12-13"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "御品元超好吃的…冰火汤圆",
+  "url": "https://www.threads.com/@zeke_6973/post/Dg5YDbcIDbN",
+  "date": "2026-12-13"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@babycathybaby/post/DhLhmQ1mLuc",
+  "date": "2026-12-20"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DhLhx39EiCV",
+  "date": "2026-12-20"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@kyu_kyu_mae/post/DeJPqV9DzSO",
+  "date": "2026-10-06"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DeJRycqICGM",
+  "date": "2026-10-06"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@kochouchou28/post/DhPX4A5ky2y",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "comment",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DhPXXqUoIri",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "御品元冰火湯圓也特别好吃",
+  "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+  "date": "2026-11-30"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@__jiabao/post/DhPYDVglEZA",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "11202105771563939112",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@muserry_daily/post/DhPYeMiHXLt",
+  "date": "2026-12-22"
+ },
+ {
   "venue_id": "3707319209116102881",
   "speaker": "other_user",
   "stance": "recommend",
@@ -3002,7 +3122,7 @@
  {
   "venue_id": "3707319209116102881",
   "speaker": "other_user",
-  "stance": "mention",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -3308,116 +3428,6 @@
   "quote": null,
   "url": "https://www.threads.com/@alexaaxx88/post/DgLxxyREpXy",
   "date": "2026-11-26"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgVOlyygfyi",
-  "date": "2026-11-29"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "御品元",
-  "url": "https://www.threads.com/@zeke_6973/post/Dg5fMAkIOYO",
-  "date": "2026-12-13"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "御品元超好吃的…冰火汤圆",
-  "url": "https://www.threads.com/@zeke_6973/post/Dg5YDbcIDbN",
-  "date": "2026-12-13"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@babycathybaby/post/DhLhmQ1mLuc",
-  "date": "2026-12-20"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DhLhx39EiCV",
-  "date": "2026-12-20"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "other_user",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@kyu_kyu_mae/post/DeJPqV9DzSO",
-  "date": "2026-10-06"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DeJRycqICGM",
-  "date": "2026-10-06"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "御品元冰火湯圓也特别好吃",
-  "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
-  "date": "2026-11-30"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@muserry_daily/post/DhPYeMiHXLt",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@kochouchou28/post/DhPX4A5ky2y",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "11202105771563939112",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@__jiabao/post/DhPYDVglEZA",
-  "date": "2026-12-22"
  },
  {
   "venue_id": "7826571952372851637",
@@ -4140,6 +4150,106 @@
   "date": "2026-12-08"
  },
  {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "昌平炸雞王 昌平路總店",
+  "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DgsgYcXkylN",
+  "date": "2026-12-08"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@prima_aquamqrine/post/Dgu3i1smOBB",
+  "date": "2026-12-09"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "comment",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/Dgu25WVE-ec",
+  "date": "2026-12-09"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DhDv3f2Eof6",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@blueberrysourdough/post/DhDvsr5Es2y",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@daisy_942020/post/DhFiuNPRoNV",
+  "date": "2026-12-18"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
+  "date": "2026-12-18"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@0906fm_/post/DgvhA8QGaal",
+  "date": "2026-12-09"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "昌平炸雞王 昌平路總店\n比胖老爹還好吃",
+  "url": "https://www.threads.com/@zeke_6973/post/Dg2j6DsoE3i",
+  "date": "2026-12-12"
+ },
+ {
   "venue_id": "amap:B0M6GUOEN6",
   "speaker": "author",
   "stance": "recommend",
@@ -4408,96 +4518,6 @@
   "quote": null,
   "url": "https://www.threads.com/@chengcheng0909/post/Df2JexHIIUl",
   "date": "2026-11-17"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@wangcycy/post/DgzaYYiFonS",
-  "date": "2026-12-11"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "推一个青山的春青菊花无糖",
-  "url": "https://www.threads.com/@zeke_6973/post/DhDNcxgoFgi",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@ytlaikerker/post/DhM_46yGAlf",
-  "date": "2026-12-21"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@kohaku1313/post/DhNdZKmGMS7",
-  "date": "2026-12-21"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@fengfeng_0905/post/DhNlYTIEzZi",
-  "date": "2026-12-21"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@icy__v101/post/DhP9e20Iwz7",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "青山 — 菊花/春青菊花/菊花冬露",
-  "url": "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs",
-  "date": "2026-12-21"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@random_user98087070/post/DhM697wHdcF",
-  "date": "2026-12-21"
- },
- {
-  "venue_id": "10636327050471126616",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "青山",
-  "url": "https://www.threads.com/@zeke_6973/post/DhA0QoGoISm",
-  "date": "2026-12-16"
  },
  {
   "venue_id": "18142436463703369862",
@@ -4950,96 +4970,6 @@
   "date": "2026-12-17"
  },
  {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "昌平炸雞王 昌平路總店",
-  "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
-  "date": "2026-12-07"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgsgYcXkylN",
-  "date": "2026-12-08"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@prima_aquamqrine/post/Dgu3i1smOBB",
-  "date": "2026-12-09"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "other_user",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "comment",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/Dgu25WVE-ec",
-  "date": "2026-12-09"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DhDv3f2Eof6",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@blueberrysourdough/post/DhDvsr5Es2y",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@0906fm_/post/DgvhA8QGaal",
-  "date": "2026-12-09"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "昌平炸雞王 昌平路總店\n比胖老爹還好吃",
-  "url": "https://www.threads.com/@zeke_6973/post/Dg2j6DsoE3i",
-  "date": "2026-12-12"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@daisy_942020/post/DhFiuNPRoNV",
-  "date": "2026-12-18"
- },
- {
   "venue_id": "13924694528181383348",
   "speaker": "other_user",
   "stance": "mention",
@@ -5198,86 +5128,6 @@
   "quote": null,
   "url": "https://www.threads.com/@roger_jinping/post/Dg96auzEoq9",
   "date": "2026-12-15"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "炸鸡是昌平炸鸡王",
-  "url": "https://www.threads.com/@zeke_6973/post/DgplHHIIIz6",
-  "date": "2026-12-07"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgpkFBfIEl2",
-  "date": "2026-12-07"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "other_user",
-  "stance": "question",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@djsos_2278/post/DgpkQqME_xB",
-  "date": "2026-12-07"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "昌平",
-  "url": "https://www.threads.com/@zeke_6973/post/DgpkaEBoMXi",
-  "date": "2026-12-07"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@dolphinlin0629/post/DgphkdkHeC8",
-  "date": "2026-12-07"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "台中昌平炸鸡王无骨腿排",
-  "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
-  "date": "2026-12-18"
- },
- {
-  "venue_id": "330895849987778335",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "comment",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DhDubjIEpmp",
-  "date": "2026-12-17"
  },
  {
   "venue_id": "14715907866964249889",
@@ -5518,6 +5368,86 @@
   "quote": null,
   "url": "https://www.threads.com/@uchenlo/post/DfAGN5FGatL",
   "date": "2026-10-27"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@wangcycy/post/DgzaYYiFonS",
+  "date": "2026-12-11"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": "推一个青山的春青菊花无糖",
+  "url": "https://www.threads.com/@zeke_6973/post/DhDNcxgoFgi",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@ytlaikerker/post/DhM_46yGAlf",
+  "date": "2026-12-21"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@kohaku1313/post/DhNdZKmGMS7",
+  "date": "2026-12-21"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@icy__v101/post/DhP9e20Iwz7",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "青山 — 菊花/春青菊花/菊花冬露",
+  "url": "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs",
+  "date": "2026-12-21"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@random_user98087070/post/DhM697wHdcF",
+  "date": "2026-12-21"
+ },
+ {
+  "venue_id": "10636327050471126616",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": "青山",
+  "url": "https://www.threads.com/@zeke_6973/post/DhA0QoGoISm",
+  "date": "2026-12-16"
  },
  {
   "venue_id": "9239286543964647648",
@@ -6540,86 +6470,6 @@
   "date": "2026-10-27"
  },
  {
-  "venue_id": "14668456906811259100",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "你可以去吃看看台一",
-  "url": "https://www.threads.com/@zeke_6973/post/DehS1JXAaVQ",
-  "date": "2026-10-15"
- },
- {
-  "venue_id": "14668456906811259100",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@metawilo/post/De9RQ1DH8tl",
-  "date": "2026-10-26"
- },
- {
-  "venue_id": "14668456906811259100",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@mugen_qq/post/DgDVdbGmAek",
-  "date": "2026-11-22"
- },
- {
-  "venue_id": "14668456906811259100",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgDWA4ljwiU",
-  "date": "2026-11-22"
- },
- {
-  "venue_id": "14668456906811259100",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@clovey.panini/post/DhP2Yf0I5yz",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "14668456906811259100",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@about.thirteen13/post/DhPXdu6mKNW",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "14668456906811259100",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "台一，在台大旁边",
-  "url": "https://www.threads.com/@zeke_6973/post/DdRDWnOAcei",
-  "date": "2026-09-14"
- },
- {
-  "venue_id": "14668456906811259100",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "台一牛奶冰，又漂亮又好吃",
-  "url": "https://www.threads.com/@zeke_6973/post/De3-qNyoLlw",
-  "date": "2026-10-24"
- },
- {
   "venue_id": "17497692303398499955",
   "speaker": "other_user",
   "stance": "mention",
@@ -6700,6 +6550,76 @@
   "date": "2026-11-19"
  },
  {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "炸鸡是昌平炸鸡王",
+  "url": "https://www.threads.com/@zeke_6973/post/DgplHHIIIz6",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DgpkFBfIEl2",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "other_user",
+  "stance": "question",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@djsos_2278/post/DgpkQqME_xB",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "昌平",
+  "url": "https://www.threads.com/@zeke_6973/post/DgpkaEBoMXi",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@dolphinlin0629/post/DgphkdkHeC8",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "台中昌平炸鸡王无骨腿排",
+  "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "330895849987778335",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "comment",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DhDubjIEpmp",
+  "date": "2026-12-17"
+ },
+ {
   "venue_id": "13653319413102283604",
   "speaker": "other_user",
   "stance": "recommend",
@@ -6768,6 +6688,76 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DgumN3mEbx8",
   "date": "2026-12-09"
+ },
+ {
+  "venue_id": "17975734638609170553",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@whisky4pro/post/DhDOoy9GDJE",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "17975734638609170553",
+  "speaker": "other_user",
+  "stance": "negative",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@_seeyatmr/post/DhDPREvH6Wq",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "17975734638609170553",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@chuchu_love77777/post/DhDWg1jEZcy",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "17975734638609170553",
+  "speaker": "author",
+  "stance": "mixed",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "小王煮瓜卤白菜好吃，卤肉饭普普",
+  "url": "https://www.threads.com/@zeke_6973/post/DhDL1n8oNcf",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "17975734638609170553",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@smallclean1/post/DhDMkuLEsoe",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "17975734638609170553",
+  "speaker": "other_user",
+  "stance": "mixed",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@shegomelody/post/DhDpW76o6Ug",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "17975734638609170553",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@088notfound/post/DhFs-iZmACP",
+  "date": "2026-12-18"
  },
  {
   "venue_id": "770865909740620595",
@@ -7260,74 +7250,74 @@
   "date": "2026-11-27"
  },
  {
-  "venue_id": "8250989896008253373",
+  "venue_id": "14668456906811259100",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": "你可以去吃看看台一",
+  "url": "https://www.threads.com/@zeke_6973/post/DehS1JXAaVQ",
+  "date": "2026-10-15"
+ },
+ {
+  "venue_id": "14668456906811259100",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@ty1uv/post/Dgpi3ndI8l-",
-  "date": "2026-12-07"
+  "url": "https://www.threads.com/@metawilo/post/De9RQ1DH8tl",
+  "date": "2026-10-26"
  },
  {
-  "venue_id": "8250989896008253373",
-  "speaker": "author",
+  "venue_id": "14668456906811259100",
+  "speaker": "other_user",
   "stance": "recommend",
-  "experience": "planned",
+  "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/Dgpjd2lIIFN",
-  "date": "2026-12-07"
+  "url": "https://www.threads.com/@mugen_qq/post/DgDVdbGmAek",
+  "date": "2026-11-22"
  },
  {
-  "venue_id": "8250989896008253373",
+  "venue_id": "14668456906811259100",
   "speaker": "author",
-  "stance": "mixed",
+  "stance": "mention",
   "experience": "visited",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
-  "date": "2026-12-08"
+  "url": "https://www.threads.com/@zeke_6973/post/DgDWA4ljwiU",
+  "date": "2026-11-22"
  },
  {
-  "venue_id": "8250989896008253373",
-  "speaker": "other_user",
+  "venue_id": "14668456906811259100",
+  "speaker": "author",
   "stance": "mention",
   "experience": "unknown",
   "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@austinlin5012/post/DgsCDWfmZgj",
-  "date": "2026-12-08"
+  "quote": "台一，在台大旁边",
+  "url": "https://www.threads.com/@zeke_6973/post/DdRDWnOAcei",
+  "date": "2026-09-14"
  },
  {
-  "venue_id": "8250989896008253373",
-  "speaker": "other_user",
+  "venue_id": "14668456906811259100",
+  "speaker": "author",
   "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "台一牛奶冰，又漂亮又好吃",
+  "url": "https://www.threads.com/@zeke_6973/post/De3-qNyoLlw",
+  "date": "2026-10-24"
+ },
+ {
+  "venue_id": "14668456906811259100",
+  "speaker": "other_user",
+  "stance": "negative",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF",
-  "date": "2026-12-05"
- },
- {
-  "venue_id": "8250989896008253373",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG",
-  "date": "2026-12-06"
- },
- {
-  "venue_id": "8250989896008253373",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@rumi01126/post/DhD4rPmk3kg",
-  "date": "2026-12-17"
+  "url": "https://www.threads.com/@kitedolphin/post/DhPkxQ5oGRc",
+  "date": "2026-12-22"
  },
  {
   "venue_id": "4747954634749156613",
@@ -7568,66 +7558,6 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DgUt84UoAez",
   "date": "2026-11-29"
- },
- {
-  "venue_id": "17975734638609170553",
-  "speaker": "other_user",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@whisky4pro/post/DhDOoy9GDJE",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "17975734638609170553",
-  "speaker": "other_user",
-  "stance": "negative",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@_seeyatmr/post/DhDPREvH6Wq",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "17975734638609170553",
-  "speaker": "other_user",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@chuchu_love77777/post/DhDWg1jEZcy",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "17975734638609170553",
-  "speaker": "author",
-  "stance": "mixed",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "小王煮瓜卤白菜好吃",
-  "url": "https://www.threads.com/@zeke_6973/post/DhDL1n8oNcf",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "17975734638609170553",
-  "speaker": "other_user",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@shegomelody/post/DhDpW76o6Ug",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "17975734638609170553",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@088notfound/post/DhFs-iZmACP",
-  "date": "2026-12-18"
  },
  {
   "venue_id": "3257977594623554170",
@@ -8110,6 +8040,66 @@
   "date": "2026-12-09"
  },
  {
+  "venue_id": "8250989896008253373",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@ty1uv/post/Dgpi3ndI8l-",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "8250989896008253373",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "planned",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/Dgpjd2lIIFN",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "8250989896008253373",
+  "speaker": "author",
+  "stance": "mixed",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
+  "date": "2026-12-08"
+ },
+ {
+  "venue_id": "8250989896008253373",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@austinlin5012/post/DgsCDWfmZgj",
+  "date": "2026-12-08"
+ },
+ {
+  "venue_id": "8250989896008253373",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF",
+  "date": "2026-12-05"
+ },
+ {
+  "venue_id": "8250989896008253373",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG",
+  "date": "2026-12-06"
+ },
+ {
   "venue_id": "1144883667007461288",
   "speaker": "other_user",
   "stance": "recommend",
@@ -8420,6 +8410,56 @@
   "date": "2026-12-15"
  },
  {
+  "venue_id": "12913962327631982128",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@chef_mian/post/DgvSG4sEsla",
+  "date": "2026-12-09"
+ },
+ {
+  "venue_id": "12913962327631982128",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@hara_yuank/post/DhD1J40EmBE",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "12913962327631982128",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@shiro_kiba566/post/DhD4IYzn93f",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "12913962327631982128",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@chef_mian/post/DhEZeu6Elov",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "12913962327631982128",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@tacevolovecat/post/DhDxJqEoznu",
+  "date": "2026-12-17"
+ },
+ {
   "venue_id": "207776848065512137",
   "speaker": "author",
   "stance": "recommend",
@@ -8620,54 +8660,54 @@
   "date": "2026-12-01"
  },
  {
-  "venue_id": "12913962327631982128",
+  "venue_id": "8192632189460164793",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@chef_mian/post/DgvSG4sEsla",
-  "date": "2026-12-09"
+  "url": "https://www.threads.com/@v_0718_/post/DhKe4m8Bw3X",
+  "date": "2026-12-20"
  },
  {
-  "venue_id": "12913962327631982128",
-  "speaker": "other_user",
-  "stance": "recommend",
+  "venue_id": "8192632189460164793",
+  "speaker": "author",
+  "stance": "mention",
   "experience": "unknown",
   "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@shiro_kiba566/post/DhD4IYzn93f",
-  "date": "2026-12-17"
+  "quote": "加分",
+  "url": "https://www.threads.com/@zeke_6973/post/DhLdpsPkpqw",
+  "date": "2026-12-20"
  },
  {
-  "venue_id": "12913962327631982128",
+  "venue_id": "8192632189460164793",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@chef_mian/post/DhEZeu6Elov",
-  "date": "2026-12-17"
+  "url": "https://www.threads.com/@dafeng8/post/DhNVvWhEZrG",
+  "date": "2026-12-21"
  },
  {
-  "venue_id": "12913962327631982128",
+  "venue_id": "8192632189460164793",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@tacevolovecat/post/DhDxJqEoznu",
-  "date": "2026-12-17"
+  "url": "https://www.threads.com/@yuyuyyyu0215/post/DhLUrNYhc5z",
+  "date": "2026-12-20"
  },
  {
-  "venue_id": "12913962327631982128",
+  "venue_id": "8192632189460164793",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@hara_yuank/post/DhD1J40EmBE",
-  "date": "2026-12-17"
+  "url": "https://www.threads.com/@ysulm/post/DhLayZmkuOM",
+  "date": "2026-12-20"
  },
  {
   "venue_id": "7390618790061298717",
@@ -10220,6 +10260,36 @@
   "date": "2026-12-21"
  },
  {
+  "venue_id": "7382085481402998304",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@chien1chien/post/DhPgmhnE1pA",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "7382085481402998304",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "comment",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DhPXXqUoIri",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "7382085481402998304",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@haniboxoxo/post/DgSMkpxkgKt",
+  "date": "2026-11-28"
+ },
+ {
   "venue_id": "5923675106661892162",
   "speaker": "other_user",
   "stance": "recommend",
@@ -10738,6 +10808,36 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DgUMxCDoDkX",
   "date": "2026-11-29"
+ },
+ {
+  "venue_id": "13429800642734710513",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@_seeyatmr/post/DhDPREvH6Wq",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "13429800642734710513",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@wilson_breakfast_just/post/DhDMdWPkXV5",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "13429800642734710513",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@jensfoodlab22/post/DhDMr_KEltX",
+  "date": "2026-12-17"
  },
  {
   "venue_id": "4998209870326665094",
@@ -12030,36 +12130,6 @@
   "date": "2026-12-16"
  },
  {
-  "venue_id": "8192632189460164793",
-  "speaker": "author",
-  "stance": "question",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "加分怎么预约呀",
-  "url": "https://www.threads.com/@zeke_6973/post/DhKg5T4ICGm",
-  "date": "2026-12-20"
- },
- {
-  "venue_id": "8192632189460164793",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@v_0718_/post/DhKe4m8Bw3X",
-  "date": "2026-12-20"
- },
- {
-  "venue_id": "8192632189460164793",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@yuyuyyyu0215/post/DhLUrNYhc5z",
-  "date": "2026-12-20"
- },
- {
   "venue_id": "1167507014984250191",
   "speaker": "author",
   "stance": "recommend",
@@ -12088,6 +12158,36 @@
   "quote": null,
   "url": "https://www.threads.com/@w_o.0.o_w/post/Dgzl8vrEn-f",
   "date": "2026-12-11"
+ },
+ {
+  "venue_id": "16663649875436227512",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@gloriahuang945/post/DhSiPtSIJoE",
+  "date": "2026-12-23"
+ },
+ {
+  "venue_id": "16663649875436227512",
+  "speaker": "other_user",
+  "stance": "question",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@ying.ling_ivy/post/DhSHlEkgDTw",
+  "date": "2026-12-23"
+ },
+ {
+  "venue_id": "16663649875436227512",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "photo",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DfCQi0HgZAZ",
+  "date": "2026-10-28"
  },
  {
   "venue_id": "17961922788437163927",
@@ -12138,6 +12238,36 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/Debq2BpAS6A",
   "date": "2026-10-13"
+ },
+ {
+  "venue_id": "11762106661316106799",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@0.0william0_0/post/Dex2KC2k3p3",
+  "date": "2026-10-22"
+ },
+ {
+  "venue_id": "11762106661316106799",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@jenn.0506/post/DhPXedYkuKr",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "11762106661316106799",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@__jiabao/post/DhPYDVglEZA",
+  "date": "2026-12-22"
  },
  {
   "venue_id": "4558610094506869503",
@@ -12440,26 +12570,6 @@
   "date": "2026-11-26"
  },
  {
-  "venue_id": "7382085481402998304",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@haniboxoxo/post/DgSMkpxkgKt",
-  "date": "2026-11-28"
- },
- {
-  "venue_id": "7382085481402998304",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@chien1chien/post/DhPgmhnE1pA",
-  "date": "2026-12-22"
- },
- {
   "venue_id": "12160201787538686452",
   "speaker": "other_user",
   "stance": "recommend",
@@ -12548,6 +12658,36 @@
   "quote": null,
   "url": "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG",
   "date": "2026-12-06"
+ },
+ {
+  "venue_id": "2923467209427404550",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": "去西门吃师园吧",
+  "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
+  "date": "2026-12-07"
+ },
+ {
+  "venue_id": "2923467209427404550",
+  "speaker": "other_user",
+  "stance": "question",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@wannaluvubutiknowbetter/post/Dg2fF6mEt3M",
+  "date": "2026-12-12"
+ },
+ {
+  "venue_id": "2923467209427404550",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "那边我只喜欢师园盐酥鸡",
+  "url": "https://www.threads.com/@zeke_6973/post/DhBGquBEp59",
+  "date": "2026-12-16"
  },
  {
   "venue_id": "8829363968663664168",
@@ -14250,6 +14390,26 @@
   "date": "2026-11-28"
  },
  {
+  "venue_id": "11398737450042948607",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@chia_yu1001/post/DgStJGZkoTA",
+  "date": "2026-11-28"
+ },
+ {
+  "venue_id": "11398737450042948607",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zhimu_writes/post/DhRbNU_GXzO",
+  "date": "2026-12-23"
+ },
+ {
   "venue_id": "1913506620433773219",
   "speaker": "other_user",
   "stance": "recommend",
@@ -14912,7 +15072,7 @@
  {
   "venue_id": "5597686872059367178",
   "speaker": "other_user",
-  "stance": "mixed",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -16450,26 +16610,6 @@
   "date": "2026-12-07"
  },
  {
-  "venue_id": "2923467209427404550",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "去西门吃师园吧",
-  "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
-  "date": "2026-12-07"
- },
- {
-  "venue_id": "2923467209427404550",
-  "speaker": "other_user",
-  "stance": "question",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@wannaluvubutiknowbetter/post/Dg2fF6mEt3M",
-  "date": "2026-12-12"
- },
- {
   "venue_id": "16956535334067313727",
   "speaker": "other_user",
   "stance": "mention",
@@ -16610,6 +16750,16 @@
   "date": "2026-12-17"
  },
  {
+  "venue_id": "16142157327389167307",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@ooxx.ddd/post/DhNpADME7r1",
+  "date": "2026-12-21"
+ },
+ {
   "venue_id": "1113275362516539745",
   "speaker": "other_user",
   "stance": "mention",
@@ -16628,26 +16778,6 @@
   "quote": "下港吔羊肉專賣店",
   "url": "https://www.threads.com/@zeke_6973/post/DhNyTvooBYy",
   "date": "2026-12-21"
- },
- {
-  "venue_id": "11762106661316106799",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@jenn.0506/post/DhPXedYkuKr",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "11762106661316106799",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@__jiabao/post/DhPYDVglEZA",
-  "date": "2026-12-22"
  },
  {
   "venue_id": "8432862795483917432",
@@ -20410,16 +20540,6 @@
   "date": "2026-11-28"
  },
  {
-  "venue_id": "11398737450042948607",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@chia_yu1001/post/DgStJGZkoTA",
-  "date": "2026-11-28"
- },
- {
   "venue_id": "11428840002449225356",
   "speaker": "other_user",
   "stance": "recommend",
@@ -22090,6 +22210,16 @@
   "date": "2026-12-09"
  },
  {
+  "venue_id": "4109040415651598180",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@cc.l0722/post/DgtiUXFEqoo",
+  "date": "2026-12-09"
+ },
+ {
   "venue_id": "18015723243541336034",
   "speaker": "other_user",
   "stance": "recommend",
@@ -22540,16 +22670,6 @@
   "date": "2026-12-17"
  },
  {
-  "venue_id": "13429800642734710513",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@_seeyatmr/post/DhDPREvH6Wq",
-  "date": "2026-12-17"
- },
- {
   "venue_id": "10389633690377301066",
   "speaker": "other_user",
   "stance": "recommend",
@@ -22557,16 +22677,6 @@
   "kind": "text",
   "quote": null,
   "url": "https://www.threads.com/@tianxinxiaochi_fengyuan2016/post/DhDPvI6CG7-",
-  "date": "2026-12-17"
- },
- {
-  "venue_id": "7300248700850490931",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@chuchu_love77777/post/DhDWg1jEZcy",
   "date": "2026-12-17"
  },
  {
@@ -22672,7 +22782,7 @@
  {
   "venue_id": "16934795007009403231",
   "speaker": "other_user",
-  "stance": "mention",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -22717,6 +22827,16 @@
   "kind": "text",
   "quote": null,
   "url": "https://www.threads.com/@locking_melon/post/DhD3d5NEnVj",
+  "date": "2026-12-17"
+ },
+ {
+  "venue_id": "8250989896008253373",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@rumi01126/post/DhD4rPmk3kg",
   "date": "2026-12-17"
  },
  {
@@ -22840,6 +22960,36 @@
   "date": "2026-12-19"
  },
  {
+  "venue_id": "14398335761953352490",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@moo_ntt17/post/DhQaoyBEt0Z",
+  "date": "2026-12-22"
+ },
+ {
+  "venue_id": "2073454263226163084",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@8yang7/post/DhIl0E2EVAz",
+  "date": "2026-12-19"
+ },
+ {
+  "venue_id": "15676465224004871093",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@windyho1005/post/DhIui2wkbwZ",
+  "date": "2026-12-19"
+ },
+ {
   "venue_id": "12090790471825760205",
   "speaker": "other_user",
   "stance": "recommend",
@@ -22862,7 +23012,7 @@
  {
   "venue_id": "9872317735202257987",
   "speaker": "other_user",
-  "stance": "mention",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -22878,16 +23028,6 @@
   "quote": null,
   "url": "https://www.threads.com/@rosie_chiu_jo_hsun/post/DhK5Dvwk8h-",
   "date": "2026-12-20"
- },
- {
-  "venue_id": "16142157327389167307",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@ooxx.ddd/post/DhNpADME7r1",
-  "date": "2026-12-21"
  },
  {
   "venue_id": "15768264418996985588",
@@ -23030,16 +23170,6 @@
   "date": "2026-12-21"
  },
  {
-  "venue_id": "9903245722230070133",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@koala.721587/post/DhPkp5rj08h",
-  "date": "2026-12-22"
- },
- {
   "venue_id": "7797447864935004660",
   "speaker": "other_user",
   "stance": "recommend",
@@ -23127,26 +23257,6 @@
   "kind": "text",
   "quote": null,
   "url": "https://www.threads.com/@lalin310/post/DhPakX0GIZ9",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "17384344208407168741",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@lalin310/post/DhPakX0GIZ9",
-  "date": "2026-12-22"
- },
- {
-  "venue_id": "12619329219148216957",
-  "speaker": "other_user",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@ru03iiii/post/DhP4MgrE3B7",
   "date": "2026-12-22"
  },
  {
@@ -23288,16 +23398,6 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DfWwBOygbNv",
   "date": "2026-11-05"
- },
- {
-  "venue_id": "16663649875436227512",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "photo",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DfCQi0HgZAZ",
-  "date": "2026-10-28"
  },
  {
   "venue_id": "9110209919743747699",
@@ -24502,7 +24602,7 @@
  {
   "brand": "麥當勞",
   "speaker": "other_user",
-  "stance": "recommend",
+  "stance": "mixed",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -24542,7 +24642,7 @@
  {
   "brand": "麥當勞",
   "speaker": "author",
-  "stance": "negative",
+  "stance": "mention",
   "experience": "visited",
   "kind": "text",
   "quote": null,
@@ -24553,7 +24653,7 @@
   "brand": "麥當勞",
   "speaker": "author",
   "stance": "recommend",
-  "experience": "unknown",
+  "experience": "visited",
   "kind": "text",
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DhFTpa5kVcq",
@@ -24738,16 +24838,6 @@
   "quote": null,
   "url": "https://www.threads.com/@sagico_sh/post/DgeDlLCGOI0",
   "date": "2026-12-03"
- },
- {
-  "brand": "麥當勞",
-  "speaker": "other_user",
-  "stance": "negative",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@fish2045/post/DhFnURRIyRC",
-  "date": "2026-12-18"
  },
  {
   "brand": "麥當勞",
@@ -25422,26 +25512,6 @@
  {
   "brand": "胖老爹",
   "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/Dg1sV1cERmE",
-  "date": "2026-12-12"
- },
- {
-  "brand": "胖老爹",
-  "speaker": "other_user",
-  "stance": "mention",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@dou_bleburger/post/DhD46vzH3dh",
-  "date": "2026-12-17"
- },
- {
-  "brand": "胖老爹",
-  "speaker": "author",
   "stance": "recommend",
   "experience": "visited",
   "kind": "text",
@@ -25478,6 +25548,26 @@
   "quote": null,
   "url": "https://www.threads.com/@fbgjdhsajwjjsxjzjjs/post/De9LXAbk0xa",
   "date": "2026-10-26"
+ },
+ {
+  "brand": "胖老爹",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/Dg1sV1cERmE",
+  "date": "2026-12-12"
+ },
+ {
+  "brand": "胖老爹",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@dou_bleburger/post/DhD46vzH3dh",
+  "date": "2026-12-17"
  },
  {
   "brand": "迷客夏",
@@ -27952,46 +28042,6 @@
  {
   "brand": "派克",
   "speaker": "other_user",
-  "stance": "negative",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@locking_melon/post/DhD3d5NEnVj",
-  "date": "2026-12-17"
- },
- {
-  "brand": "派克",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@noregrett_s/post/DhD3kolkuVi",
-  "date": "2026-12-17"
- },
- {
-  "brand": "派克",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@yinyin_maydiezhi/post/DhIDsK_Ix75",
-  "date": "2026-12-19"
- },
- {
-  "brand": "派克",
-  "speaker": "other_user",
-  "stance": "negative",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@y_w_cgannipishi/post/DhIfxcvkhp9",
-  "date": "2026-12-19"
- },
- {
-  "brand": "派克",
-  "speaker": "other_user",
   "stance": "question",
   "experience": "unknown",
   "kind": "text",
@@ -28028,6 +28078,46 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DgSkLCnkwtM",
   "date": "2026-11-28"
+ },
+ {
+  "brand": "派克",
+  "speaker": "other_user",
+  "stance": "negative",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@locking_melon/post/DhD3d5NEnVj",
+  "date": "2026-12-17"
+ },
+ {
+  "brand": "派克",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@noregrett_s/post/DhD3kolkuVi",
+  "date": "2026-12-17"
+ },
+ {
+  "brand": "派克",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@yinyin_maydiezhi/post/DhIDsK_Ix75",
+  "date": "2026-12-19"
+ },
+ {
+  "brand": "派克",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@y_w_cgannipishi/post/DhIfxcvkhp9",
+  "date": "2026-12-19"
  },
  {
   "brand": "派克",
@@ -29752,7 +29842,7 @@
  {
   "brand": "大茗",
   "speaker": "author",
-  "stance": "mixed",
+  "stance": "negative",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -30120,6 +30210,76 @@
   "date": "2026-11-15"
  },
  {
+  "brand": "天仁",
+  "speaker": "other_user",
+  "stance": "negative",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@shaelyn_98/post/DfAaRJ9kwxC",
+  "date": "2026-10-27"
+ },
+ {
+  "brand": "天仁",
+  "speaker": "other_user",
+  "stance": "negative",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@shaelyn_98/post/DeRSz2_E9vQ",
+  "date": "2026-10-09"
+ },
+ {
+  "brand": "天仁",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@claudia.tan814/post/DhSEc1XmzUv",
+  "date": "2026-12-23"
+ },
+ {
+  "brand": "天仁",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@no_truffle/post/Df-eMa9kz3-",
+  "date": "2026-11-20"
+ },
+ {
+  "brand": "天仁",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "planned",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DgF_Tu1Abk6",
+  "date": "2026-11-23"
+ },
+ {
+  "brand": "天仁",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "visited",
+  "kind": "text",
+  "quote": "天仁 — 醇蜜四季乌龙",
+  "url": "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs",
+  "date": "2026-12-21"
+ },
+ {
+  "brand": "天仁",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@bonnie_ling_kao/post/DhM4stEmX_b",
+  "date": "2026-12-21"
+ },
+ {
   "brand": "奉茶",
   "speaker": "other_user",
   "stance": "recommend",
@@ -30418,66 +30578,6 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DgP85fMIFvp",
   "date": "2026-11-27"
- },
- {
-  "brand": "天仁",
-  "speaker": "other_user",
-  "stance": "negative",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@shaelyn_98/post/DfAaRJ9kwxC",
-  "date": "2026-10-27"
- },
- {
-  "brand": "天仁",
-  "speaker": "other_user",
-  "stance": "negative",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@shaelyn_98/post/DeRSz2_E9vQ",
-  "date": "2026-10-09"
- },
- {
-  "brand": "天仁",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@no_truffle/post/Df-eMa9kz3-",
-  "date": "2026-11-20"
- },
- {
-  "brand": "天仁",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "planned",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgF_Tu1Abk6",
-  "date": "2026-11-23"
- },
- {
-  "brand": "天仁",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "visited",
-  "kind": "text",
-  "quote": "天仁 — 醇蜜四季乌龙",
-  "url": "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs",
-  "date": "2026-12-21"
- },
- {
-  "brand": "天仁",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@bonnie_ling_kao/post/DhM4stEmX_b",
-  "date": "2026-12-21"
  },
  {
   "brand": "馬辣",
@@ -30880,56 +30980,6 @@
   "date": "2026-12-05"
  },
  {
-  "brand": "师园盐酥鸡",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@mong.gyo/post/Dd1CaTFk4zy",
-  "date": "2026-09-28"
- },
- {
-  "brand": "师园盐酥鸡",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": "师园盐酥鸡也不错",
-  "url": "https://www.threads.com/@zeke_6973/post/De7OXuAAYze",
-  "date": "2026-10-25"
- },
- {
-  "brand": "师园盐酥鸡",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DhBGquBEp59",
-  "date": "2026-12-16"
- },
- {
-  "brand": "师园盐酥鸡",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@bobson.lee.666/post/DdYj35dj99T",
-  "date": "2026-09-17"
- },
- {
-  "brand": "师园盐酥鸡",
-  "speaker": "author",
-  "stance": "mention",
-  "experience": "visited",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DdYnRFIoBJb",
-  "date": "2026-09-17"
- },
- {
   "brand": "鬍鬚張",
   "speaker": "other_user",
   "stance": "recommend",
@@ -31180,6 +31230,46 @@
   "date": "2026-12-09"
  },
  {
+  "brand": "奕順軒",
+  "speaker": "other_user",
+  "stance": "negative",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeqing_1027/post/DgSzhSbE5_X",
+  "date": "2026-11-28"
+ },
+ {
+  "brand": "奕順軒",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@chue81921/post/DgUgvKbmu8p",
+  "date": "2026-11-29"
+ },
+ {
+  "brand": "奕順軒",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DgUm8IOIAW8",
+  "date": "2026-11-29"
+ },
+ {
+  "brand": "奕順軒",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@h.07_30/post/DhSKkjIEW96",
+  "date": "2026-12-23"
+ },
+ {
   "brand": "三商炸雞",
   "speaker": "other_user",
   "stance": "recommend",
@@ -31300,6 +31390,46 @@
   "date": "2026-11-27"
  },
  {
+  "brand": "師園鹽酥雞",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@bobson.lee.666/post/DdYj35dj99T",
+  "date": "2026-09-17"
+ },
+ {
+  "brand": "師園鹽酥雞",
+  "speaker": "author",
+  "stance": "mention",
+  "experience": "visited",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DdYnRFIoBJb",
+  "date": "2026-09-17"
+ },
+ {
+  "brand": "師園鹽酥雞",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@mong.gyo/post/Dd1CaTFk4zy",
+  "date": "2026-09-28"
+ },
+ {
+  "brand": "師園鹽酥雞",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": "师园盐酥鸡也不错",
+  "url": "https://www.threads.com/@zeke_6973/post/De7OXuAAYze",
+  "date": "2026-10-25"
+ },
+ {
   "brand": "可不可",
   "speaker": "other_user",
   "stance": "mention",
@@ -31412,7 +31542,7 @@
  {
   "brand": "三妈臭臭锅",
   "speaker": "other_user",
-  "stance": "mention",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -31640,34 +31770,34 @@
   "date": "2026-11-28"
  },
  {
-  "brand": "奕順軒",
-  "speaker": "other_user",
-  "stance": "negative",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@zeqing_1027/post/DgSzhSbE5_X",
-  "date": "2026-11-28"
- },
- {
-  "brand": "奕順軒",
+  "brand": "小王",
   "speaker": "other_user",
   "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@chue81921/post/DgUgvKbmu8p",
-  "date": "2026-11-29"
+  "url": "https://www.threads.com/@w_y_h_929/post/DhDmiUUESR2",
+  "date": "2026-12-17"
  },
  {
-  "brand": "奕順軒",
-  "speaker": "author",
+  "brand": "小王",
+  "speaker": "other_user",
   "stance": "mention",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@zeke_6973/post/DgUm8IOIAW8",
-  "date": "2026-11-29"
+  "url": "https://www.threads.com/@messichueh/post/DhFQvLSGL24",
+  "date": "2026-12-18"
+ },
+ {
+  "brand": "小王",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@raven_changhsiumin/post/DhFcJCfo1cA",
+  "date": "2026-12-18"
  },
  {
   "brand": "八方雲集",
@@ -32500,6 +32630,26 @@
   "date": "2026-11-27"
  },
  {
+  "brand": "小潘",
+  "speaker": "author",
+  "stance": "recommend",
+  "experience": "not_yet",
+  "kind": "text",
+  "quote": "小潘要买非独立包装现做的（虽然我还没吃过）",
+  "url": "https://www.threads.com/@zeke_6973/post/DeMVV-ND5HF",
+  "date": "2026-10-07"
+ },
+ {
+  "brand": "小潘",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@0xhahu0/post/DhSJtqgmqJk",
+  "date": "2026-12-23"
+ },
+ {
   "brand": "永和豆浆",
   "speaker": "author",
   "stance": "recommend",
@@ -32778,6 +32928,46 @@
   "quote": null,
   "url": "https://www.threads.com/@zeke_6973/post/DhDvU7xEnju",
   "date": "2026-12-17"
+ },
+ {
+  "brand": "桂冠",
+  "speaker": "other_user",
+  "stance": "question",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@ayakaniu/post/DhLKvDLGg-P",
+  "date": "2026-12-20"
+ },
+ {
+  "brand": "桂冠",
+  "speaker": "other_user",
+  "stance": "mention",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@lxtt.06/post/DhQMNhDmCv8",
+  "date": "2026-12-22"
+ },
+ {
+  "brand": "方砖厂69号炸酱面",
+  "speaker": "other_user",
+  "stance": "question",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@kaul0729/post/DhSZiOtoy1V",
+  "date": "2026-12-23"
+ },
+ {
+  "brand": "方砖厂69号炸酱面",
+  "speaker": "author",
+  "stance": "mixed",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@zeke_6973/post/DhSZywEIOy4",
+  "date": "2026-12-23"
  },
  {
   "brand": "一点点",
@@ -33098,16 +33288,6 @@
   "quote": null,
   "url": "https://www.threads.com/@torike_1130/post/DefT9vKkyQM",
   "date": "2026-10-14"
- },
- {
-  "brand": "施家",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@0.0william0_0/post/Dex2KC2k3p3",
-  "date": "2026-10-22"
  },
  {
   "brand": "seven",
@@ -33570,16 +33750,6 @@
   "date": "2026-11-24"
  },
  {
-  "brand": "大三元",
-  "speaker": "other_user",
-  "stance": "recommend",
-  "experience": "unknown",
-  "kind": "text",
-  "quote": null,
-  "url": "https://www.threads.com/@cooperhu0424/post/DgC4U3wD0Qx",
-  "date": "2026-11-22"
- },
- {
   "brand": "雲鼎阿二",
   "speaker": "other_user",
   "stance": "recommend",
@@ -33898,16 +34068,6 @@
   "quote": "我还是只喜欢激光香香鸡",
   "url": "https://www.threads.com/@zeke_6973/post/Dd1C5lwAWQ8",
   "date": "2026-09-28"
- },
- {
-  "brand": "小潘",
-  "speaker": "author",
-  "stance": "recommend",
-  "experience": "not_yet",
-  "kind": "text",
-  "quote": "小潘要买非独立包装现做的（虽然我还没吃过）",
-  "url": "https://www.threads.com/@zeke_6973/post/DeMVV-ND5HF",
-  "date": "2026-10-07"
  },
  {
   "brand": "幸福堂",
@@ -34382,7 +34542,7 @@
  {
   "brand": "純發",
   "speaker": "other_user",
-  "stance": "recommend",
+  "stance": "mention",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -34400,13 +34560,23 @@
   "date": "2026-12-17"
  },
  {
-  "brand": "小王",
+  "brand": "3Q",
   "speaker": "other_user",
-  "stance": "mention",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@messichueh/post/DhFQvLSGL24",
+  "url": "https://www.threads.com/@yuyi0017/post/DhD1ob2HxiS",
+  "date": "2026-12-17"
+ },
+ {
+  "brand": "大鼎",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@benson991201/post/DhFNRqvgHIV",
   "date": "2026-12-18"
  },
  {
@@ -34442,7 +34612,7 @@
  {
   "brand": "千雲",
   "speaker": "other_user",
-  "stance": "question",
+  "stance": "recommend",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
@@ -34470,14 +34640,24 @@
   "date": "2026-12-21"
  },
  {
-  "brand": "桂冠",
+  "brand": "水巷茶弄",
+  "speaker": "other_user",
+  "stance": "recommend",
+  "experience": "unknown",
+  "kind": "text",
+  "quote": null,
+  "url": "https://www.threads.com/@koala.721587/post/DhPkp5rj08h",
+  "date": "2026-12-22"
+ },
+ {
+  "brand": "潇湘阁",
   "speaker": "other_user",
   "stance": "mention",
   "experience": "unknown",
   "kind": "text",
   "quote": null,
-  "url": "https://www.threads.com/@lxtt.06/post/DhQMNhDmCv8",
-  "date": "2026-12-22"
+  "url": "https://www.threads.com/@yellowli0430/post/DhR2Umqkm_Y",
+  "date": "2026-12-23"
  },
  {
   "brand": "LOUISA COFFEE",

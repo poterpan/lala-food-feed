@@ -112,9 +112,9 @@ window.LALA_POSTS = {
  ],
  "8192632189460164793": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DhKg5T4ICGm",
+   "url": "https://www.threads.com/@zeke_6973/post/DhLdpsPkpqw",
    "date": "2026-12-20",
-   "text": "加分怎么预约呀"
+   "text": "加分"
   }
  ],
  "8369438642297747883": [
@@ -349,6 +349,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhC_OVzoGWE",
    "date": "2026-12-17",
    "text": "景美夜市雨天我必须吃的两家▓\n1、上海生煎包 因为不排队，平常都大排长龙\n2、同一家牛排 这个平常也能吃，雨天吃比较有氛围"
+  }
+ ],
+ "2923467209427404550": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgpmYV1IPpk",
+   "date": "2026-12-07",
+   "text": "https://www.threads.com/share/BAU8dAojuR\n这些先喝，去西门吃师园吧"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhBGquBEp59",
+   "date": "2026-12-16",
+   "text": "那边我只喜欢师园盐酥鸡"
   }
  ],
  "11601093992669460662": [
