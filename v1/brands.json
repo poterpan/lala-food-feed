@@ -2,7 +2,7 @@
  {
   "brand": "麥當勞",
   "names_in_threads": {
-   "麥當勞": 91,
+   "麥當勞": 92,
    "麦当劳": 22
   },
   "stance": {
@@ -10,7 +10,7 @@
    "other_user:question": 12,
    "other_user:mention": 29,
    "other_user:recommend": 25,
-   "author:mention": 26,
+   "author:mention": 27,
    "other_user:negative": 7,
    "other_user:mixed": 1,
    "author:mixed": 1
@@ -72,8 +72,8 @@
   "comment": "連麥當勞都這麼好吃",
   "saved_branch_cids": [],
   "first_seen": "2026-09-17T11:14:49Z",
-  "last_seen": "2026-12-24T15:07:48Z",
-  "mentions": 113,
+  "last_seen": "2026-12-25T03:30:56Z",
+  "mentions": 114,
   "sources": [
    "https://www.threads.com/@0626.hao/post/DdZBJedD1kS",
    "https://www.threads.com/@4.16.apk.tw/post/DhHRfxvE3pq",
@@ -184,6 +184,7 @@
    "https://www.threads.com/@zeke_6973/post/DhFT2llkZqA",
    "https://www.threads.com/@zeke_6973/post/DhFTDD1kY0k",
    "https://www.threads.com/@zeke_6973/post/DhFTpa5kVcq",
+   "https://www.threads.com/@zeke_6973/post/DhW0SxmIJvs",
    "https://www.threads.com/@zhykk_54106/post/DgNlLQ2I0Xz",
    "https://www.threads.com/@zmc20022001/post/Deg8Lt1FKcD",
    "https://www.threads.com/@zxc001124/post/Df6KBcmozU0"
@@ -1596,7 +1597,7 @@
    "https://www.threads.com/@zeke_6973/post/Df18bEUoKzu",
    "https://www.threads.com/@zeke_6973/post/DgL8jPwoNSJ"
   ],
-  "branch_count": 19,
+  "branch_count": 18,
   "branches": []
  },
  {
@@ -1758,40 +1759,6 @@
    "https://www.threads.com/@zeke_6973/post/Dg436C-oI3r",
    "https://www.threads.com/@zeke_6973/post/DhE64X8kXwE",
    "https://www.threads.com/@zeke_6973/post/DhMy8cRoFbs"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
-  "brand": "一蘭",
-  "names_in_threads": {
-   "一蘭": 4,
-   "一兰": 4
-  },
-  "stance": {
-   "author:negative": 2,
-   "other_user:mention": 3,
-   "author:mention": 1,
-   "other_user:negative": 1,
-   "author:question": 1
-  },
-  "experience": "visited",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-10-03T13:02:44Z",
-  "last_seen": "2026-12-06T08:40:54Z",
-  "mentions": 8,
-  "sources": [
-   "https://www.threads.com/@carryhypebeast/post/DezKQXkiAhU",
-   "https://www.threads.com/@chise0612/post/DeCHwDgk2be",
-   "https://www.threads.com/@mccarltraversa703/post/DgmcqWUEz_u",
-   "https://www.threads.com/@nosugarforoolong/post/DfwrAxOiS79",
-   "https://www.threads.com/@zeke_6973/post/DeCIl_0Acl3",
-   "https://www.threads.com/@zeke_6973/post/DeMR9I3gTon",
-   "https://www.threads.com/@zeke_6973/post/DezQQsiAeAb",
-   "https://www.threads.com/@zeke_6973/post/DfwwwhDoF7n"
   ],
   "branch_count": null,
   "branches": []
@@ -1972,6 +1939,39 @@
   "branches": []
  },
  {
+  "brand": "一蘭",
+  "names_in_threads": {
+   "一兰": 4,
+   "一蘭": 3
+  },
+  "stance": {
+   "author:negative": 2,
+   "other_user:mention": 2,
+   "author:mention": 1,
+   "other_user:negative": 1,
+   "author:question": 1
+  },
+  "experience": "visited",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-10-03T13:02:44Z",
+  "last_seen": "2026-11-15T12:17:31Z",
+  "mentions": 7,
+  "sources": [
+   "https://www.threads.com/@carryhypebeast/post/DezKQXkiAhU",
+   "https://www.threads.com/@chise0612/post/DeCHwDgk2be",
+   "https://www.threads.com/@nosugarforoolong/post/DfwrAxOiS79",
+   "https://www.threads.com/@zeke_6973/post/DeCIl_0Acl3",
+   "https://www.threads.com/@zeke_6973/post/DeMR9I3gTon",
+   "https://www.threads.com/@zeke_6973/post/DezQQsiAeAb",
+   "https://www.threads.com/@zeke_6973/post/DfwwwhDoF7n"
+  ],
+  "branch_count": null,
+  "branches": []
+ },
+ {
   "brand": "天仁",
   "names_in_threads": {
    "天仁": 5,
@@ -2103,6 +2103,38 @@
   "branches": []
  },
  {
+  "brand": "溫州大餛飩",
+  "names_in_threads": {
+   "溫州大餛飩": 6
+  },
+  "stance": {
+   "other_user:recommend": 2,
+   "author:recommend": 1,
+   "other_user:mixed": 1,
+   "other_user:negative": 1,
+   "author:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": true,
+  "items": [],
+  "dishes": [],
+  "comment": "我也觉得还可以",
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-14T14:18:28Z",
+  "last_seen": "2026-11-14T17:07:17Z",
+  "mentions": 6,
+  "sources": [
+   "https://www.threads.com/@jean1230_/post/DfuqDrxGs7Z",
+   "https://www.threads.com/@mason1189/post/Dfuiznmo37X",
+   "https://www.threads.com/@moon_moon169/post/DfutH-lAdEo",
+   "https://www.threads.com/@ohnicethunder/post/DfuZzfnE2Xa",
+   "https://www.threads.com/@zeke_6973/post/DfuhMtLAQcZ",
+   "https://www.threads.com/@zeke_6973/post/DfujNmnmnYP"
+  ],
+  "branch_count": 20,
+  "branches": []
+ },
+ {
   "brand": "師園",
   "names_in_threads": {
    "師園": 5,
@@ -2225,37 +2257,6 @@
    "https://www.threads.com/@zeke_6973/post/DefIdx8AQhf"
   ],
   "branch_count": 18,
-  "branches": []
- },
- {
-  "brand": "溫州大餛飩",
-  "names_in_threads": {
-   "溫州大餛飩": 5
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "author:recommend": 1,
-   "other_user:mixed": 1,
-   "other_user:negative": 1,
-   "author:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": true,
-  "items": [],
-  "dishes": [],
-  "comment": "我也觉得还可以",
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-14T14:18:28Z",
-  "last_seen": "2026-11-14T17:07:17Z",
-  "mentions": 5,
-  "sources": [
-   "https://www.threads.com/@mason1189/post/Dfuiznmo37X",
-   "https://www.threads.com/@moon_moon169/post/DfutH-lAdEo",
-   "https://www.threads.com/@ohnicethunder/post/DfuZzfnE2Xa",
-   "https://www.threads.com/@zeke_6973/post/DfuhMtLAQcZ",
-   "https://www.threads.com/@zeke_6973/post/DfujNmnmnYP"
-  ],
-  "branch_count": 20,
   "branches": []
  },
  {
@@ -2825,17 +2826,8 @@
    "https://www.threads.com/@zeke_6973/post/DdYnRFIoBJb",
    "https://www.threads.com/@zeke_6973/post/De7OXuAAYze"
   ],
-  "branch_count": 3,
+  "branch_count": 2,
   "branches": [
-   {
-    "id": "9425501111785597506",
-    "cid": "9425501111785597506",
-    "name": "師園鹽酥雞(板橋店)",
-    "address": "220新北市板橋區福丘里重慶路37-1號",
-    "lat": 25.0077031,
-    "lng": 121.4613911,
-    "maps_url": "https://maps.google.com/?cid=9425501111785597506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
    {
     "id": "9809195174459561477",
     "cid": "9809195174459561477",
@@ -2941,8 +2933,8 @@
   },
   "stance": {
    "author:question": 1,
-   "other_user:recommend": 1,
-   "other_user:mention": 1
+   "other_user:mention": 1,
+   "other_user:recommend": 1
   },
   "experience": "visited",
   "author_recommends": false,
@@ -2959,6 +2951,40 @@
   ],
   "branch_count": 20,
   "branches": []
+ },
+ {
+  "brand": "霧都",
+  "names_in_threads": {
+   "霧都": 3
+  },
+  "stance": {
+   "other_user:recommend": 3
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-10-14T19:28:50Z",
+  "last_seen": "2026-12-05T15:27:01Z",
+  "mentions": 3,
+  "sources": [
+   "https://www.threads.com/@hyyyy_0422/post/DgkmV7xmnBh",
+   "https://www.threads.com/@jnn0523/post/DefIrqCk1Fp",
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 1,
+  "branches": [
+   {
+    "id": "6485332866339248146",
+    "cid": "6485332866339248146",
+    "name": "霧都老火鍋(大墩店)",
+    "address": "40857臺中市南屯區大興里大墩路28號",
+    "lat": 24.137534100000003,
+    "lng": 120.65004230000001,
+    "maps_url": "https://maps.google.com/?cid=6485332866339248146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "老爹炸鸡",
@@ -3286,6 +3312,50 @@
   "branches": []
  },
  {
+  "brand": "湯棧",
+  "names_in_threads": {
+   "湯棧": 3
+  },
+  "stance": {
+   "other_user:mention": 1,
+   "other_user:recommend": 2
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-25T17:43:44Z",
+  "last_seen": "2026-12-05T15:05:08Z",
+  "mentions": 3,
+  "sources": [
+   "https://www.threads.com/@lcc.91/post/Dgkcxx9E2Sk",
+   "https://www.threads.com/@ppppplovetzu/post/DgLGCoymegm",
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "7240415808187134202",
+    "cid": "7240415808187134202",
+    "name": "湯棧 公益店",
+    "address": "408臺中市南屯區溝墘里公益路二段248號",
+    "lat": 24.1511334,
+    "lng": 120.64474479999998,
+    "maps_url": "https://maps.google.com/?cid=7240415808187134202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "18393998846576191713",
+    "cid": "18393998846576191713",
+    "name": "湯棧 中清店",
+    "address": "406臺中市北屯區新平里中清路二段1037號",
+    "lat": 24.1901517,
+    "lng": 120.6611688,
+    "maps_url": "https://maps.google.com/?cid=18393998846576191713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
   "brand": "萬客什鍋",
   "names_in_threads": {
    "萬客什鍋": 3
@@ -3575,39 +3645,6 @@
   "branches": []
  },
  {
-  "brand": "霧都",
-  "names_in_threads": {
-   "霧都": 2
-  },
-  "stance": {
-   "other_user:recommend": 2
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-10-14T19:28:50Z",
-  "last_seen": "2026-12-05T15:27:01Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@hyyyy_0422/post/DgkmV7xmnBh",
-   "https://www.threads.com/@jnn0523/post/DefIrqCk1Fp"
-  ],
-  "branch_count": 1,
-  "branches": [
-   {
-    "id": "6485332866339248146",
-    "cid": "6485332866339248146",
-    "name": "霧都老火鍋(大墩店)",
-    "address": "40857臺中市南屯區大興里大墩路28號",
-    "lat": 24.137534100000003,
-    "lng": 120.65004230000001,
-    "maps_url": "https://maps.google.com/?cid=6485332866339248146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
   "brand": "法大炸雞",
   "names_in_threads": {
    "法大炸雞": 2
@@ -3789,6 +3826,30 @@
    "https://www.threads.com/@zeke_6973/post/DfgrlqEIBzU"
   ],
   "branch_count": 16,
+  "branches": []
+ },
+ {
+  "brand": "龜記",
+  "names_in_threads": {
+   "龜記": 2
+  },
+  "stance": {
+   "other_user:mention": 1,
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-11T14:56:11Z",
+  "last_seen": "2026-12-22T12:55:19Z",
+  "mentions": 2,
+  "sources": [
+   "https://www.threads.com/@flora_sad_1999/post/DhQGfvBDtU8",
+   "https://www.threads.com/@rengar5160/post/DfmvvL5o0n6"
+  ],
+  "branch_count": null,
   "branches": []
  },
  {
@@ -4883,6 +4944,29 @@
   "branches": []
  },
  {
+  "brand": "裕珍馨",
+  "names_in_threads": {
+   "裕珍馨": 2
+  },
+  "stance": {
+   "other_user:recommend": 2
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-23T08:08:01Z",
+  "last_seen": "2026-12-23T08:08:51Z",
+  "mentions": 2,
+  "sources": [
+   "https://www.threads.com/@meatning/post/DhSKaYyGA5E",
+   "https://www.threads.com/@mina_.0430/post/DhSKgh5gTPr"
+  ],
+  "branch_count": 12,
+  "branches": []
+ },
+ {
   "brand": "方砖厂69号炸酱面",
   "names_in_threads": {
    "方砖厂69号炸酱面": 2
@@ -4912,7 +4996,8 @@
    "阿娥": 2
   },
   "stance": {
-   "other_user:recommend": 2
+   "other_user:mention": 1,
+   "other_user:recommend": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -4927,349 +5012,6 @@
    "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ],
   "branch_count": 22,
-  "branches": []
- },
- {
-  "brand": "甘丹",
-  "names_in_threads": {
-   "甘丹": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:19:16Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 19,
-  "branches": []
- },
- {
-  "brand": "八谷",
-  "names_in_threads": {
-   "八谷": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:19:16Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 2,
-  "branches": [
-   {
-    "id": "8468052534040999005",
-    "cid": "8468052534040999005",
-    "name": "八谷 豬排 咖哩 民族店",
-    "address": "600嘉義市西區西榮里民族路621號",
-    "lat": 23.4755288,
-    "lng": 120.44523559999999,
-    "maps_url": "https://maps.google.com/?cid=8468052534040999005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "3912046564526830903",
-    "cid": "3912046564526830903",
-    "name": "八谷 豬排 咖哩 文雅店",
-    "address": "600嘉義市東區東洋新邨240號",
-    "lat": 23.4835492,
-    "lng": 120.4884819,
-    "maps_url": "https://maps.google.com/?cid=3912046564526830903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
-  "brand": "可口",
-  "names_in_threads": {
-   "可口": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:42:18Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 23,
-  "branches": []
- },
- {
-  "brand": "諸羅山",
-  "names_in_threads": {
-   "諸羅山": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:42:18Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 19,
-  "branches": []
- },
- {
-  "brand": "黃記",
-  "names_in_threads": {
-   "黃記": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [
-   "11992006360066030046",
-   "3420131550126576899",
-   "5862977349354837546"
-  ],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:42:18Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 26,
-  "branches": []
- },
- {
-  "brand": "羅家",
-  "names_in_threads": {
-   "羅家": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:42:18Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 17,
-  "branches": []
- },
- {
-  "brand": "北回",
-  "names_in_threads": {
-   "北回": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:42:18Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 15,
-  "branches": []
- },
- {
-  "brand": "桃城",
-  "names_in_threads": {
-   "桃城": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:42:18Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 19,
-  "branches": []
- },
- {
-  "brand": "阿潘肉包",
-  "names_in_threads": {
-   "阿潘肉包": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T05:42:18Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 2,
-  "branches": [
-   {
-    "id": "17375284883937475535",
-    "cid": "17375284883937475535",
-    "name": "阿潘肉包｜創始-文化店",
-    "address": "600嘉義市西區湖邊里文化路473號",
-    "lat": 23.4905887,
-    "lng": 120.4454983,
-    "maps_url": "https://maps.google.com/?cid=17375284883937475535&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "1510070021754457833",
-    "cid": "1510070021754457833",
-    "name": "阿潘肉包 中正店",
-    "address": "600嘉義市東區中央里中正路345號",
-    "lat": 23.4788495,
-    "lng": 120.4506462,
-    "maps_url": "https://maps.google.com/?cid=1510070021754457833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
-  "brand": "阿宏師火雞肉飯",
-  "names_in_threads": {
-   "阿宏師火雞肉飯": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T07:40:11Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 4,
-  "branches": [
-   {
-    "id": "13284263306335481883",
-    "cid": "13284263306335481883",
-    "name": "光華阿宏火雞肉飯總店",
-    "address": "600嘉義市東區中央里光華路108號",
-    "lat": 23.4785816,
-    "lng": 120.45222959999998,
-    "maps_url": "https://maps.google.com/?cid=13284263306335481883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "5085368528289718255",
-    "cid": "5085368528289718255",
-    "name": "阿樓師火雞肉飯",
-    "address": "600嘉義市東區民族里吳鳳北路102號",
-    "lat": 23.4768917,
-    "lng": 120.45365280000001,
-    "maps_url": "https://maps.google.com/?cid=5085368528289718255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "17220903522008167805",
-    "cid": "17220903522008167805",
-    "name": "光華阿宏火雞肉飯宵夜幫吳鳳店",
-    "address": "600嘉義市東區吳鳳北路127號",
-    "lat": 23.476873299999998,
-    "lng": 120.4533575,
-    "maps_url": "https://maps.google.com/?cid=17220903522008167805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "14489432394696159338",
-    "cid": "14489432394696159338",
-    "name": "光華阿宏火雞肉飯",
-    "address": "606嘉義縣中埔鄉和興村中山路五段943-5號",
-    "lat": 23.4533858,
-    "lng": 120.45984279999998,
-    "maps_url": "https://maps.google.com/?cid=14489432394696159338&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
-  "brand": "林聰明",
-  "names_in_threads": {
-   "林聰明": 2
-  },
-  "stance": {
-   "other_user:recommend": 1,
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-24T04:35:26Z",
-  "last_seen": "2026-12-24T07:40:11Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ],
-  "branch_count": 6,
   "branches": []
  },
  {
@@ -5416,48 +5158,6 @@
   ],
   "branch_count": 20,
   "branches": []
- },
- {
-  "brand": "湯棧",
-  "names_in_threads": {
-   "湯棧": 2
-  },
-  "stance": {
-   "other_user:recommend": 2
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-25T17:43:44Z",
-  "last_seen": "2026-12-05T14:03:26Z",
-  "mentions": 2,
-  "sources": [
-   "https://www.threads.com/@lcc.91/post/Dgkcxx9E2Sk",
-   "https://www.threads.com/@ppppplovetzu/post/DgLGCoymegm"
-  ],
-  "branch_count": 2,
-  "branches": [
-   {
-    "id": "7240415808187134202",
-    "cid": "7240415808187134202",
-    "name": "湯棧 公益店",
-    "address": "408臺中市南屯區溝墘里公益路二段248號",
-    "lat": 24.1511334,
-    "lng": 120.64474479999998,
-    "maps_url": "https://maps.google.com/?cid=7240415808187134202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
-    "id": "18393998846576191713",
-    "cid": "18393998846576191713",
-    "name": "湯棧 中清店",
-    "address": "406臺中市北屯區新平里中清路二段1037號",
-    "lat": 24.1901517,
-    "lng": 120.6611688,
-    "maps_url": "https://maps.google.com/?cid=18393998846576191713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
  },
  {
   "brand": "雞柳大人",
@@ -6386,28 +6086,6 @@
   "brand": "鶴茶樓",
   "names_in_threads": {
    "鶴茶樓": 1
-  },
-  "stance": {
-   "other_user:mention": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-11T14:56:11Z",
-  "last_seen": "2026-11-11T14:56:11Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@rengar5160/post/DfmvvL5o0n6"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
-  "brand": "龜記",
-  "names_in_threads": {
-   "龜記": 1
   },
   "stance": {
    "other_user:mention": 1
@@ -7488,7 +7166,7 @@
   "sources": [
    "https://www.threads.com/@ylsbzytz.___/post/DgLGSMTEoX8"
   ],
-  "branch_count": 9,
+  "branch_count": 10,
   "branches": []
  },
  {
@@ -7554,7 +7232,7 @@
   "sources": [
    "https://www.threads.com/@gen_ming_su/post/DgLZ8IGkwHQ"
   ],
-  "branch_count": 5,
+  "branch_count": 4,
   "branches": [
    {
     "id": "17657759097903049234",
@@ -7584,15 +7262,6 @@
     "maps_url": "https://maps.google.com/?cid=13945525258666290537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    {
-    "id": "1552459218788433092",
-    "cid": "1552459218788433092",
-    "name": "品佳豆花",
-    "address": "500彰化縣彰化市復興里竹和路200巷71號",
-    "lat": 24.0814229,
-    "lng": 120.56348159999999,
-    "maps_url": "https://maps.google.com/?cid=1552459218788433092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   },
-   {
     "id": "9170311822004422345",
     "cid": "9170311822004422345",
     "name": "佳佳豆漿",
@@ -7602,6 +7271,28 @@
     "maps_url": "https://maps.google.com/?cid=9170311822004422345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    }
   ]
+ },
+ {
+  "brand": "紅蟳薑母鴨",
+  "names_in_threads": {
+   "紅蟳薑母鴨": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-26T13:23:24Z",
+  "last_seen": "2026-11-26T13:23:24Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@will.i.am_dly/post/DgNNCsfGNFM"
+  ],
+  "branch_count": 6,
+  "branches": []
  },
  {
   "brand": "慶豐包子舖",
@@ -8465,7 +8156,7 @@
   "sources": [
    "https://www.threads.com/@myoverthinking___/post/DfXAV12gfG2"
   ],
-  "branch_count": 20,
+  "branch_count": 19,
   "branches": []
  },
  {
@@ -8690,7 +8381,7 @@
   "sources": [
    "https://www.threads.com/@okkar1__/post/DgIX4jyEtqy"
   ],
-  "branch_count": 4,
+  "branch_count": 5,
   "branches": [
    {
     "id": "12774997593594409414",
@@ -8709,6 +8400,15 @@
     "lat": 25.0544653,
     "lng": 121.59625609999999,
     "maps_url": "https://maps.google.com/?cid=13740064721896253162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "15739633985118053862",
+    "cid": "15739633985118053862",
+    "name": "楊國福麻辣燙",
+    "address": "100臺北市中正區吉祥里八德路一段50號4樓",
+    "lat": 25.043827399999998,
+    "lng": 121.53109219999999,
+    "maps_url": "https://maps.google.com/?cid=15739633985118053862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    },
    {
     "id": "12741641621504845463",
@@ -8958,7 +8658,7 @@
   "sources": [
    "https://www.threads.com/@yun_1010_/post/DgVMI5Ynbor"
   ],
-  "branch_count": 7,
+  "branch_count": 8,
   "branches": []
  },
  {
@@ -9051,6 +8751,288 @@
   ],
   "branch_count": 20,
   "branches": []
+ },
+ {
+  "brand": "丹比諾",
+  "names_in_threads": {
+   "丹比諾": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T15:05:08Z",
+  "last_seen": "2026-12-05T15:05:08Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "3025053650278040413",
+    "cid": "3025053650278040413",
+    "name": "丹比諾 LaLaport台中店",
+    "address": "40154臺中市東區泉源里進德路600號北館5F",
+    "lat": 24.135762,
+    "lng": 120.69255099999998,
+    "maps_url": "https://maps.google.com/?cid=3025053650278040413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "9310882369901543841",
+    "cid": "9310882369901543841",
+    "name": "Dambino丹比諾 手工義大利麵.披薩 竹北店",
+    "address": "302新竹縣竹北市文化里文信路189號",
+    "lat": 24.831474,
+    "lng": 121.0155142,
+    "maps_url": "https://maps.google.com/?cid=9310882369901543841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "Voyage酒徒",
+  "names_in_threads": {
+   "Voyage酒徒": 1
+  },
+  "stance": {
+   "other_user:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T15:05:08Z",
+  "last_seen": "2026-12-05T15:05:08Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "15945890687182968595",
+    "cid": "15945890687182968595",
+    "name": "Voyage Bar & Bistro 酒途",
+    "address": "403臺中市西區精明一街64號",
+    "lat": 24.156102999999998,
+    "lng": 120.65543100000001,
+    "maps_url": "https://maps.google.com/?cid=15945890687182968595&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "12964025171968211724",
+    "cid": "12964025171968211724",
+    "name": "Zone by Voyage",
+    "address": "434臺中市龍井區新東里新興路3巷4號1樓",
+    "lat": 24.181096600000004,
+    "lng": 120.59204629999999,
+    "maps_url": "https://maps.google.com/?cid=12964025171968211724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "富鼎旺",
+  "names_in_threads": {
+   "富鼎旺": 1
+  },
+  "stance": {
+   "other_user:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T15:05:08Z",
+  "last_seen": "2026-12-05T15:05:08Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "3957227401987166132",
+    "cid": "3957227401987166132",
+    "name": "富鼎旺豬腳-中正店",
+    "address": "400臺中市中區中華里臺灣大道一段560號",
+    "lat": 24.145248799999997,
+    "lng": 120.67659019999999,
+    "maps_url": "https://maps.google.com/?cid=3957227401987166132&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "8193304124565910896",
+    "cid": "8193304124565910896",
+    "name": "富鼎旺豬腳-東興店",
+    "address": "408臺中市南屯區大誠里東興路二段120號",
+    "lat": 24.139359,
+    "lng": 120.65319179999999,
+    "maps_url": "https://maps.google.com/?cid=8193304124565910896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "Phase Coffee Roasters",
+  "names_in_threads": {
+   "Phase Coffee Roasters": 1
+  },
+  "stance": {
+   "other_user:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T15:05:08Z",
+  "last_seen": "2026-12-05T15:05:08Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 3,
+  "branches": [
+   {
+    "id": "5525236978207553119",
+    "cid": "5525236978207553119",
+    "name": "Phase Coffee Roasters 中區中山店",
+    "address": "400臺中市中區中山路119號",
+    "lat": 24.1397913,
+    "lng": 120.6808538,
+    "maps_url": "https://maps.google.com/?cid=5525236978207553119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "6784815815653869302",
+    "cid": "6784815815653869302",
+    "name": "Phase Coffee Roasters x 碧月Dessert 勤美術館店",
+    "address": "403臺中市西區忠明里館前路79號",
+    "lat": 24.1523744,
+    "lng": 120.66409240000002,
+    "maps_url": "https://maps.google.com/?cid=6784815815653869302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "6284559897188159210",
+    "cid": "6284559897188159210",
+    "name": "Phase Coffee Roasters 北屯水湳店",
+    "address": "406臺中市北屯區新平里中清路二段903號一樓",
+    "lat": 24.187818699999998,
+    "lng": 120.6625579,
+    "maps_url": "https://maps.google.com/?cid=6284559897188159210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "哈頓先生",
+  "names_in_threads": {
+   "哈頓先生": 1
+  },
+  "stance": {
+   "other_user:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T15:05:08Z",
+  "last_seen": "2026-12-05T15:05:08Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "12754857541955763967",
+    "cid": "12754857541955763967",
+    "name": "HATTON哈頓先生 中港店",
+    "address": "407臺中市西屯區惠來里臺灣大道三段278號",
+    "lat": 24.1655911,
+    "lng": 120.64492359999998,
+    "maps_url": "https://maps.google.com/?cid=12754857541955763967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "15964445178807858308",
+    "cid": "15964445178807858308",
+    "name": "HATTON哈頓先生 重慶店",
+    "address": "407臺中市西屯區何德里重慶路114號",
+    "lat": 24.1657507,
+    "lng": 120.6561735,
+    "maps_url": "https://maps.google.com/?cid=15964445178807858308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "嘉良冰鎮",
+  "names_in_threads": {
+   "嘉良冰鎮": 1
+  },
+  "stance": {
+   "other_user:mention": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T15:05:08Z",
+  "last_seen": "2026-12-05T15:05:08Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@vikingsowner/post/Dgkj1u6kngx"
+  ],
+  "branch_count": 5,
+  "branches": [
+   {
+    "id": "18170315686669377932",
+    "cid": "18170315686669377932",
+    "name": "嘉良冰鎮-太平二店",
+    "address": "41144臺中市太平區太平路623號",
+    "lat": 24.1263149,
+    "lng": 120.711518,
+    "maps_url": "https://maps.google.com/?cid=18170315686669377932&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "9327445962725971990",
+    "cid": "9327445962725971990",
+    "name": "嘉良冰鎮-旗艦總店@xak2534e",
+    "address": "411028臺中市太平區新吉里中山路三段96號",
+    "lat": 24.149084499999997,
+    "lng": 120.71965120000002,
+    "maps_url": "https://maps.google.com/?cid=9327445962725971990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "8110334192593979961",
+    "cid": "8110334192593979961",
+    "name": "嘉良冰鎮-北平外帶店-北屯古早味剉冰|人氣冰店|手工芋圓.湯圓|手工豆花|推薦紅豆湯|燒仙草推薦",
+    "address": "406臺中市北屯區平德里北平路三段68號",
+    "lat": 24.171027499999997,
+    "lng": 120.68176919999999,
+    "maps_url": "https://maps.google.com/?cid=8110334192593979961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "9734089448761512467",
+    "cid": "9734089448761512467",
+    "name": "嘉良冰鎮-新平外帶創始店-太平古早味剉冰|雪花冰首選|在地推薦冰店|手工豆花|推薦紅豆湯|燒仙草推薦|手工芋圓|必吃豆花店",
+    "address": "411臺中市太平區新吉里新平路三段63號",
+    "lat": 24.1501564,
+    "lng": 120.7197605,
+    "maps_url": "https://maps.google.com/?cid=9734089448761512467&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "15738854005095303478",
+    "cid": "15738854005095303478",
+    "name": "嘉良冰鎮-梅亭參店",
+    "address": "404臺中市北區建興里梅亭街260號",
+    "lat": 24.1604487,
+    "lng": 120.6813842,
+    "maps_url": "https://maps.google.com/?cid=15738854005095303478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "花一番炸豬排",
@@ -9212,7 +9194,7 @@
    "品嘉茶餐廳": 1
   },
   "stance": {
-   "other_user:mention": 1
+   "other_user:recommend": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -9796,6 +9778,28 @@
   "branches": []
  },
  {
+  "brand": "新東陽",
+  "names_in_threads": {
+   "新東陽": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-20T09:51:01Z",
+  "last_seen": "2026-12-20T09:51:01Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@peter_aj1991/post/DhKn0MYE6qT"
+  ],
+  "branch_count": 20,
+  "branches": []
+ },
+ {
   "brand": "石二鍋",
   "names_in_threads": {
    "石二鍋": 1
@@ -9895,7 +9899,7 @@
    "千雲": 1
   },
   "stance": {
-   "other_user:recommend": 1
+   "other_user:question": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -9938,6 +9942,72 @@
     "maps_url": "https://maps.google.com/?cid=15321740723311591859&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    }
   ]
+ },
+ {
+  "brand": "輕井澤",
+  "names_in_threads": {
+   "輕井澤": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-20T17:30:55Z",
+  "last_seen": "2026-12-20T17:30:55Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@rabbitfood0528/post/DhLccnfna2v"
+  ],
+  "branch_count": 16,
+  "branches": []
+ },
+ {
+  "brand": "UG",
+  "names_in_threads": {
+   "UG": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-21T11:51:26Z",
+  "last_seen": "2026-12-21T11:51:26Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@pmp3132001/post/DhNaZEImlQl"
+  ],
+  "branch_count": 20,
+  "branches": []
+ },
+ {
+  "brand": "水巷茶弄",
+  "names_in_threads": {
+   "水巷茶弄": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-22T07:59:36Z",
+  "last_seen": "2026-12-22T07:59:36Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@koala.721587/post/DhPkp5rj08h"
+  ],
+  "branch_count": 20,
+  "branches": []
  },
  {
   "brand": "藍象廷",
@@ -10008,106 +10078,6 @@
   ]
  },
  {
-  "brand": "UG",
-  "names_in_threads": {
-   "UG": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-21T11:51:26Z",
-  "last_seen": "2026-12-21T11:51:26Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@pmp3132001/post/DhNaZEImlQl"
-  ],
-  "branch_count": 20,
-  "branches": []
- },
- {
-  "brand": "水巷茶弄",
-  "names_in_threads": {
-   "水巷茶弄": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-22T07:59:36Z",
-  "last_seen": "2026-12-22T07:59:36Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@koala.721587/post/DhPkp5rj08h"
-  ],
-  "branch_count": 20,
-  "branches": []
- },
- {
-  "brand": "基隆全家福",
-  "names_in_threads": {
-   "基隆全家福": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-12-22T06:28:43Z",
-  "last_seen": "2026-12-22T06:28:43Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@lynn.chiu777/post/DhPaQNCBB7g"
-  ],
-  "branch_count": 1,
-  "branches": [
-   {
-    "id": "7051810526796225993",
-    "cid": "7051810526796225993",
-    "name": "基隆全家福海鮮餐廳 大溪分店",
-    "address": "335桃園市大溪區瑞興里瑞安路一段308號",
-    "lat": 24.885059,
-    "lng": 121.2801686,
-    "maps_url": "https://maps.google.com/?cid=7051810526796225993&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-   }
-  ]
- },
- {
-  "brand": "義美",
-  "names_in_threads": {
-   "義美食品": 1
-  },
-  "stance": {
-   "other_user:recommend": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [
-   "17789134861301005068"
-  ],
-  "first_seen": "2026-12-23T08:28:56Z",
-  "last_seen": "2026-12-23T08:28:56Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@wei_shen_hung/post/DhSMzk4n7o-"
-  ],
-  "branch_count": null,
-  "branches": []
- },
- {
   "brand": "潇湘阁",
   "names_in_threads": {
    "潇湘阁": 1
@@ -10128,6 +10098,110 @@
   ],
   "branch_count": 10,
   "branches": []
+ },
+ {
+  "brand": "郭家",
+  "names_in_threads": {
+   "郭家": 1
+  },
+  "stance": {
+   "other_user:negative": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T10:22:18Z",
+  "last_seen": "2026-12-24T10:22:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@soaz_shan/post/DhU-kzMEvJD"
+  ],
+  "branch_count": 17,
+  "branches": []
+ },
+ {
+  "brand": "豆豆小籠湯包",
+  "names_in_threads": {
+   "豆豆小籠湯包": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T11:24:05Z",
+  "last_seen": "2026-12-24T11:24:05Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@47talk_2020/post/DhVFpWnmDBy"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "12268777556395095391",
+    "cid": "12268777556395095391",
+    "name": "豆豆 小籠湯包、蒸餃",
+    "address": "600嘉義市東區芳安路229號",
+    "lat": 23.468255,
+    "lng": 120.45937979999998,
+    "maps_url": "https://maps.google.com/?cid=12268777556395095391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "12859011597452902730",
+    "cid": "12859011597452902730",
+    "name": "豆豆小籠湯包（新豆豆）",
+    "address": "600嘉義市東區中央里公明路235號",
+    "lat": 23.479756,
+    "lng": 120.4528957,
+    "maps_url": "https://maps.google.com/?cid=12859011597452902730&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "八谷炸豬排",
+  "names_in_threads": {
+   "八谷炸豬排": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T11:24:05Z",
+  "last_seen": "2026-12-24T11:24:05Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@47talk_2020/post/DhVFpWnmDBy"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "8468052534040999005",
+    "cid": "8468052534040999005",
+    "name": "八谷 豬排 咖哩 民族店",
+    "address": "600嘉義市西區西榮里民族路621號",
+    "lat": 23.4755288,
+    "lng": 120.44523559999999,
+    "maps_url": "https://maps.google.com/?cid=8468052534040999005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "3912046564526830903",
+    "cid": "3912046564526830903",
+    "name": "八谷 豬排 咖哩 文雅店",
+    "address": "600嘉義市東區東洋新邨240號",
+    "lat": 23.4835492,
+    "lng": 120.4884819,
+    "maps_url": "https://maps.google.com/?cid=3912046564526830903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
  },
  {
   "brand": "貳虎",
@@ -10178,6 +10252,327 @@
     "maps_url": "https://maps.google.com/?cid=7335887620616666607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
    }
   ]
+ },
+ {
+  "brand": "甘丹",
+  "names_in_threads": {
+   "甘丹": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:19:16Z",
+  "last_seen": "2026-12-24T05:19:16Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74"
+  ],
+  "branch_count": 19,
+  "branches": []
+ },
+ {
+  "brand": "八谷",
+  "names_in_threads": {
+   "八谷": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:19:16Z",
+  "last_seen": "2026-12-24T05:19:16Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "8468052534040999005",
+    "cid": "8468052534040999005",
+    "name": "八谷 豬排 咖哩 民族店",
+    "address": "600嘉義市西區西榮里民族路621號",
+    "lat": 23.4755288,
+    "lng": 120.44523559999999,
+    "maps_url": "https://maps.google.com/?cid=8468052534040999005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "3912046564526830903",
+    "cid": "3912046564526830903",
+    "name": "八谷 豬排 咖哩 文雅店",
+    "address": "600嘉義市東區東洋新邨240號",
+    "lat": 23.4835492,
+    "lng": 120.4884819,
+    "maps_url": "https://maps.google.com/?cid=3912046564526830903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "可口",
+  "names_in_threads": {
+   "可口": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:42:18Z",
+  "last_seen": "2026-12-24T05:42:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ],
+  "branch_count": 23,
+  "branches": []
+ },
+ {
+  "brand": "諸羅山",
+  "names_in_threads": {
+   "諸羅山": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:42:18Z",
+  "last_seen": "2026-12-24T05:42:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ],
+  "branch_count": 19,
+  "branches": []
+ },
+ {
+  "brand": "黃記",
+  "names_in_threads": {
+   "黃記": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [
+   "11992006360066030046",
+   "3420131550126576899",
+   "5862977349354837546"
+  ],
+  "first_seen": "2026-12-24T05:42:18Z",
+  "last_seen": "2026-12-24T05:42:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ],
+  "branch_count": 26,
+  "branches": []
+ },
+ {
+  "brand": "羅家",
+  "names_in_threads": {
+   "羅家": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:42:18Z",
+  "last_seen": "2026-12-24T05:42:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ],
+  "branch_count": 17,
+  "branches": []
+ },
+ {
+  "brand": "北回",
+  "names_in_threads": {
+   "北回": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:42:18Z",
+  "last_seen": "2026-12-24T05:42:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ],
+  "branch_count": 15,
+  "branches": []
+ },
+ {
+  "brand": "桃城",
+  "names_in_threads": {
+   "桃城": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:42:18Z",
+  "last_seen": "2026-12-24T05:42:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ],
+  "branch_count": 19,
+  "branches": []
+ },
+ {
+  "brand": "阿潘肉包",
+  "names_in_threads": {
+   "阿潘肉包": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T05:42:18Z",
+  "last_seen": "2026-12-24T05:42:18Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "17375284883937475535",
+    "cid": "17375284883937475535",
+    "name": "阿潘肉包｜創始-文化店",
+    "address": "600嘉義市西區湖邊里文化路473號",
+    "lat": 23.4905887,
+    "lng": 120.4454983,
+    "maps_url": "https://maps.google.com/?cid=17375284883937475535&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "1510070021754457833",
+    "cid": "1510070021754457833",
+    "name": "阿潘肉包 中正店",
+    "address": "600嘉義市東區中央里中正路345號",
+    "lat": 23.4788495,
+    "lng": 120.4506462,
+    "maps_url": "https://maps.google.com/?cid=1510070021754457833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "阿宏師火雞肉飯",
+  "names_in_threads": {
+   "阿宏師火雞肉飯": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T07:40:11Z",
+  "last_seen": "2026-12-24T07:40:11Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8"
+  ],
+  "branch_count": 4,
+  "branches": [
+   {
+    "id": "13284263306335481883",
+    "cid": "13284263306335481883",
+    "name": "光華阿宏火雞肉飯總店",
+    "address": "600嘉義市東區中央里光華路108號",
+    "lat": 23.4785816,
+    "lng": 120.45222959999998,
+    "maps_url": "https://maps.google.com/?cid=13284263306335481883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "5085368528289718255",
+    "cid": "5085368528289718255",
+    "name": "阿樓師火雞肉飯",
+    "address": "600嘉義市東區民族里吳鳳北路102號",
+    "lat": 23.4768917,
+    "lng": 120.45365280000001,
+    "maps_url": "https://maps.google.com/?cid=5085368528289718255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "17220903522008167805",
+    "cid": "17220903522008167805",
+    "name": "光華阿宏火雞肉飯宵夜幫吳鳳店",
+    "address": "600嘉義市東區吳鳳北路127號",
+    "lat": 23.476873299999998,
+    "lng": 120.4533575,
+    "maps_url": "https://maps.google.com/?cid=17220903522008167805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "14489432394696159338",
+    "cid": "14489432394696159338",
+    "name": "光華阿宏火雞肉飯",
+    "address": "606嘉義縣中埔鄉和興村中山路五段943-5號",
+    "lat": 23.4533858,
+    "lng": 120.45984279999998,
+    "maps_url": "https://maps.google.com/?cid=14489432394696159338&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   }
+  ]
+ },
+ {
+  "brand": "林聰明",
+  "names_in_threads": {
+   "林聰明": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-24T07:40:11Z",
+  "last_seen": "2026-12-24T07:40:11Z",
+  "mentions": 1,
+  "sources": [
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8"
+  ],
+  "branch_count": 6,
+  "branches": []
  },
  {
   "brand": "LOUISA COFFEE",

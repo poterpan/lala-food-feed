@@ -17,6 +17,22 @@
   }
  },
  {
+  "key": "taiwan|濱壽司||",
+  "query": "滨寿司",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 6,
+  "by_author": true,
+  "candidate": {
+   "name": "はま寿司 基隆店",
+   "address": "200005基隆市仁愛區仁德里仁二路236號3樓",
+   "cid": "7858276732548369766",
+   "place_id": "ChIJdV_kyD9OXTQRZk1Dpg01Dm0",
+   "maps": "https://maps.google.com/?cid=7858276732548369766"
+  }
+ },
+ {
   "key": "taiwan|花小小新疆炒米粉||",
   "query": "花小小新疆炒米粉",
   "reasons": [
@@ -163,22 +179,6 @@
   }
  },
  {
-  "key": "taiwan|紅花鹹水雞||鹽水",
-  "query": "紅花鹹水雞 鹽水",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "阿二麻辣鹹水雞",
-   "address": "100臺北市中正區水源里羅斯福路四段90巷6號北投紅茶斜對面",
-   "cid": "1256710670104575905",
-   "place_id": "ChIJkRByw4qpQjQRob8GNbK7cBE",
-   "maps": "https://maps.google.com/?cid=1256710670104575905"
-  }
- },
- {
   "key": "taiwan|蘋果溫蛋糕||",
   "query": "蘋果溫蛋糕",
   "reasons": [
@@ -192,6 +192,22 @@
    "cid": "6510584573299063627",
    "place_id": "ChIJJ3wAgFbZaDQRS_ugwyw-Wlo",
    "maps": "https://maps.google.com/?cid=6510584573299063627"
+  }
+ },
+ {
+  "key": "taiwan|阿爸的芋圓||羅東運動公園",
+  "query": "阿爸的芋圓 羅東運動公園 羅東",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 2,
+  "by_author": true,
+  "candidate": {
+   "name": "阿爸の芋圓 興南店",
+   "address": "235新北市中和區興南里信義街7號",
+   "cid": "2228519890200013467",
+   "place_id": "ChIJMbERLwADaDQRm6pDbghL7R4",
+   "maps": "https://maps.google.com/?cid=2228519890200013467"
   }
  },
  {
@@ -548,22 +564,6 @@
   }
  },
  {
-  "key": "taiwan|安南河粉||嘉義",
-  "query": "安南河粉 嘉義 新港",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 3,
-  "by_author": false,
-  "candidate": {
-   "name": "安南河粉",
-   "address": "600嘉義市東區中山里安樂街158號",
-   "cid": "9489112925034402420",
-   "place_id": "ChIJPzacHjWUbjQRdFI-Cu4ZsIM",
-   "maps": "https://maps.google.com/?cid=9489112925034402420"
-  }
- },
- {
   "key": "taiwan|十巷咖哩||大安",
   "query": "十巷咖哩 大安",
   "reasons": [
@@ -692,6 +692,22 @@
   }
  },
  {
+  "key": "taiwan|泰順水果行||泰順街",
+  "query": "泰順水果行 泰順街",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "泰順水果行",
+   "address": "106臺北市大安區龍坡里泰順街9之1號",
+   "cid": "11837979892417179352",
+   "place_id": "ChIJMdwrXvWpQjQR2C6-6f3zSKQ",
+   "maps": "https://maps.google.com/?cid=11837979892417179352"
+  }
+ },
+ {
   "key": "taiwan|甜先生||龍山寺站",
   "query": "甜先生 龍山寺站",
   "reasons": [
@@ -705,150 +721,6 @@
    "cid": "18201911495117352705",
    "place_id": "ChIJ3R-aLa-pQjQRAa-RIxEumvw",
    "maps": "https://maps.google.com/?cid=18201911495117352705"
-  }
- },
- {
-  "key": "taiwan|豆豆小籠湯包||嘉義",
-  "query": "豆豆小籠湯包 嘉義 新港",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "豆豆小籠湯包（新豆豆）",
-   "address": "600嘉義市東區中央里公明路235號",
-   "cid": "12859011597452902730",
-   "place_id": "ChIJYxlmNwCVbjQRSgHP_OpidLI",
-   "maps": "https://maps.google.com/?cid=12859011597452902730"
-  }
- },
- {
-  "key": "taiwan|米半鐵板燒||嘉義",
-  "query": "米半鐵板燒 嘉義 新港",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "米半 鐵板料理",
-   "address": "600嘉義市西區國華里文化路297巷1號",
-   "cid": "15351365174709986323",
-   "place_id": "ChIJJ897b9yVbjQREyTkl0oBC9U",
-   "maps": "https://maps.google.com/?cid=15351365174709986323"
-  }
- },
- {
-  "key": "taiwan|初仨食炸豬排||嘉義",
-  "query": "初·仨食炸豬排 嘉義 新港",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "初·仨食",
-   "address": "600嘉義市西區西榮里蘭井街361號",
-   "cid": "5860158968645761693",
-   "place_id": "ChIJa9ESNhyVbjQRnTpzlYh3U1E",
-   "maps": "https://maps.google.com/?cid=5860158968645761693"
-  }
- },
- {
-  "key": "taiwan|綠洲早午餐||嘉義",
-  "query": "綠洲早午餐 嘉義 新港",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "綠洲oasis",
-   "address": "600嘉義市東區過溝里蘭井街161號",
-   "cid": "17423788297780110091",
-   "place_id": "ChIJW6BvSReVbjQRC6PKQiS7zfE",
-   "maps": "https://maps.google.com/?cid=17423788297780110091"
-  }
- },
- {
-  "key": "taiwan|阿進土產牛肉湯||嘉義",
-  "query": "阿進土產牛肉湯 嘉義 新港",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "阿進土產牛肉湯",
-   "address": "600嘉義市西區國華里民生北路344號",
-   "cid": "6105160090729632693",
-   "place_id": "ChIJUVjWly2UbjQRtdPUiMHiuVQ",
-   "maps": "https://maps.google.com/?cid=6105160090729632693"
-  }
- },
- {
-  "key": "taiwan|山腳甜食||嘉義",
-  "query": "山腳甜食 嘉義 新港",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "山腳甜食",
-   "address": "600嘉義市西區書院里蘭井街431號",
-   "cid": "120283538321561030",
-   "place_id": "ChIJHaCbqeeVbjQRxtX7pT1VqwE",
-   "maps": "https://maps.google.com/?cid=120283538321561030"
-  }
- },
- {
-  "key": "taiwan|體育館海鮮碳烤||嘉義",
-  "query": "體育館海鮮碳烤 嘉義 新港",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "體育館海鮮碳烤",
-   "address": "600嘉義市東區朝陽里垂楊路34號",
-   "cid": "10023533971105427033",
-   "place_id": "ChIJ2SrpSUiUbjQRWa7MLQq_Gos",
-   "maps": "https://maps.google.com/?cid=10023533971105427033"
-  }
- },
- {
-  "key": "taiwan|榮興茶行||嘉義",
-  "query": "榮興茶行 嘉義",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "榮興茶行",
-   "address": "600嘉義市西區新富里民族路601號",
-   "cid": "8762089595732252247",
-   "place_id": "ChIJsRFlYSWUbjQRV1bEUxAymXk",
-   "maps": "https://maps.google.com/?cid=8762089595732252247"
-  }
- },
- {
-  "key": "taiwan|桔吉力早餐||嘉義",
-  "query": "桔吉力早餐 嘉義 國華街",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "桔吉力早餐",
-   "address": "600嘉義市西區培元里仁愛路344號",
-   "cid": "8113263844778189480",
-   "place_id": "ChIJ0yHQFSSUbjQRqCIGHXsamHA",
-   "maps": "https://maps.google.com/?cid=8113263844778189480"
   }
  },
  {
@@ -1060,6 +932,22 @@
   }
  },
  {
+  "key": "taiwan|咖哩88||世新大學",
+  "query": "咖哩88 世新大学",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "PHO88越南河粉",
+   "address": "105臺北市松山區敦化里八德路三段12巷51弄1號",
+   "cid": "14816155979399666225",
+   "place_id": "ChIJ22rmcMOrQjQRMZrlKF2Pnc0",
+   "maps": "https://maps.google.com/?cid=14816155979399666225"
+  }
+ },
+ {
   "key": "taiwan|鼎泰豐||礁溪",
   "query": "鼎泰豐 礁溪 羅東",
   "reasons": [
@@ -1108,6 +996,22 @@
   }
  },
  {
+  "key": "taiwan|員山魚丸米粉||市場",
+  "query": "員山魚丸米粉 市場",
+  "reasons": [
+   "decision_target_changed"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": null,
+   "address": null,
+   "cid": null,
+   "place_id": null,
+   "maps": null
+  }
+ },
+ {
   "key": "taiwan|鮮茶道||礁溪",
   "query": "鮮茶道 礁溪",
   "reasons": [
@@ -1121,6 +1025,22 @@
    "cid": "14997812539761922365",
    "place_id": "ChIJA13zFeH7ZzQRPZFoCAvvItA",
    "maps": "https://maps.google.com/?cid=14997812539761922365"
+  }
+ },
+ {
+  "key": "taiwan|黑人鼎邊挫||桃園夜市",
+  "query": "黑人鼎邊挫 桃園夜市",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "黑人鐤邊趖",
+   "address": "330桃園市桃園區東埔里正康二街122號",
+   "cid": "16110509291590067948",
+   "place_id": "ChIJjTik1qofaDQR7Cbb89cGlN8",
+   "maps": "https://maps.google.com/?cid=16110509291590067948"
   }
  },
  {
@@ -1316,8 +1236,24 @@
   }
  },
  {
-  "key": "taiwan|樂群街蚵仔粥||台中市區",
-  "query": "樂群街蚵仔粥 台中市區 樂群街",
+  "key": "taiwan|重慶路土魠魚羹||重慶路",
+  "query": "重慶路土魠魚羹 重慶路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "家常便當．𩵚魠魚羹",
+   "address": "407臺中市西屯區何仁里重慶路249號",
+   "cid": "6771700989051952937",
+   "place_id": "ChIJ39-i3SkWaTQRKV-a6Svq-V0",
+   "maps": "https://maps.google.com/?cid=6771700989051952937"
+  }
+ },
+ {
+  "key": "taiwan|樂群街蚵仔粥||樂群街",
+  "query": "樂群街蚵仔粥 樂群街",
   "reasons": [
    "weak_name"
   ],
@@ -1332,8 +1268,8 @@
   }
  },
  {
-  "key": "taiwan|綏遠路蚵仔大腸麵線||台中市區",
-  "query": "綏遠路蚵仔大腸麵線 台中市區 綏遠路",
+  "key": "taiwan|綏遠路蚵仔大腸麵線||綏遠路",
+  "query": "綏遠路蚵仔大腸麵線 綏遠路",
   "reasons": [
    "weak_name"
   ],
@@ -1349,7 +1285,7 @@
  },
  {
   "key": "taiwan|一中街炭烤雞排||一中街",
-  "query": "一中街炭烤雞排 一中街 一中",
+  "query": "一中街炭烤雞排 一中街",
   "reasons": [
    "weak_name"
   ],
@@ -1365,7 +1301,7 @@
  },
  {
   "key": "taiwan|多多茶坊||一中街",
-  "query": "多多茶坊 一中街 一中",
+  "query": "多多茶坊 一中街",
   "reasons": [
    "not_food_type"
   ],
@@ -1377,6 +1313,22 @@
    "cid": "12423360984458838767",
    "place_id": "ChIJ60km_mg9aTQR78IdW_6kaKw",
    "maps": "https://maps.google.com/?cid=12423360984458838767"
+  }
+ },
+ {
+  "key": "taiwan|發哥現烤||旱溪夜市",
+  "query": "發哥現烤 旱溪夜市",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "發哥現烤",
+   "address": "401臺中市東區旱溪東路一段",
+   "cid": "2114776172886003793",
+   "place_id": "ChIJySiu53s9aTQRUZBUhLkxWR0",
+   "maps": "https://maps.google.com/?cid=2114776172886003793"
   }
  },
  {
@@ -1845,8 +1797,8 @@
   }
  },
  {
-  "key": "taiwan|山本屋日式拉麵||台中",
-  "query": "山本屋日式拉麵 台中 文創園區",
+  "key": "taiwan|山本屋日式拉麵||文創園區",
+  "query": "山本屋日式拉麵 文創園區 台中",
   "reasons": [
    "area_mismatch"
   ],
@@ -2520,19 +2472,19 @@
   }
  },
  {
-  "key": "taiwan|景美湯媽||景美",
-  "query": "景美湯媽 景美",
+  "key": "taiwan|路得小火鍋||三重路",
+  "query": "路得小火鍋 三重路",
   "reasons": [
-   "weak_name"
+   "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "湯媽精緻小火鍋",
-   "address": "116臺北市文山區景東里景興路155號",
-   "cid": "17050764044093336236",
-   "place_id": "ChIJ9_LGnAaqQjQRrKovLY97oOw",
-   "maps": "https://maps.google.com/?cid=17050764044093336236"
+   "name": "路得小火鍋 新北 三重店午餐 晚餐",
+   "address": "241新北市三重區萬壽里安和路43號",
+   "cid": "6324288798752223553",
+   "place_id": "ChIJRRHF7iSpQjQRQbGbqidjxFc",
+   "maps": "https://maps.google.com/?cid=6324288798752223553"
   }
  },
  {
@@ -2582,23 +2534,6 @@
    "cid": "4471733103496006465",
    "place_id": "ChIJQeZgutqrQjQRQQs8vJDJDj4",
    "maps": "https://maps.google.com/?cid=4471733103496006465"
-  }
- },
- {
-  "key": "taiwan|誠品電影院||",
-  "query": "誠品電影院",
-  "reasons": [
-   "medium_score",
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "誠品電影院",
-   "address": "110臺北市信義區新仁里菸廠路80號B1",
-   "cid": "6028871810592208542",
-   "place_id": "ChIJq9_caL-rQjQRnva2KvjaqlM",
-   "maps": "https://maps.google.com/?cid=6028871810592208542"
   }
  },
  {
@@ -2747,22 +2682,6 @@
   }
  },
  {
-  "key": "taiwan|基隆的全家福||基隆",
-  "query": "基隆的全家福 基隆",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "全家福海鮮餐廳",
-   "address": "206基隆市七堵區永安里俊賢路49號1樓",
-   "cid": "15681576095129398917",
-   "place_id": "ChIJ2-Fl7TxSXTQRhe5xvF8moNk",
-   "maps": "https://maps.google.com/?cid=15681576095129398917"
-  }
- },
- {
   "key": "taiwan|卓莉jolly衡陽店|衡陽店|信義區",
   "query": "卓莉Jolly衡陽店 衡陽店 信義區 吳興街",
   "reasons": [
@@ -2843,19 +2762,35 @@
   }
  },
  {
-  "key": "taiwan|鹽水帥哥蕃茄||鹽水",
-  "query": "鹽水帥哥蕃茄 鹽水",
+  "key": "taiwan|玉瓏枋麻糬||彰化",
+  "query": "玉瓏枋 麻糬 彰化",
   "reasons": [
-   "medium_score"
+   "weak_name"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "鹽水區農會意遊未盡農鮮直販所",
-   "address": "737臺南市鹽水區月港里西門路21號",
-   "cid": "5626141868259159336",
-   "place_id": "ChIJSwUNp3SFbjQRKC2KeTgSFE4",
-   "maps": "https://maps.google.com/?cid=5626141868259159336"
+   "name": "玉瓏坊名產麻糬",
+   "address": "500彰化縣彰化市南瑤里民族一街28之2號",
+   "cid": "10500442956310746895",
+   "place_id": "ChIJh5V8oYc4aTQRD5cnKzwRuZE",
+   "maps": "https://maps.google.com/?cid=10500442956310746895"
+  }
+ },
+ {
+  "key": "overseas|無印良品||宜蘭",
+  "query": "無印良品 宜蘭",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "無印良品 宜蘭門市",
+   "address": "260宜蘭縣宜蘭市南門里民權路二段38巷6號1樓",
+   "cid": "2317892626755187093",
+   "place_id": "ChIJSzKXf8PkZzQRlXE9NRDPKiA",
+   "maps": "https://maps.google.com/?cid=2317892626755187093"
   }
  },
  {
@@ -2872,22 +2807,6 @@
    "cid": "5736461473155521180",
    "place_id": "ChIJEzXZfrupQjQRnBomF1EBnE8",
    "maps": "https://maps.google.com/?cid=5736461473155521180"
-  }
- },
- {
-  "key": "taiwan|一口咬烏魚子||宜蘭",
-  "query": "一口咬烏魚子 宜蘭",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "一口宜口蘇澳門市(臺灣在地伴手禮)",
-   "address": "270宜蘭縣蘇澳鎮新城里蘇新路81號",
-   "cid": "9979591108118017985",
-   "place_id": "ChIJmz680CqpQjQRwXcFGz2hfoo",
-   "maps": "https://maps.google.com/?cid=9979591108118017985"
   }
  },
  {
@@ -2940,19 +2859,19 @@
   }
  },
  {
-  "key": "taiwan|八谷炸豬排||嘉義",
-  "query": "八谷炸豬排 嘉義 新港",
+  "key": "taiwan|綠洲早午餐||嘉義",
+  "query": "綠洲早午餐 嘉義",
   "reasons": [
-   "area_mismatch"
+   "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "八谷 豬排 咖哩 民族店",
-   "address": "600嘉義市西區西榮里民族路621號",
-   "cid": "8468052534040999005",
-   "place_id": "ChIJj3PjZCWUbjQRXTTc_umQhHU",
-   "maps": "https://maps.google.com/?cid=8468052534040999005"
+   "name": "綠洲oasis",
+   "address": "600嘉義市東區過溝里蘭井街161號",
+   "cid": "17423788297780110091",
+   "place_id": "ChIJW6BvSReVbjQRC6PKQiS7zfE",
+   "maps": "https://maps.google.com/?cid=17423788297780110091"
   }
  },
  {
@@ -2972,35 +2891,19 @@
   }
  },
  {
-  "key": "taiwan|車頭火雞肉飯||嘉義",
-  "query": "車頭火雞肉飯 嘉義 火車站對面",
+  "key": "taiwan|榮興茶行||嘉義",
+  "query": "榮興茶行 嘉義",
   "reasons": [
-   "area_mismatch"
+   "not_food_type"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "嘉義車頭火雞肉飯（永香珍食堂）",
-   "address": "600嘉義市西區書院里中正路707號",
-   "cid": "2564100312866548063",
-   "place_id": "ChIJQ99uUi6UbjQRX-ngPKaDlSM",
-   "maps": "https://maps.google.com/?cid=2564100312866548063"
-  }
- },
- {
-  "key": "taiwan|三味果汁|成人街50號那間|嘉義",
-  "query": "三味果汁 成人街50號那間 嘉義 成人街",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "三味果汁｜成仁街50號｜原團隊經營",
-   "address": "600嘉義市東區成仁街50號",
-   "cid": "12477877908798537754",
-   "place_id": "ChIJfURyslCVbjQRGoCh8NhTKq0",
-   "maps": "https://maps.google.com/?cid=12477877908798537754"
+   "name": "榮興茶行",
+   "address": "600嘉義市西區新富里民族路601號",
+   "cid": "8762089595732252247",
+   "place_id": "ChIJsRFlYSWUbjQRV1bEUxAymXk",
+   "maps": "https://maps.google.com/?cid=8762089595732252247"
   }
  },
  {
@@ -3017,6 +2920,39 @@
    "cid": "15068369554163790996",
    "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
    "maps": "https://maps.google.com/?cid=15068369554163790996"
+  }
+ },
+ {
+  "key": "taiwan|韻沏好||嘉義",
+  "query": "韻沏好 嘉義",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "韻沏好醇茶專賣-嘉義民權店",
+   "address": "600嘉義市西區民權路422號",
+   "cid": "11534762610992849726",
+   "place_id": "ChIJw2V9rz-VbjQRPqOvHHu1E6A",
+   "maps": "https://maps.google.com/?cid=11534762610992849726"
+  }
+ },
+ {
+  "key": "taiwan|ug大茗||嘉義",
+  "query": "UG大茗 嘉義",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "UG嘉義文化店",
+   "address": "600嘉義市西區中央里文化路167號1樓",
+   "cid": "12430949779945117360",
+   "place_id": "ChIJHx6VfI-VbjQRsFZZfvaag6w",
+   "maps": "https://maps.google.com/?cid=12430949779945117360"
   }
  },
  {
@@ -3228,35 +3164,19 @@
   }
  },
  {
-  "key": "taiwan|泰順水果行||泰順街",
-  "query": "泰順水果行 泰順街",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "泰順水果行",
-   "address": "106臺北市大安區龍坡里泰順街9之1號",
-   "cid": "11837979892417179352",
-   "place_id": "ChIJMdwrXvWpQjQR2C6-6f3zSKQ",
-   "maps": "https://maps.google.com/?cid=11837979892417179352"
-  }
- },
- {
-  "key": "taiwan|客家自製湯圓||遼寧街",
-  "query": "客家自製湯圓 遼寧街",
+  "key": "taiwan|施家||大橋頭",
+  "query": "施家 大橋頭 延三夜市",
   "reasons": [
    "not_author_verified"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "客家自製湯圓",
-   "address": "10491臺北市中山區力行里遼寧街69號對面 遼寧夜市",
-   "cid": "7382085481402998304",
-   "place_id": "ChIJ4yUwm96rQjQRIB6YJKJvcmY",
-   "maps": "https://maps.google.com/?cid=7382085481402998304"
+   "name": "施家鮮肉湯圓",
+   "address": "103臺北市大同區隆和里延平北路三段58號1 樓",
+   "cid": "11762106661316106799",
+   "place_id": "ChIJTwEC1D6pQjQRL5oArrBlO6M",
+   "maps": "https://maps.google.com/?cid=11762106661316106799"
   }
  },
  {
@@ -3273,86 +3193,6 @@
    "cid": "13078429289685368818",
    "place_id": "ChIJdzzG5pSrQjQR8r_CfyXqf7U",
    "maps": "https://maps.google.com/?cid=13078429289685368818"
-  }
- },
- {
-  "key": "taiwan|東市場牛雜湯||東市場",
-  "query": "東市場牛雜湯 東市場 嘉義",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "蕭家春捲 - 東市場",
-   "address": "600嘉義市東區忠孝路東市場",
-   "cid": "15068369554163790996",
-   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
-   "maps": "https://maps.google.com/?cid=15068369554163790996"
-  }
- },
- {
-  "key": "taiwan|國華街煎粿||國華街",
-  "query": "國華街煎粿 國華街 嘉義",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "國華街煎粿",
-   "address": "600嘉義市西區北榮里國華街378號",
-   "cid": "7089864119321508652",
-   "place_id": "ChIJN7ijo9KVbjQRLDvyUdpBZGI",
-   "maps": "https://maps.google.com/?cid=7089864119321508652"
-  }
- },
- {
-  "key": "taiwan|車頭火雞肉飯||火車站對面",
-  "query": "車頭火雞肉飯 火車站對面 嘉義",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "嘉義車頭火雞肉飯（永香珍食堂）",
-   "address": "600嘉義市西區書院里中正路707號",
-   "cid": "2564100312866548063",
-   "place_id": "ChIJQ99uUi6UbjQRX-ngPKaDlSM",
-   "maps": "https://maps.google.com/?cid=2564100312866548063"
-  }
- },
- {
-  "key": "taiwan|三味果汁||嘉義",
-  "query": "三味果汁 嘉義",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "三味果汁｜成仁街50號｜原團隊經營",
-   "address": "600嘉義市東區成仁街50號",
-   "cid": "12477877908798537754",
-   "place_id": "ChIJfURyslCVbjQRGoCh8NhTKq0",
-   "maps": "https://maps.google.com/?cid=12477877908798537754"
-  }
- },
- {
-  "key": "taiwan|純情專売所||嘉義",
-  "query": "純情專売所 嘉義",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "純情專売所（公休請看IG公告）",
-   "address": "600嘉義市東區中央里公明路404號",
-   "cid": "2480684679802453209",
-   "place_id": "ChIJtx-3FDGUbjQR2fxgs5IpbSI",
-   "maps": "https://maps.google.com/?cid=2480684679802453209"
   }
  }
 ]

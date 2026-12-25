@@ -179,6 +179,11 @@ window.LALA_POSTS = {
  ],
  "8192632189460164793": [
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DhKg5T4ICGm",
+   "date": "2026-12-20",
+   "text": "加分怎么预约呀"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DhLdpsPkpqw",
    "date": "2026-12-20",
    "text": "加分"
@@ -700,6 +705,11 @@ window.LALA_POSTS = {
  ],
  "16120519526898833584": [
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DgluzIZoLns",
+   "date": "2026-12-06",
+   "text": "感谢，笔记了！"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
    "date": "2026-12-08",
    "text": "1️⃣猪肉汤包和皮蛋干面都超好吃，牛肉起司的反而一般般，原味的更好吃。皮韧、肉鲜、汤多。干面一看就知道美味。\n2️⃣饭店步行5分钟就到了的包子店，汤包最好吃，蛋饼平平无奇，一定要手动加辣椒酱！包子皮是发面的，有咬劲，皮不薄不厚刚刚好，很有味。\n3️⃣这家鸡排类型很独特，肉质松散，没有很多汁水，比较干香的类型。（我还是喜欢昌平那家的无骨腿排）\n4️⃣红油馄饨面应该比较好吃，点的另一个馄饨汤意面，面泡的烂烂的。馄饨是好吃的，肉馅很鲜，价格便宜。但是说是红油，其实更像红汤。要等待比较久，人非常多。\n5️⃣猪肉起司胡椒饼。也是要等要预约，个人感觉皮有点厚了，更喜欢饶河夜市那家。但是人家只卖50块一个，还要什么自行车？\n6️⃣全家买的韩国玉米须茶，真好喝啊！这辈子喝过最好喝的瓶装玉米须茶。我决定把超商的贵价瓶装茶全部喝一遍，因为感觉每个都不错喝。"
@@ -911,6 +921,11 @@ window.LALA_POSTS = {
  ],
  "14431212973797834017": [
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DgluvulIE8K",
+   "date": "2026-12-06",
+   "text": "感谢，笔记了"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4",
    "date": "2026-12-06",
    "text": "鹅妈妈今天不是没开门吗"
@@ -977,18 +992,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgfXoXjIJ-E",
    "date": "2026-12-03",
    "text": "轻轻松松"
-  }
- ],
- "2204171077572639018": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DfMbtCUoJ_N",
-   "date": "2026-11-01",
-   "text": "完全是我想象中美味咖喱的味道！\n不是那种辛香料味很重，浓稠感的咖喱\n我选的鸡肉+猪肉+欧姆蛋+起司的超级豪华版本\n个人推荐一定要加蛋，完全点睛之笔🍛"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgfWRDkIDA7",
-   "date": "2026-12-03",
-   "text": "哈哈哈那边连锁店比较多，大安有一个我非常爱的，curry in Tokyo咖喱饭"
   }
  ],
  "2682445993183041289": [

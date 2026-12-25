@@ -121,48 +121,6 @@
   ]
  },
  {
-  "id": "3226560126844160486",
-  "cid": "3226560126844160486",
-  "place_id": "ChIJkdnIVAqqQjQR5kn8HlcLxyw",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=3226560126844160486",
-  "name": "大碗公牛肉麵",
-  "address": "臺北市文山區華興里木柵路一段294號",
-  "city": "台北市",
-  "lat": 24.988384,
-  "lng": 121.556723,
-  "category": "牛肉麵・牛肉湯",
-  "brand": null,
-  "community": {
-   "recommendations": 7,
-   "recommenders": 7,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@bad.afa.dog/post/DghsDRiEhUW",
-   "https://www.threads.com/@chpodzzz/post/DhVHAyok_Ne",
-   "https://www.threads.com/@dingding.123/post/DhVB4pvGHXE",
-   "https://www.threads.com/@jpgj6m06/post/DdZQmHNmqGa",
-   "https://www.threads.com/@laesoigna/post/DfEi9WuDzIP",
-   "https://www.threads.com/@lukanulayo/post/DgfH9ykv230",
-   "https://www.threads.com/@sky10125/post/DhVAG_rMi8r",
-   "https://www.threads.com/@tt_312._/post/DfEwg-6D0Gs"
-  ]
- },
- {
   "id": "1377579080844664162",
   "cid": "1377579080844664162",
   "place_id": "ChIJf0bgoQCqQjQRYl3BE-AkHhM",
@@ -185,13 +143,18 @@
     "飲料機",
     "冰品",
     "生菜沙拉",
+    "台式牛排",
     "生菜",
-    "起司牛排",
-    "台式牛排"
+    "起司牛排"
    ],
    "dishes": [
     {
      "name": "冰品",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "台式牛排",
      "opinion": "recommend",
      "n": 1
     },
@@ -202,11 +165,6 @@
     },
     {
      "name": "起司牛排",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "台式牛排",
      "opinion": "recommend",
      "n": 1
     },
@@ -290,6 +248,79 @@
   ]
  },
  {
+  "id": "8192632189460164793",
+  "cid": "8192632189460164793",
+  "place_id": "ChIJBbsvhLypQjQRuTA05JETsnE",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8192632189460164793",
+  "name": "加分昆布鍋物-食べ放題-新生店",
+  "address": "臺北市中山區正守里新生北路一段90號",
+  "city": "台北市",
+  "lat": 25.04777,
+  "lng": 121.529614,
+  "category": "燒烤・鍋物",
+  "brand": null,
+  "community": {
+   "recommendations": 5,
+   "recommenders": 5,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "鴛鴦",
+    "加分義式白醬鍋",
+    "仙草凍",
+    "芋泥"
+   ],
+   "dishes": [
+    {
+     "name": "加分義式白醬鍋",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "鴛鴦",
+     "opinion": "mention",
+     "n": 1
+    },
+    {
+     "name": "仙草凍",
+     "opinion": "mention",
+     "n": 1
+    },
+    {
+     "name": "芋泥",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1797756968,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@dafeng8/post/DhNVvWhEZrG",
+   "https://www.threads.com/@funbb._/post/DhKe2KFIyBy",
+   "https://www.threads.com/@v_0718_/post/DhKe4m8Bw3X",
+   "https://www.threads.com/@ysulm/post/DhLayZmkuOM",
+   "https://www.threads.com/@yuyuyyyu0215/post/DhLUrNYhc5z",
+   "https://www.threads.com/@zeke_6973/post/DhKg5T4ICGm",
+   "https://www.threads.com/@zeke_6973/post/DhLdpsPkpqw"
+  ]
+ },
+ {
   "id": "6227887437760463946",
   "cid": "6227887437760463946",
   "place_id": "ChIJEy29Bx0CaDQRSoTUvKDmbVY",
@@ -349,10 +380,10 @@
   "amap_id": null,
   "maps_url": "https://maps.google.com/?cid=13924694528181383348",
   "name": "遠東泡泡冰",
-  "address": "基隆市仁愛區玉田里仁三路5號",
+  "address": "基隆市仁愛區仁三路11-9號",
   "city": "基隆市",
-  "lat": 25.127869,
-  "lng": 121.744862,
+  "lat": 25.12787,
+  "lng": 121.743926,
   "category": "其他美食",
   "brand": null,
   "community": {
@@ -418,17 +449,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "油条虾",
-    "鬼馬油條"
+    "鬼馬油條",
+    "油条虾"
    ],
    "dishes": [
     {
-     "name": "油条虾",
+     "name": "鬼馬油條",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "鬼馬油條",
+     "name": "油条虾",
      "opinion": "recommend",
      "n": 1
     }
@@ -514,17 +545,17 @@
   ]
  },
  {
-  "id": "8192632189460164793",
-  "cid": "8192632189460164793",
-  "place_id": "ChIJBbsvhLypQjQRuTA05JETsnE",
+  "id": "3226560126844160486",
+  "cid": "3226560126844160486",
+  "place_id": "ChIJkdnIVAqqQjQR5kn8HlcLxyw",
   "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=8192632189460164793",
-  "name": "加分昆布鍋物-食べ放題-新生店",
-  "address": "臺北市中山區正守里新生北路一段90號",
+  "maps_url": "https://maps.google.com/?cid=3226560126844160486",
+  "name": "大碗公牛肉麵",
+  "address": "臺北市文山區華興里木柵路一段294號",
   "city": "台北市",
-  "lat": 25.04777,
-  "lng": 121.529614,
-  "category": "燒烤・鍋物",
+  "lat": 24.988384,
+  "lng": 121.556723,
+  "category": "牛肉麵・牛肉湯",
   "brand": null,
   "community": {
    "recommendations": 4,
@@ -532,56 +563,27 @@
    "author_reaction": "unknown",
    "asked_by_author": false,
    "negative": 0,
-   "items": [
-    "義式白醬鍋",
-    "仙草凍",
-    "芋泥",
-    "鴛鴦"
-   ],
-   "dishes": [
-    {
-     "name": "義式白醬鍋",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "仙草凍",
-     "opinion": "mention",
-     "n": 1
-    },
-    {
-     "name": "芋泥",
-     "opinion": "mention",
-     "n": 1
-    },
-    {
-     "name": "鴛鴦",
-     "opinion": "mention",
-     "n": 1
-    }
-   ]
+   "items": [],
+   "dishes": []
   },
   "author": {
    "visited": false,
    "recommends": null,
    "planned": false,
-   "saved": true,
-   "saved_at": 1797756968,
+   "saved": false,
+   "saved_at": null,
    "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
+   "lists": []
   },
   "sources": [
-   "https://www.threads.com/@dafeng8/post/DhNVvWhEZrG",
-   "https://www.threads.com/@v_0718_/post/DhKe4m8Bw3X",
-   "https://www.threads.com/@ysulm/post/DhLayZmkuOM",
-   "https://www.threads.com/@yuyuyyyu0215/post/DhLUrNYhc5z",
-   "https://www.threads.com/@zeke_6973/post/DhLdpsPkpqw"
+   "https://www.threads.com/@bad.afa.dog/post/DghsDRiEhUW",
+   "https://www.threads.com/@chpodzzz/post/DhVHAyok_Ne",
+   "https://www.threads.com/@dingding.123/post/DhVB4pvGHXE",
+   "https://www.threads.com/@jpgj6m06/post/DdZQmHNmqGa",
+   "https://www.threads.com/@laesoigna/post/DfEi9WuDzIP",
+   "https://www.threads.com/@lukanulayo/post/DgfH9ykv230",
+   "https://www.threads.com/@sky10125/post/DhVAG_rMi8r",
+   "https://www.threads.com/@tt_312._/post/DfEwg-6D0Gs"
   ]
  },
  {
@@ -873,6 +875,66 @@
   ]
  },
  {
+  "id": "1031357613368008791",
+  "cid": "1031357613368008791",
+  "place_id": "ChIJaadARj5OXTQRV-Ax9UgeUA4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1031357613368008791",
+  "name": "老牌全家福酒釀湯圓元宵",
+  "address": "基隆市仁愛區玉田里愛四路52號門前號",
+  "city": "基隆市",
+  "lat": 25.128807,
+  "lng": 121.7442,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 3,
+   "recommenders": 3,
+   "author_reaction": "planned",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "桂花蜜芝麻口味",
+    "酒釀蛋"
+   ],
+   "dishes": [
+    {
+     "name": "桂花蜜芝麻口味",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "酒釀蛋",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": true,
+   "saved_at": 1795348440,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@lilycyl23/post/DgCqh1xnVkD",
+   "https://www.threads.com/@lynn.chiu777/post/DhPaQNCBB7g",
+   "https://www.threads.com/@nuannuannew/post/DhPpuz9Hx6h",
+   "https://www.threads.com/@rainfox2k3/post/DgC5SIzI6zt",
+   "https://www.threads.com/@zeke_6973/post/DgC7YDcoEdM",
+   "https://www.threads.com/@zeke_6973/post/DgCvmp2IBKp"
+  ]
+ },
+ {
   "id": "12636747565643100852",
   "cid": "12636747565643100852",
   "place_id": "ChIJ8ZmNn7erQjQRtHJwZvW-Xq8",
@@ -937,8 +999,8 @@
    "negative": 0,
    "items": [
     "鳳梨酥",
-    "綠豆碰",
-    "綠豆沙餅"
+    "綠豆沙餅",
+    "綠豆碰"
    ],
    "dishes": [
     {
@@ -1135,6 +1197,51 @@
   ]
  },
  {
+  "id": "8408036419013837865",
+  "cid": "8408036419013837865",
+  "place_id": "ChIJA3VoPP6VbjQRKQTeTZNYr3Q",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8408036419013837865",
+  "name": "巴倫司康",
+  "address": "嘉義市東區中央里公明路297號",
+  "city": "嘉義市",
+  "lat": 23.479732,
+  "lng": 120.45138,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 3,
+   "recommenders": 3,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "鮮奶油"
+   ],
+   "dishes": [
+    {
+     "name": "鮮奶油",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@f597/post/DhUfupRGLhn",
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8",
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ]
+ },
+ {
   "id": "1346846733197701492",
   "cid": "1346846733197701492",
   "place_id": "ChIJ2_3LBasFbjQRdPEky_f1sBI",
@@ -1169,6 +1276,43 @@
    "https://www.threads.com/@awang00500/post/DfhubPHkzGv",
    "https://www.threads.com/@chrisishao/post/Dfg07y5n3KP",
    "https://www.threads.com/@yulunc.c/post/Dfgsl9Zkt14"
+  ]
+ },
+ {
+  "id": "17698183587083585090",
+  "cid": "17698183587083585090",
+  "place_id": "ChIJceYgr72rQjQRQgbEFTSUnPU",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=17698183587083585090",
+  "name": "快樂地瓜球-景美店",
+  "address": "臺北市文山區景行里景文街69-1號",
+  "city": "台北市",
+  "lat": 24.991464,
+  "lng": 121.541548,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 3,
+   "recommenders": 3,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@dairy_zh/post/DgOY7Y2EyjJ",
+   "https://www.threads.com/@sober_why/post/DdbqUBgk3b2",
+   "https://www.threads.com/@xxoo_sun33/post/DhVselyAUbY"
   ]
  },
  {
@@ -1212,8 +1356,7 @@
    "https://www.threads.com/@0.0william0_0/post/Dex2KC2k3p3",
    "https://www.threads.com/@__jiabao/post/DhPYDVglEZA",
    "https://www.threads.com/@jenn.0506/post/DhPXedYkuKr",
-   "https://www.threads.com/@sou1coengboudin/post/DhRTjdpmPD_",
-   "https://www.threads.com/@zeke_6973/post/DhQMANqoKeQ"
+   "https://www.threads.com/@sou1coengboudin/post/DhRTjdpmPD_"
   ]
  },
  {
@@ -1338,7 +1481,7 @@
     {
      "name": "臭豆腐",
      "opinion": "recommend",
-     "n": 2
+     "n": 1
     }
    ]
   },
@@ -1443,8 +1586,8 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
-    "奶凍捲",
-    "芋泥的"
+    "芋泥的",
+    "奶凍捲"
    ],
    "dishes": [
     {
@@ -1546,17 +1689,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "蚵仔煎",
-    "紅糟肉圓"
+    "紅糟肉圓",
+    "蚵仔煎"
    ],
    "dishes": [
     {
-     "name": "蚵仔煎",
+     "name": "紅糟肉圓",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "紅糟肉圓",
+     "name": "蚵仔煎",
      "opinion": "recommend",
      "n": 1
     }
@@ -1575,43 +1718,6 @@
    "https://www.threads.com/@chengcheng0909/post/Df2JexHIIUl",
    "https://www.threads.com/@dou_bleburger/post/DgLEn8Mn2yT",
    "https://www.threads.com/@yj.20_/post/Df105sIGh1Z"
-  ]
- },
- {
-  "id": "16110509291590067948",
-  "cid": "16110509291590067948",
-  "place_id": "ChIJjTik1qofaDQR7Cbb89cGlN8",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=16110509291590067948",
-  "name": "黑人鼎邊趖",
-  "address": "桃園市桃園區東埔里正康二街122號",
-  "city": "桃園市",
-  "lat": 25.003501,
-  "lng": 121.307825,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 3,
-   "recommenders": 3,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@molly0808168/post/Dga_a70EwVp",
-   "https://www.threads.com/@oxalis_2002/post/Dgh-edLGB5S",
-   "https://www.threads.com/@zhuo.yuxuan/post/DgaMv4bH9sZ"
   ]
  },
  {
@@ -1634,8 +1740,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "臭豆腐",
-    "麵線羹"
+    "麵線羹",
+    "臭豆腐"
    ],
    "dishes": [
     {
@@ -1784,64 +1890,6 @@
    "https://www.threads.com/@johnnychang157/post/DhAErpok0Ha",
    "https://www.threads.com/@simon_lee_0527/post/De6gSaRk8hW",
    "https://www.threads.com/@zeke_6973/post/De6guo4oLcJ"
-  ]
- },
- {
-  "id": "1031357613368008791",
-  "cid": "1031357613368008791",
-  "place_id": "ChIJaadARj5OXTQRV-Ax9UgeUA4",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=1031357613368008791",
-  "name": "老牌全家福酒釀湯圓元宵",
-  "address": "基隆市仁愛區玉田里愛四路52號門前號",
-  "city": "基隆市",
-  "lat": 25.128807,
-  "lng": 121.7442,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 2,
-   "author_reaction": "planned",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "桂花蜜芝麻口味",
-    "酒釀蛋"
-   ],
-   "dishes": [
-    {
-     "name": "桂花蜜芝麻口味",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "酒釀蛋",
-     "opinion": "mention",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": true,
-   "saved": true,
-   "saved_at": 1795348440,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@lilycyl23/post/DgCqh1xnVkD",
-   "https://www.threads.com/@rainfox2k3/post/DgC5SIzI6zt",
-   "https://www.threads.com/@zeke_6973/post/DgC7YDcoEdM",
-   "https://www.threads.com/@zeke_6973/post/DgCvmp2IBKp"
   ]
  },
  {
@@ -2079,10 +2127,10 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "滷肉飯",
-    "蹄髈肉",
     "蝦仁羹",
-    "豬腳肉"
+    "豬腳肉",
+    "滷肉飯",
+    "蹄髈肉"
    ],
    "dishes": [
     {
@@ -2141,7 +2189,7 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "湯圓",
+    "客家自製湯圓",
     "蜜芋頭",
     "燒麻糬"
    ],
@@ -2157,7 +2205,7 @@
      "n": 2
     },
     {
-     "name": "湯圓",
+     "name": "客家自製湯圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -2174,7 +2222,8 @@
   },
   "sources": [
    "https://www.threads.com/@chien1chien/post/DhPgmhnE1pA",
-   "https://www.threads.com/@haniboxoxo/post/DgSMkpxkgKt"
+   "https://www.threads.com/@haniboxoxo/post/DgSMkpxkgKt",
+   "https://www.threads.com/@zeke_6973/post/DhPXXqUoIri"
   ]
  },
  {
@@ -2434,50 +2483,6 @@
   ]
  },
  {
-  "id": "1904530289138725321",
-  "cid": "1904530289138725321",
-  "place_id": "ChIJwf0giWM9aTQRyfEVFDVAbho",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=1904530289138725321",
-  "name": "MINIMAL",
-  "address": "臺中市西區忠明里美村路一段133巷16號",
-  "city": "台中市",
-  "lat": 24.151699,
-  "lng": 120.66234,
-  "category": "甜點・冰品",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 2,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "茶味gelato"
-   ],
-   "dishes": [
-    {
-     "name": "茶味gelato",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
-   "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
-  ]
- },
- {
   "id": "8413875441614022981",
   "cid": "8413875441614022981",
   "place_id": "ChIJObJCnAqrQjQRRWnJsSIXxHQ",
@@ -2577,11 +2582,16 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "pizza",
     "辣楓糖培根",
-    "魯本辣牛",
-    "pizza"
+    "魯本辣牛"
    ],
    "dishes": [
+    {
+     "name": "pizza",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -2589,11 +2599,6 @@
     },
     {
      "name": "魯本辣牛",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
@@ -2696,17 +2701,12 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "雞白湯",
     "雞白湯拉麵",
     "燒肉飯",
-    "布丁"
+    "布丁",
+    "雞白湯"
    ],
    "dishes": [
-    {
-     "name": "雞白湯",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "燒肉飯",
      "opinion": "recommend",
@@ -2714,6 +2714,11 @@
     },
     {
      "name": "布丁",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "雞白湯",
      "opinion": "recommend",
      "n": 1
     },
@@ -3235,6 +3240,68 @@
   ]
  },
  {
+  "id": "12438070711056726145",
+  "cid": "12438070711056726145",
+  "place_id": "ChIJ33K_bTGUbjQRgfi5d2nnnKw",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12438070711056726145",
+  "name": "嘉義品安豆漿豆花",
+  "address": "嘉義市東區中央里中正路335號",
+  "city": "嘉義市",
+  "lat": 23.478867,
+  "lng": 120.450882,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "豆漿冰沙",
+    "芋圓",
+    "冰沙豆漿豆花",
+    "豆漿冰淇淋"
+   ],
+   "dishes": [
+    {
+     "name": "豆漿冰沙",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "芋圓",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "冰沙豆漿豆花",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "豆漿冰淇淋",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@f597/post/DhUfupRGLhn",
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8"
+  ]
+ },
+ {
   "id": "14854926449067013560",
   "cid": "14854926449067013560",
   "place_id": "ChIJe5kqTsWpQjQRuLUxkeZMJ84",
@@ -3254,17 +3321,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "龍蝦清湯拉麵",
-    "叉燒"
+    "叉燒",
+    "龍蝦清湯拉麵"
    ],
    "dishes": [
     {
-     "name": "龍蝦清湯拉麵",
+     "name": "叉燒",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "叉燒",
+     "name": "龍蝦清湯拉麵",
      "opinion": "recommend",
      "n": 1
     }
@@ -3398,6 +3465,56 @@
   ]
  },
  {
+  "id": "9489112925034402420",
+  "cid": "9489112925034402420",
+  "place_id": "ChIJPzacHjWUbjQRdFI-Cu4ZsIM",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=9489112925034402420",
+  "name": "安南河粉",
+  "address": "嘉義市東區中山里安樂街158號",
+  "city": "嘉義市",
+  "lat": 23.482547,
+  "lng": 120.456019,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "河粉",
+    "炒粿條"
+   ],
+   "dishes": [
+    {
+     "name": "河粉",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "炒粿條",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@47talk_2020/post/DhVFpWnmDBy",
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8"
+  ]
+ },
+ {
   "id": "4245079151914509831",
   "cid": "4245079151914509831",
   "place_id": "ChIJ00cU_vABaDQRB-ZHTf-M6To",
@@ -3470,50 +3587,6 @@
   ]
  },
  {
-  "id": "14287918915423734769",
-  "cid": "14287918915423734769",
-  "place_id": "ChIJ3dFhthI9aTQR8YtqjY3iSMY",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=14287918915423734769",
-  "name": "嵐肉燥專賣店",
-  "address": "台中市中区大墩里三民路二段87號第二市場內36、37號",
-  "city": "台中市",
-  "lat": 24.142485,
-  "lng": 120.678876,
-  "category": "台式小吃・飯",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 2,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "肉丸肉燥飯"
-   ],
-   "dishes": [
-    {
-     "name": "肉丸肉燥飯",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@edward9218/post/Dgkg6QZxiUE",
-   "https://www.threads.com/@pandora_ynk/post/DgnDdx9Ewel"
-  ]
- },
- {
   "id": "12874481471757487259",
   "cid": "12874481471757487259",
   "place_id": "ChIJmUDadC2qQjQRmwx0x69Yq7I",
@@ -3547,6 +3620,63 @@
   "sources": [
    "https://www.threads.com/@c.h.h986429/post/DdvsuDpGuN-",
    "https://www.threads.com/@lv_0930/post/DeuMp1zE6aX"
+  ]
+ },
+ {
+  "id": "689394135824660385",
+  "cid": "689394135824660385",
+  "place_id": "ChIJ_______iaDQRofcQYFA4kQk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=689394135824660385",
+  "name": "康康豬豬血湯",
+  "address": "臺中市豐原區社皮里西勢二街21號",
+  "city": "台中市",
+  "lat": 24.243546,
+  "lng": 120.705967,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "炒麵",
+    "豬血湯"
+   ],
+   "dishes": [
+    {
+     "name": "炒麵",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "豬血湯",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1796521768,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG",
+   "https://www.threads.com/@z_y_song_/post/DgnTaRTmadd",
+   "https://www.threads.com/@zombiejumba/post/Dgkew2ImgYc"
   ]
  },
  {
@@ -3658,7 +3788,7 @@
    "recommendations": 2,
    "recommenders": 2,
    "author_reaction": "unknown",
-   "asked_by_author": false,
+   "asked_by_author": true,
    "negative": 0,
    "items": [
     "炸雞"
@@ -3734,42 +3864,6 @@
   "sources": [
    "https://www.threads.com/@flora_saki/post/DhRtLZkGck4",
    "https://www.threads.com/@h7327538/post/DdgTWXuEloJ"
-  ]
- },
- {
-  "id": "17698183587083585090",
-  "cid": "17698183587083585090",
-  "place_id": "ChIJceYgr72rQjQRQgbEFTSUnPU",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=17698183587083585090",
-  "name": "快樂地瓜球-景美店",
-  "address": "臺北市文山區景行里景文街69-1號",
-  "city": "台北市",
-  "lat": 24.991464,
-  "lng": 121.541548,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 2,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@dairy_zh/post/DgOY7Y2EyjJ",
-   "https://www.threads.com/@sober_why/post/DdbqUBgk3b2"
   ]
  },
  {
@@ -4068,6 +4162,56 @@
    "https://www.threads.com/@bathing_pool_19981223/post/DgHsz5xE75J",
    "https://www.threads.com/@f730103f/post/Df06cGJmhgQ",
    "https://www.threads.com/@zeke_6973/post/DfzyUXtGuLv"
+  ]
+ },
+ {
+  "id": "8113263844778189480",
+  "cid": "8113263844778189480",
+  "place_id": "ChIJ0yHQFSSUbjQRqCIGHXsamHA",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8113263844778189480",
+  "name": "桔吉力早餐",
+  "address": "嘉義市西區培元里仁愛路344號",
+  "city": "嘉義市",
+  "lat": 23.472175,
+  "lng": 120.442637,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "早餐",
+    "法國吐司"
+   ],
+   "dishes": [
+    {
+     "name": "早餐",
+     "opinion": "recommend",
+     "n": 2
+    },
+    {
+     "name": "法國吐司",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74",
+   "https://www.threads.com/@y.ty.00/post/DhUfFDCGSvL"
   ]
  },
  {
@@ -4687,17 +4831,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "炸地瓜",
-    "薯條"
+    "薯條",
+    "炸地瓜"
    ],
    "dishes": [
     {
-     "name": "炸地瓜",
+     "name": "薯條",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "薯條",
+     "name": "炸地瓜",
      "opinion": "recommend",
      "n": 1
     }
@@ -4811,6 +4955,42 @@
    "https://www.threads.com/@celestine_zzzz/post/DfICs9gmX5P",
    "https://www.threads.com/@shenmiii/post/Ddf0RqwCZZS",
    "https://www.threads.com/@zeke_6973/post/DfH5ZPXATht"
+  ]
+ },
+ {
+  "id": "9331326085708719071",
+  "cid": "9331326085708719071",
+  "place_id": "ChIJO46uGryrQjQR3yMBrqKHf4E",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=9331326085708719071",
+  "name": "象廚泰式料理",
+  "address": "臺北市信義區興雅里基隆路一段147巷9號",
+  "city": "台北市",
+  "lat": 25.042471,
+  "lng": 121.566225,
+  "category": "異國料理",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@pig88877/post/De6osuik3yZ",
+   "https://www.threads.com/@zs_0423/post/DhMLiL8CI8Q"
   ]
  },
  {
@@ -5359,6 +5539,42 @@
    "https://www.threads.com/@molly0808168/post/DgNu-0AkhDp",
    "https://www.threads.com/@nnnipapa/post/DhDhoOiEkkO",
    "https://www.threads.com/@zeke_6973/post/Df9auAiIGJG"
+  ]
+ },
+ {
+  "id": "16110509291590067948",
+  "cid": "16110509291590067948",
+  "place_id": "ChIJjTik1qofaDQR7Cbb89cGlN8",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16110509291590067948",
+  "name": "黑人鐤邊趖",
+  "address": "桃園市桃園區東埔里正康二街122號",
+  "city": "桃園市",
+  "lat": 25.003501,
+  "lng": 121.307825,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 2,
+   "recommenders": 2,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@oxalis_2002/post/Dgh-edLGB5S",
+   "https://www.threads.com/@zhuo.yuxuan/post/DgaMv4bH9sZ"
   ]
  },
  {
@@ -6871,6 +7087,76 @@
   ]
  },
  {
+  "id": "14431212973797834017",
+  "cid": "14431212973797834017",
+  "place_id": "ChIJq6q60oA9aTQRIX06Zb33Rcg",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14431212973797834017",
+  "name": "鵝媽媽鵝肉",
+  "address": "臺中市西屯區何德里西屯路二段62號",
+  "city": "台中市",
+  "lat": 24.164965,
+  "lng": 120.65815,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "planned",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "脆腸",
+    "下水",
+    "鵝肉",
+    "鴨肉"
+   ],
+   "dishes": [
+    {
+     "name": "脆腸",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "下水",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "鵝肉",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "鴨肉",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": true,
+   "saved": true,
+   "saved_at": 1796522381,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@wz.406/post/Dgkg-94GAJG",
+   "https://www.threads.com/@yukix60/post/DgnBgkToAqK",
+   "https://www.threads.com/@zeke_6973/post/DgluvulIE8K",
+   "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4"
+  ]
+ },
+ {
   "id": "16990795618530835403",
   "cid": "16990795618530835403",
   "place_id": "ChIJdYGKb72pQjQRyzvLDZhuy-s",
@@ -7445,55 +7731,6 @@
   ]
  },
  {
-  "id": "7819989024463005592",
-  "cid": "7819989024463005592",
-  "place_id": "ChIJk9bT5QqpQjQRmCeS7pUuhmw",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=7819989024463005592",
-  "name": "MOTONARI 台北京站店 來自沖繩的豚骨拉麵",
-  "address": "臺北市大同區建明里承德路一段1號1樓",
-  "city": "台北市",
-  "lat": 25.049661,
-  "lng": 121.516998,
-  "category": "拉麵",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "豚骨拉麵",
-    "20 小時豚骨"
-   ],
-   "dishes": [
-    {
-     "name": "20 小時豚骨",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "豚骨拉麵",
-     "opinion": "mention",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@motonari_ramen_taipei/post/DhM18H7D_uu"
-  ]
- },
- {
   "id": "1551150593952602696",
   "cid": "1551150593952602696",
   "place_id": "ChIJMXZPJx09aTQRSFquMT_LhhU",
@@ -7700,98 +7937,6 @@
   },
   "sources": [
    "https://www.threads.com/@yuyuyyyu0215/post/DgPjAJvh2VR"
-  ]
- },
- {
-  "id": "16142157327389167307",
-  "cid": "16142157327389167307",
-  "place_id": "ChIJaZ8nDxWpQjQRyw6Af5B2BOA",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=16142157327389167307",
-  "name": "意麵王",
-  "address": "臺北市大同區延平里歸綏街202號",
-  "city": "台北市",
-  "lat": 25.05806,
-  "lng": 121.511747,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "意麵"
-   ],
-   "dishes": [
-    {
-     "name": "意麵",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@ooxx.ddd/post/DhNpADME7r1"
-  ]
- },
- {
-  "id": "3844199009316662173",
-  "cid": "3844199009316662173",
-  "place_id": "ChIJ108UywKoQjQRnWs6rKFWWTU",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=3844199009316662173",
-  "name": "板橋高記生炒魷魚",
-  "address": "新北市板橋區黃石里宮口街28號",
-  "city": "新北市",
-  "lat": 25.010283,
-  "lng": 121.457412,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 2,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "生炒魷魚",
-    "蘿蔔糕"
-   ],
-   "dishes": [
-    {
-     "name": "生炒魷魚",
-     "opinion": "recommend",
-     "n": 2
-    },
-    {
-     "name": "蘿蔔糕",
-     "opinion": "recommend",
-     "n": 2
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@yamscott07/post/DhLjjABEs4N"
   ]
  },
  {
@@ -8334,8 +8479,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -8776,7 +8920,51 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
+  ]
+ },
+ {
+  "id": "16856366008229790364",
+  "cid": "16856366008229790364",
+  "place_id": "ChIJ37N8OairQjQRnIKBXJPX7ek",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16856366008229790364",
+  "name": "GreenHouse早午餐",
+  "address": "臺北市信義區信義路四段395巷6弄8號1樓",
+  "city": "台北市",
+  "lat": 25.033517,
+  "lng": 121.558844,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "抹茶布丁"
+   ],
+   "dishes": [
+    {
+     "name": "抹茶布丁",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@zs_0423/post/DhMLiL8CI8Q"
   ]
  },
  {
@@ -8796,7 +8984,7 @@
    "recommendations": 1,
    "recommenders": 1,
    "author_reaction": "unknown",
-   "asked_by_author": false,
+   "asked_by_author": true,
    "negative": 0,
    "items": [],
    "dishes": []
@@ -9043,7 +9231,7 @@
    "dishes": [
     {
      "name": "義大利麵",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -9058,8 +9246,43 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ]
+ },
+ {
+  "id": "1904530289138725321",
+  "cid": "1904530289138725321",
+  "place_id": "ChIJwf0giWM9aTQRyfEVFDVAbho",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1904530289138725321",
+  "name": "MINIMAL",
+  "address": "臺中市西區忠明里美村路一段133巷16號",
+  "city": "台中市",
+  "lat": 24.151699,
+  "lng": 120.66234,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
+   "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
  {
@@ -9448,90 +9671,6 @@
   ]
  },
  {
-  "id": "6244431893629031933",
-  "cid": "6244431893629031933",
-  "place_id": "ChIJbX9556Y9aTQR_dXgC7mtqFY",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=6244431893629031933",
-  "name": "Spirited Bakery",
-  "address": "臺中市西區五權西四街11號",
-  "city": "台中市",
-  "lat": 24.139199,
-  "lng": 120.662478,
-  "category": "早午餐・漢堡・麵包",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "比司吉",
-    "紅絲絨蛋糕"
-   ],
-   "dishes": [
-    {
-     "name": "比司吉",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "紅絲絨蛋糕",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg"
-  ]
- },
- {
-  "id": "6952447220891708663",
-  "cid": "6952447220891708663",
-  "place_id": "ChIJv4wFhZw9aTQR9-zmaOkNfGA",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=6952447220891708663",
-  "name": "TAKU 牛丼專賣",
-  "address": "臺中市西區後龍里民生北路105號",
-  "city": "台中市",
-  "lat": 24.147998,
-  "lng": 120.668025,
-  "category": "異國料理",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@xxkkaiixx/post/DgnO6P6gSAV"
-  ]
- },
- {
   "id": "16135495343907297120",
   "cid": "16135495343907297120",
   "place_id": "ChIJxfexRv-rQjQRYFeQmIbL7N8",
@@ -9647,6 +9786,42 @@
   ]
  },
  {
+  "id": "15945890687182968595",
+  "cid": "15945890687182968595",
+  "place_id": "ChIJPRZnDe49aTQRExfAVBgvS90",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=15945890687182968595",
+  "name": "Voyage Bar & Bistro 酒途",
+  "address": "臺中市西區精明一街64號",
+  "city": "台中市",
+  "lat": 24.156103,
+  "lng": 120.655431,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
+   "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
+  ]
+ },
+ {
   "id": "2328676655693698190",
   "cid": "2328676655693698190",
   "place_id": "ChIJTSP673urQjQRjhRemxQfUSA",
@@ -9689,6 +9864,84 @@
   ]
  },
  {
+  "id": "1199339421479178061",
+  "cid": "1199339421479178061",
+  "place_id": "ChIJ4UvjSMyrQjQRTY9jdtnopBA",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1199339421479178061",
+  "name": "WoW地瓜球",
+  "address": "臺北市文山區景行里景美街50號",
+  "city": "台北市",
+  "lat": 24.990604,
+  "lng": 121.541661,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@jia_yee0101/post/DhVchJenexT"
+  ]
+ },
+ {
+  "id": "16727146974721564830",
+  "cid": "16727146974721564830",
+  "place_id": "ChIJlxI4ismrQjQRnmAHnozDIug",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16727146974721564830",
+  "name": "Woolloomooloo",
+  "address": "臺北市信義區中興里信義路四段379號",
+  "city": "台北市",
+  "lat": 25.033304,
+  "lng": 121.558117,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "香蕉奶油派"
+   ],
+   "dishes": [
+    {
+     "name": "香蕉奶油派",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@zs_0423/post/DhMLiL8CI8Q"
+  ]
+ },
+ {
   "id": "14160243086095943312",
   "cid": "14160243086095943312",
   "place_id": "ChIJS7cspXU9aTQRkAbuBxBKg8Q",
@@ -9720,6 +9973,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -9742,8 +9996,16 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "早午餐"
+   ],
+   "dishes": [
+    {
+     "name": "早午餐",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -9755,8 +10017,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -9846,6 +10107,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -9868,8 +10130,22 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "蒜頭飯",
+    "鹹水白切豬料理"
+   ],
+   "dishes": [
+    {
+     "name": "蒜頭飯",
+     "opinion": "mention",
+     "n": 1
+    },
+    {
+     "name": "鹹水白切豬料理",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -9881,42 +10157,8 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
-  ]
- },
- {
-  "id": "8222385106008132541",
-  "cid": "8222385106008132541",
-  "place_id": "ChIJE92t6hQ9aTQRvcsTmrDHG3I",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=8222385106008132541",
-  "name": "「傳」台中正老牌香菇肉羹 綠川店",
-  "address": "臺中市中區綠川里綠川西街167號",
-  "city": "台中市",
-  "lat": 24.139731,
-  "lng": 120.684742,
-  "category": "台式小吃・飯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -10018,6 +10260,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -10246,41 +10489,6 @@
   ]
  },
  {
-  "id": "1808338628201891759",
-  "cid": "1808338628201891759",
-  "place_id": "ChIJq0su_gs9aTQRr0eXv2aCGBk",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=1808338628201891759",
-  "name": "一稻一麥",
-  "address": "臺中市北區新北里三民路三段164巷15號",
-  "city": "台中市",
-  "lat": 24.151867,
-  "lng": 120.685871,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "6244364826604142301",
   "cid": "6244364826604142301",
   "place_id": "ChIJc2ReEQmpQjQR3f6uyblwqFY",
@@ -10313,6 +10521,41 @@
   },
   "sources": [
    "https://www.threads.com/@brown_eyes_0211/post/Ddv5Ll1FCR9"
+  ]
+ },
+ {
+  "id": "8487010281968592614",
+  "cid": "8487010281968592614",
+  "place_id": "ChIJFek42YI9aTQR5mbTpeLqx3U",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8487010281968592614",
+  "name": "一蘭 台灣台中朝富店",
+  "address": "臺中市西屯區朝富路2號",
+  "city": "台中市",
+  "lat": 24.16871,
+  "lng": 120.638691,
+  "category": "拉麵",
+  "brand": "一蘭",
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@mccarltraversa703/post/DgmcqWUEz_u"
   ]
  },
  {
@@ -10386,47 +10629,6 @@
   ]
  },
  {
-  "id": "14778975728057082733",
-  "cid": "14778975728057082733",
-  "place_id": "ChIJV0B-fXI9aTQRbWP2Th94Gc0",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=14778975728057082733",
-  "name": "三代炒麵",
-  "address": "臺中市中區中華里臺灣大道一段562號",
-  "city": "台中市",
-  "lat": 24.145332,
-  "lng": 120.676497,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1796522706,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "10040482082907220799",
   "cid": "10040482082907220799",
   "place_id": "ChIJkSdfvGM9aTQRP-tb9UH1Vos",
@@ -10459,6 +10661,41 @@
   },
   "sources": [
    "https://www.threads.com/@pandora_ynk/post/DgnDdx9Ewel"
+  ]
+ },
+ {
+  "id": "12477877908798537754",
+  "cid": "12477877908798537754",
+  "place_id": "ChIJfURyslCVbjQRGoCh8NhTKq0",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12477877908798537754",
+  "name": "三味果汁｜成仁街50號｜原團隊經營",
+  "address": "嘉義市東區成仁街50號",
+  "city": "嘉義市",
+  "lat": 23.476738,
+  "lng": 120.452585,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -10731,49 +10968,6 @@
   ]
  },
  {
-  "id": "14601251781602773009",
-  "cid": "14601251781602773009",
-  "place_id": "ChIJAS4w72g9aTQREQh5diIRoso",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=14601251781602773009",
-  "name": "上和園滷味",
-  "address": "臺中市北區新北里育才街4號",
-  "city": "台中市",
-  "lat": 24.149614,
-  "lng": 120.685082,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "雞腳凍"
-   ],
-   "dishes": [
-    {
-     "name": "雞腳凍",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "6220891169757639402",
   "cid": "6220891169757639402",
   "place_id": "ChIJwwcVqRCoQjQR6rLEJ48LVVY",
@@ -11009,7 +11203,7 @@
    "dishes": [
     {
      "name": "義大利麵",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -11024,8 +11218,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -11060,6 +11253,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -11829,6 +12023,41 @@
   ]
  },
  {
+  "id": "4437128439854968246",
+  "cid": "4437128439854968246",
+  "place_id": "ChIJk2yAbMurQjQRtq1WoM7Ykz0",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=4437128439854968246",
+  "name": "傳奇地瓜球（臨江街觀光夜市）",
+  "address": "臺北市大安區台北市大安區",
+  "city": "台北市",
+  "lat": 25.029956,
+  "lng": 121.5554,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@float.ing4/post/DhVjKNlh7YM"
+  ]
+ },
+ {
   "id": "10143786565115121104",
   "cid": "10143786565115121104",
   "place_id": "ChIJowd7WnapQjQR0A0RCyP4xYw",
@@ -12391,6 +12620,41 @@
   ]
  },
  {
+  "id": "5860158968645761693",
+  "cid": "5860158968645761693",
+  "place_id": "ChIJa9ESNhyVbjQRnTpzlYh3U1E",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=5860158968645761693",
+  "name": "初·仨食",
+  "address": "嘉義市西區西榮里蘭井街361號",
+  "city": "嘉義市",
+  "lat": 23.476912,
+  "lng": 120.445025,
+  "category": "異國料理",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@47talk_2020/post/DhVFpWnmDBy"
+  ]
+ },
+ {
   "id": "962791298353343958",
   "cid": "962791298353343958",
   "place_id": "ChIJ6zSdzlevQjQR1i0ws5WFXA0",
@@ -12543,8 +12807,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -12623,6 +12886,47 @@
   },
   "sources": [
    "https://www.threads.com/@chengcheng0909/post/Df2JexHIIUl"
+  ]
+ },
+ {
+  "id": "16358843442968017812",
+  "cid": "16358843442968017812",
+  "place_id": "ChIJl0u3WFk9aTQRlDtWQnBJBuM",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16358843442968017812",
+  "name": "北方麵館",
+  "address": "臺中市西區四維街43號",
+  "city": "台中市",
+  "lat": 24.137704,
+  "lng": 120.675126,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1796521665,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -13159,6 +13463,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -13241,41 +13546,6 @@
   ]
  },
  {
-  "id": "8773485104619825380",
-  "cid": "8773485104619825380",
-  "place_id": "ChIJXVQ0kAc9aTQR5KgL_zeuwXk",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=8773485104619825380",
-  "name": "台北小排飯",
-  "address": "臺中市西區公舘里南屯路一段34號",
-  "city": "台中市",
-  "lat": 24.132305,
-  "lng": 120.666873,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@edward9218/post/Dgkg6QZxiUE"
-  ]
- },
- {
   "id": "163502458625398847",
   "cid": "163502458625398847",
   "place_id": "ChIJPas6rmZ2bjQRPxhFrp7gRAI",
@@ -13354,76 +13624,6 @@
   ]
  },
  {
-  "id": "7031644330897475730",
-  "cid": "7031644330897475730",
-  "place_id": "ChIJaX5AgBM9aTQRkogIgkNrlWE",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=7031644330897475730",
-  "name": "台灣陳沙茶火鍋",
-  "address": "臺中市中區綠川里台灣大道一段81巷23號",
-  "city": "台中市",
-  "lat": 24.13859,
-  "lng": 120.683121,
-  "category": "燒烤・鍋物",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
-  "id": "8112900087253966690",
-  "cid": "8112900087253966690",
-  "place_id": "ChIJ5c_2Dls9aTQRYh8CN6XPlnA",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=8112900087253966690",
-  "name": "合作新村阿貴麵店",
-  "address": "號 No, No. 25自強街合作里東區臺中市401",
-  "city": "台中市",
-  "lat": 24.151195,
-  "lng": 120.696668,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "13335892930220170018",
   "cid": "13335892930220170018",
   "place_id": "ChIJ_____08VaTQRIptqpPabErk",
@@ -13442,13 +13642,48 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@ziqing_midoli/post/DgmVDMtk2Av"
+  ]
+ },
+ {
+  "id": "8634321817906454836",
+  "cid": "8634321817906454836",
+  "place_id": "ChIJZbiKGDKqQjQRNCG4YPJF03c",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8634321817906454836",
+  "name": "吳一無二法式甜點",
+  "address": "臺北市信義區新仁里忠孝東路四段553巷22弄37號",
+  "city": "台北市",
+  "lat": 25.043575,
+  "lng": 121.563606,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
    "items": [
-    "魯肉飯"
+    "聖多諾黑"
    ],
    "dishes": [
     {
-     "name": "魯肉飯",
-     "opinion": "recommend",
+     "name": "聖多諾黑",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -13463,7 +13698,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@ziqing_midoli/post/DgmVDMtk2Av"
+   "https://www.threads.com/@zs_0423/post/DhMLiL8CI8Q"
   ]
  },
  {
@@ -13698,6 +13933,41 @@
   },
   "sources": [
    "https://www.threads.com/@showrara/post/Dgs8VpnkqaB"
+  ]
+ },
+ {
+  "id": "18071179700807815824",
+  "cid": "18071179700807815824",
+  "place_id": "ChIJAVXqNzCUbjQRkFLmUjG6yfo",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=18071179700807815824",
+  "name": "咱台灣人的冰",
+  "address": "嘉義市西區文化里蘭井街249號",
+  "city": "嘉義市",
+  "lat": 23.477293,
+  "lng": 120.448613,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@f597/post/DhUfupRGLhn"
   ]
  },
  {
@@ -13965,41 +14235,6 @@
   ]
  },
  {
-  "id": "12642771717559140851",
-  "cid": "12642771717559140851",
-  "place_id": "ChIJuRYGkosXaTQR88F3keQldK8",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=12642771717559140851",
-  "name": "哈爾濱麵食館（原北平路四段老店）",
-  "address": "臺中市北屯區平安里文心路四段810號",
-  "city": "台中市",
-  "lat": 24.171391,
-  "lng": 120.69004,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "amap:B0MDOCWAGG",
   "cid": null,
   "place_id": null,
@@ -14223,7 +14458,7 @@
    "dishes": [
     {
      "name": "豆花",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -14238,8 +14473,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -14292,17 +14526,17 @@
   ]
  },
  {
-  "id": "12438070711056726145",
-  "cid": "12438070711056726145",
-  "place_id": "ChIJ33K_bTGUbjQRgfi5d2nnnKw",
+  "id": "7097114456340924519",
+  "cid": "7097114456340924519",
+  "place_id": "ChIJScvQjMuVbjQRZ4h99P4DfmI",
   "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=12438070711056726145",
-  "name": "嘉義品安豆漿豆花",
-  "address": "嘉義市東區中央里中正路335號",
+  "maps_url": "https://maps.google.com/?cid=7097114456340924519",
+  "name": "嘉義公園火雞肉飯（公休請看FB)",
+  "address": "嘉義市東區林森里忠孝路338號",
   "city": "嘉義市",
-  "lat": 23.478867,
-  "lng": 120.450882,
-  "category": "甜點・冰品",
+  "lat": 23.488802,
+  "lng": 120.453563,
+  "category": "其他美食",
   "brand": null,
   "community": {
    "recommendations": 1,
@@ -14311,24 +14545,12 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "豆漿豆花",
-    "豆漿冰沙",
-    "芋圓"
+    "火雞肉飯"
    ],
    "dishes": [
     {
-     "name": "豆漿豆花",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "豆漿冰沙",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "芋圓",
-     "opinion": "recommend",
+     "name": "火雞肉飯",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -14343,8 +14565,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@f597/post/DhUfupRGLhn"
   ]
  },
  {
@@ -14366,8 +14587,16 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "肉羹"
+   ],
+   "dishes": [
+    {
+     "name": "肉羹",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -14379,8 +14608,50 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8"
+  ]
+ },
+ {
+  "id": "2564100312866548063",
+  "cid": "2564100312866548063",
+  "place_id": "ChIJQ99uUi6UbjQRX-ngPKaDlSM",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=2564100312866548063",
+  "name": "嘉義車頭火雞肉飯（永香珍食堂）",
+  "address": "嘉義市西區書院里中正路707號",
+  "city": "嘉義市",
+  "lat": 23.478368,
+  "lng": 120.441769,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "火雞肉飯"
+   ],
+   "dishes": [
+    {
+     "name": "火雞肉飯",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -14451,8 +14722,16 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "涼麵"
+   ],
+   "dishes": [
+    {
+     "name": "涼麵",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -14464,8 +14743,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8"
   ]
  },
  {
@@ -14998,49 +15276,6 @@
   ]
  },
  {
-  "id": "11076214328446177584",
-  "cid": "11076214328446177584",
-  "place_id": "ChIJwa9hAJ89aTQRMFEgVz-etpk",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=11076214328446177584",
-  "name": "塩水麵店（可電話詢問外送）",
-  "address": "臺中市西區中興里中興街109號",
-  "city": "台中市",
-  "lat": 24.148348,
-  "lng": 120.662981,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "小魚干辣椒"
-   ],
-   "dishes": [
-    {
-     "name": "小魚干辣椒",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg"
-  ]
- },
- {
   "id": "10626642490968463401",
   "cid": "10626642490968463401",
   "place_id": "ChIJ5WT5Ab2uQjQRKVg_DQtreZM",
@@ -15073,6 +15308,55 @@
   },
   "sources": [
    "https://www.threads.com/@muizhe_/post/DhDw2wLErEC"
+  ]
+ },
+ {
+  "id": "14535065053772067544",
+  "cid": "14535065053772067544",
+  "place_id": "ChIJvfvdEw49aTQR2DJHBajstsk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14535065053772067544",
+  "name": "壹等涼牛肉麵",
+  "address": "臺中市西區利民里市府路19號一樓",
+  "city": "台中市",
+  "lat": 24.136335,
+  "lng": 120.676617,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "炒飯"
+   ],
+   "dishes": [
+    {
+     "name": "炒飯",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1796521677,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -15116,41 +15400,6 @@
   },
   "sources": [
    "https://www.threads.com/@ann.4.4/post/DfsCwGrE2fA"
-  ]
- },
- {
-  "id": "16587291559787533656",
-  "cid": "16587291559787533656",
-  "place_id": "ChIJd3_Thz09aTQRWJX4VsrlMeY",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=16587291559787533656",
-  "name": "夜夜見來蛋包飯",
-  "address": "臺中市南區城隍里忠孝路200之1號",
-  "city": "台中市",
-  "lat": 24.130184,
-  "lng": 120.683698,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -15289,8 +15538,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74"
   ]
  },
  {
@@ -15333,6 +15581,47 @@
   "sources": [
    "https://www.threads.com/@brian_tsai0527/post/Dg6qw6YIxVm",
    "https://www.threads.com/@henrymaxiimoff/post/Dg2zjtFkvQO"
+  ]
+ },
+ {
+  "id": "13115192299403993714",
+  "cid": "13115192299403993714",
+  "place_id": "ChIJJVS8bpMXaTQRcuLptuiFArY",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=13115192299403993714",
+  "name": "大山牛肉麵",
+  "address": "臺中市北屯區松安里松竹路二段175號",
+  "city": "台中市",
+  "lat": 24.183122,
+  "lng": 120.695483,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1796521735,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -15694,41 +15983,6 @@
   ]
  },
  {
-  "id": "9872317735202257987",
-  "cid": "9872317735202257987",
-  "place_id": "ChIJ9UyJn2epQjQRQ_yEpKyEAYk",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=9872317735202257987",
-  "name": "大麒麟涮涮鍋",
-  "address": "臺北市中山區中原里長春路110號",
-  "city": "台北市",
-  "lat": 25.054722,
-  "lng": 121.528333,
-  "category": "異國料理",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@1993_crystalmerchant/post/DhKpTBuEoEz"
-  ]
- },
- {
   "id": "16714965602951924564",
   "cid": "16714965602951924564",
   "place_id": "ChIJRfXPKxROXTQRVIvS_Kd89-c",
@@ -16018,16 +16272,8 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [
-    "太陽餅"
-   ],
-   "dishes": [
-    {
-     "name": "太陽餅",
-     "opinion": "mention",
-     "n": 1
-    }
-   ]
+   "items": [],
+   "dishes": []
   },
   "author": {
    "visited": false,
@@ -16968,16 +17214,8 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [
-    "生煎包"
-   ],
-   "dishes": [
-    {
-     "name": "生煎包",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
+   "items": [],
+   "dishes": []
   },
   "author": {
    "visited": false,
@@ -16989,8 +17227,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -17225,18 +17462,18 @@
    ],
    "dishes": [
     {
-     "name": "牛奶鍋燒麵",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
      "name": "辣椒小魚干",
      "opinion": "recommend",
      "n": 1
     },
     {
+     "name": "牛奶鍋燒麵",
+     "opinion": "mention",
+     "n": 1
+    },
+    {
      "name": "蔥油餅",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -17522,6 +17759,41 @@
   ]
  },
  {
+  "id": "120283538321561030",
+  "cid": "120283538321561030",
+  "place_id": "ChIJHaCbqeeVbjQRxtX7pT1VqwE",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=120283538321561030",
+  "name": "山腳甜食",
+  "address": "嘉義市西區書院里蘭井街431號",
+  "city": "嘉義市",
+  "lat": 23.476832,
+  "lng": 120.44299,
+  "category": "甜點・冰品",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@47talk_2020/post/DhVFpWnmDBy"
+  ]
+ },
+ {
   "id": "12879676252682705642",
   "cid": "12879676252682705642",
   "place_id": "ChIJ9QLrumZ2bjQR6tov90_NvbI",
@@ -17583,8 +17855,16 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "早午餐"
+   ],
+   "dishes": [
+    {
+     "name": "早午餐",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -17596,8 +17876,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -17625,6 +17904,49 @@
    "dishes": [
     {
      "name": "義大利麵",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
+  ]
+ },
+ {
+  "id": "14287918915423734769",
+  "cid": "14287918915423734769",
+  "place_id": "ChIJ3dFhthI9aTQR8YtqjY3iSMY",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=14287918915423734769",
+  "name": "嵐肉燥專賣店",
+  "address": "台中市中区大墩里三民路二段87號第二市場內36、37號",
+  "city": "台中市",
+  "lat": 24.142485,
+  "lng": 120.678876,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "肉丸肉燥飯"
+   ],
+   "dishes": [
+    {
+     "name": "肉丸肉燥飯",
      "opinion": "recommend",
      "n": 1
     }
@@ -17640,8 +17962,8 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@edward9218/post/Dgkg6QZxiUE",
+   "https://www.threads.com/@pandora_ynk/post/DgnDdx9Ewel"
   ]
  },
  {
@@ -18022,63 +18344,6 @@
   },
   "sources": [
    "https://www.threads.com/@gracechen388/post/DePYffTkmvH"
-  ]
- },
- {
-  "id": "689394135824660385",
-  "cid": "689394135824660385",
-  "place_id": "ChIJ_______iaDQRofcQYFA4kQk",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=689394135824660385",
-  "name": "康康豬豬血湯",
-  "address": "臺中市豐原區社皮里西勢二街21號",
-  "city": "台中市",
-  "lat": 24.243546,
-  "lng": 120.705967,
-  "category": "台式小吃・飯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "炒麵",
-    "豬血湯"
-   ],
-   "dishes": [
-    {
-     "name": "炒麵",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "豬血湯",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1796521768,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG",
-   "https://www.threads.com/@z_y_song_/post/DgnTaRTmadd",
-   "https://www.threads.com/@zombiejumba/post/Dgkew2ImgYc"
   ]
  },
  {
@@ -18622,6 +18887,41 @@
   ]
  },
  {
+  "id": "16142157327389167307",
+  "cid": "16142157327389167307",
+  "place_id": "ChIJaZ8nDxWpQjQRyw6Af5B2BOA",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16142157327389167307",
+  "name": "意麵王",
+  "address": "臺北市大同區延平里歸綏街202號",
+  "city": "台北市",
+  "lat": 25.05806,
+  "lng": 121.511747,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@ooxx.ddd/post/DhNpADME7r1"
+  ]
+ },
+ {
   "id": "12750733564615160527",
   "cid": "12750733564615160527",
   "place_id": "ChIJ8zK-jX2pQjQRz3KJ6J6087A",
@@ -18926,6 +19226,41 @@
   ]
  },
  {
+  "id": "3587537939722906718",
+  "cid": "3587537939722906718",
+  "place_id": "ChIJy4rgQoOpQjQRXqxro79-yTE",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=3587537939722906718",
+  "name": "政江號合好號",
+  "address": "臺北市萬華區日祥里萬大路423巷42號",
+  "city": "台北市",
+  "lat": 25.021547,
+  "lng": 121.501219,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@hi.i.am.rabbit44/post/DhPZCN1Eq6h"
+  ]
+ },
+ {
   "id": "5943492551510027536",
   "cid": "5943492551510027536",
   "place_id": "ChIJEyhBTqOpQjQREG3vUfyGe1I",
@@ -19165,8 +19500,16 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "鴨肉羹"
+   ],
+   "dishes": [
+    {
+     "name": "鴨肉羹",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -19178,8 +19521,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@ocean_and_moutain/post/DhUW7iRmD3b",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@ocean_and_moutain/post/DhUW7iRmD3b"
   ]
  },
  {
@@ -19593,8 +19935,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -19614,7 +19955,7 @@
    "recommendations": 1,
    "recommenders": 1,
    "author_reaction": "unknown",
-   "asked_by_author": false,
+   "asked_by_author": true,
    "negative": 0,
    "items": [],
    "dishes": []
@@ -20040,6 +20381,47 @@
   ]
  },
  {
+  "id": "8727552844200829948",
+  "cid": "8727552844200829948",
+  "place_id": "ChIJXS_yRcSrQjQR_GMKPRJ_Hnk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=8727552844200829948",
+  "name": "李氏咖啡",
+  "address": "臺北市大安區忠孝東路四段205巷29弄7號",
+  "city": "台北市",
+  "lat": 25.043237,
+  "lng": 121.552351,
+  "category": "飲料・咖啡・酒",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1793007712,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@ccccc.97_/post/DhLf4WqGHGB"
+  ]
+ },
+ {
   "id": "2886158268912595607",
   "cid": "2886158268912595607",
   "place_id": "ChIJ52M4aQOrQjQRl3IXcKexDSg",
@@ -20230,6 +20612,55 @@
   ]
  },
  {
+  "id": "3844199009316662173",
+  "cid": "3844199009316662173",
+  "place_id": "ChIJ108UywKoQjQRnWs6rKFWWTU",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=3844199009316662173",
+  "name": "板橋高記生炒魷魚",
+  "address": "新北市板橋區黃石里宮口街28號",
+  "city": "新北市",
+  "lat": 25.010283,
+  "lng": 121.457412,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "生炒魷魚",
+    "蘿蔔糕"
+   ],
+   "dishes": [
+    {
+     "name": "生炒魷魚",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "蘿蔔糕",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@yamscott07/post/DhLjjABEs4N"
+  ]
+ },
+ {
   "id": "amap:B0FFHS2P8O",
   "cid": null,
   "place_id": null,
@@ -20319,29 +20750,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "麻薏",
-    "炒麵",
-    "米粉",
-    "肉燥飯"
+    "麻薏炒麵",
+    "米粉肉燥飯"
    ],
    "dishes": [
     {
-     "name": "麻薏",
+     "name": "麻薏炒麵",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "炒麵",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "米粉",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "肉燥飯",
+     "name": "米粉肉燥飯",
      "opinion": "recommend",
      "n": 1
     }
@@ -20716,7 +21135,7 @@
    "dishes": [
     {
      "name": "雞肉飯",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -20731,8 +21150,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -20769,76 +21187,6 @@
   "sources": [
    "https://www.threads.com/@brown_eyes_0211/post/Ddv5Ll1FCR9",
    "https://www.threads.com/@jacklee.tw/post/Dd9KyaokmOq"
-  ]
- },
- {
-  "id": "8113263844778189480",
-  "cid": "8113263844778189480",
-  "place_id": "ChIJ0yHQFSSUbjQRqCIGHXsamHA",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=8113263844778189480",
-  "name": "桔吉力早餐",
-  "address": "嘉義市西區培元里仁愛路344號",
-  "city": "嘉義市",
-  "lat": 23.472175,
-  "lng": 120.442637,
-  "category": "早午餐・漢堡・麵包",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74"
-  ]
- },
- {
-  "id": "7129439268158451191",
-  "cid": "7129439268158451191",
-  "place_id": "ChIJk7yab589aTQR9y1Osj3b8GI",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=7129439268158451191",
-  "name": "梁婆婆臭豆腐",
-  "address": "臺中市西區昇平里美村路一段312號",
-  "city": "台中市",
-  "lat": 24.146087,
-  "lng": 120.661489,
-  "category": "台式小吃・飯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@edward9218/post/Dgkg6QZxiUE"
   ]
  },
  {
@@ -21172,6 +21520,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -21235,7 +21584,7 @@
    "dishes": [
     {
      "name": "雞肉飯",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -21250,8 +21599,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -21357,41 +21705,6 @@
   },
   "sources": [
    "https://www.threads.com/@rainfox2k3/post/Ddy-Jrak-kN"
-  ]
- },
- {
-  "id": "11779748577293685583",
-  "cid": "11779748577293685583",
-  "place_id": "ChIJXR2xfoc9aTQRT9MAVesSeqM",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=11779748577293685583",
-  "name": "正川味牛肉麵",
-  "address": "臺中市西屯區何仁里重慶路185號",
-  "city": "台中市",
-  "lat": 24.168022,
-  "lng": 120.657712,
-  "category": "牛肉麵・牛肉湯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -21666,6 +21979,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -21828,12 +22142,12 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "招牌砂鍋雞湯",
+    "砂鍋雞湯",
     "東坡肉"
    ],
    "dishes": [
     {
-     "name": "招牌砂鍋雞湯",
+     "name": "砂鍋雞湯",
      "opinion": "recommend",
      "n": 1
     },
@@ -22188,6 +22502,41 @@
   ]
  },
  {
+  "id": "17808916475708012085",
+  "cid": "17808916475708012085",
+  "place_id": "ChIJd0tVcMIXaTQRNXYt0S37Jfc",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=17808916475708012085",
+  "name": "浪花壽司專賣店",
+  "address": "臺中市北屯區大連路二段229號",
+  "city": "台中市",
+  "lat": 24.175763,
+  "lng": 120.688609,
+  "category": "異國料理",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
+  ]
+ },
+ {
   "id": "14306023320467912323",
   "cid": "14306023320467912323",
   "place_id": "ChIJmV_iwrupQjQRg7bx1Gk0icY",
@@ -22500,58 +22849,16 @@
   ]
  },
  {
-  "id": "4003643417356467972",
-  "cid": "4003643417356467972",
-  "place_id": "ChIJWWZm32k9aTQRBP_c0nnMjzc",
+  "id": "17050764044093336236",
+  "cid": "17050764044093336236",
+  "place_id": "ChIJ9_LGnAaqQjQRrKovLY97oOw",
   "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=4003643417356467972",
-  "name": "湖南味",
-  "address": "No, No. 248號精武路樂英里北區臺中市404",
-  "city": "台中市",
-  "lat": 24.147094,
-  "lng": 120.689105,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1796522744,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG",
-   "https://www.threads.com/@una.xc/post/DgsBzgDI6Z4"
-  ]
- },
- {
-  "id": "7240415808187134202",
-  "cid": "7240415808187134202",
-  "place_id": "ChIJacyxk0w9aTQR-vAd8dAfe2Q",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=7240415808187134202",
-  "name": "湯棧 公益店",
-  "address": "臺中市南屯區溝墘里公益路二段248號",
-  "city": "台中市",
-  "lat": 24.151133,
-  "lng": 120.644745,
+  "maps_url": "https://maps.google.com/?cid=17050764044093336236",
+  "name": "湯媽精緻小火鍋",
+  "address": "臺北市文山區景東里景興路155號",
+  "city": "台北市",
+  "lat": 24.993704,
+  "lng": 121.544733,
   "category": "燒烤・鍋物",
   "brand": null,
   "community": {
@@ -22573,7 +22880,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
+   "https://www.threads.com/@anann.lin/post/DhKdHiREsHm"
   ]
  },
  {
@@ -22609,49 +22916,6 @@
   },
   "sources": [
    "https://www.threads.com/@_seeyatmr/post/DhDPREvH6Wq"
-  ]
- },
- {
-  "id": "12920625048820841458",
-  "cid": "12920625048820841458",
-  "place_id": "ChIJI2wt0sCrQjQR8vv6hgZIT7M",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=12920625048820841458",
-  "name": "溫州大餛飩",
-  "address": "臺北市大安區建安里忠孝東路四段181巷10弄2號",
-  "city": "台北市",
-  "lat": 25.042014,
-  "lng": 121.550481,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "蝦肉餛飩湯"
-   ],
-   "dishes": [
-    {
-     "name": "蝦肉餛飩湯",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@jean1230_/post/DfuqDrxGs7Z"
   ]
  },
  {
@@ -22722,6 +22986,41 @@
   },
   "sources": [
    "https://www.threads.com/@bx.e7j/post/DgS800kkyZc"
+  ]
+ },
+ {
+  "id": "2203968718198338451",
+  "cid": "2203968718198338451",
+  "place_id": "ChIJWcU-xvUXaTQRk_NIQN8Rlh4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=2203968718198338451",
+  "name": "滷味樂園水湳大鵬店",
+  "address": "臺中市西屯區大福里大鵬路29-4號",
+  "city": "台中市",
+  "lat": 24.17806,
+  "lng": 120.667529,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@rabbitfood0528/post/DhLccnfna2v"
   ]
  },
  {
@@ -22932,6 +23231,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -23408,6 +23708,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -23436,7 +23737,7 @@
    "dishes": [
     {
      "name": "水晶餃",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -23451,8 +23752,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -23688,42 +23988,6 @@
   ]
  },
  {
-  "id": "2943353805371130638",
-  "cid": "2943353805371130638",
-  "place_id": "ChIJUWwbiog9aTQRDsNwAbHk2Cg",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=2943353805371130638",
-  "name": "牛庵",
-  "address": "臺中市西屯區何仁里文心路三段107-16號",
-  "city": "台中市",
-  "lat": 24.167743,
-  "lng": 120.653437,
-  "category": "拉麵",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@1a6uehcno1u/post/DgLHUsAEsxF",
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "10531808296216389716",
   "cid": "10531808296216389716",
   "place_id": "ChIJrSoMglCuQjQRVGh9cth_KJI",
@@ -23913,55 +24177,6 @@
   ]
  },
  {
-  "id": "5329195803250694379",
-  "cid": "5329195803250694379",
-  "place_id": "ChIJFcuTyhI9aTQR65hCB1kb9Uk",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=5329195803250694379",
-  "name": "王家菜頭粿糯米腸",
-  "address": "臺中市中區大墩里三民路二段87號",
-  "city": "台中市",
-  "lat": 24.142137,
-  "lng": 120.679075,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "菜頭粿",
-    "糯米腸"
-   ],
-   "dishes": [
-    {
-     "name": "菜頭粿",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "糯米腸",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@hiori_yo1225/post/DgmMQEikW9k"
-  ]
- },
- {
   "id": "8415270433936253968",
   "cid": "8415270433936253968",
   "place_id": "ChIJf2Q6B6kCaDQRECSep98LyXQ",
@@ -24070,49 +24285,6 @@
   },
   "sources": [
    "https://www.threads.com/@mugen_qq/post/Dd9XE7vmLeQ"
-  ]
- },
- {
-  "id": "14923086175123563323",
-  "cid": "14923086175123563323",
-  "place_id": "ChIJX6SROoYXaTQRO2PIdM9zGc8",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=14923086175123563323",
-  "name": "玖饌集 逢甲店",
-  "address": "臺中市西屯區西平里文華146號",
-  "city": "台中市",
-  "lat": 24.183057,
-  "lng": 120.646368,
-  "category": "早午餐・漢堡・麵包",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "酥皮蛋餅"
-   ],
-   "dishes": [
-    {
-     "name": "酥皮蛋餅",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg"
   ]
  },
  {
@@ -25005,49 +25177,6 @@
   ]
  },
  {
-  "id": "16278991333272402937",
-  "cid": "16278991333272402937",
-  "place_id": "ChIJDZPdr-xHaTQR-TtdKV6Y6uE",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=16278991333272402937",
-  "name": "秀水湯包",
-  "address": "彰化縣秀水鄉安溪村彰水路一段590號",
-  "city": "彰化縣",
-  "lat": 24.050177,
-  "lng": 120.511282,
-  "category": "台式小吃・飯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "湯包"
-   ],
-   "dishes": [
-    {
-     "name": "湯包",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@nononosilla/post/Dgk8VwMk7C1"
-  ]
- },
- {
   "id": "6623419031663695514",
   "cid": "6623419031663695514",
   "place_id": "ChIJTamFOQqrQjQRmlbgVIQc61s",
@@ -25439,6 +25568,41 @@
   ]
  },
  {
+  "id": "17593721987097802145",
+  "cid": "17593721987097802145",
+  "place_id": "ChIJccmtJUU9aTQRobXxhe50KfQ",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=17593721987097802145",
+  "name": "精武路菜脯雞",
+  "address": "臺中市東區東南里精武路65號",
+  "city": "台中市",
+  "lat": 24.147811,
+  "lng": 120.695192,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@purpurrotlin/post/DgnLZ53n2wl"
+  ]
+ },
+ {
   "id": "386905802994527983",
   "cid": "386905802994527983",
   "place_id": "ChIJEYi9aIJ2bjQR764GJceQXgU",
@@ -25591,6 +25755,49 @@
   },
   "sources": [
    "https://www.threads.com/@xuanyug/post/DgsixMEo918"
+  ]
+ },
+ {
+  "id": "17205139491847307449",
+  "cid": "17205139491847307449",
+  "place_id": "ChIJ_8qDQDCUbjQRuYCaCjbvxO4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=17205139491847307449",
+  "name": "羅山生炒鱔魚麵",
+  "address": "嘉義市東區文化里延平街270-1號",
+  "city": "嘉義市",
+  "lat": 23.476777,
+  "lng": 120.449097,
+  "category": "麵食・水餃",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "炒鱔魚麵"
+   ],
+   "dishes": [
+    {
+     "name": "炒鱔魚麵",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@f597/post/DhUfupRGLhn"
   ]
  },
  {
@@ -25770,47 +25977,6 @@
   ]
  },
  {
-  "id": "12619329219148216957",
-  "cid": "12619329219148216957",
-  "place_id": "ChIJk842D3zmZzQRfXoJkxDdIK8",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=12619329219148216957",
-  "name": "羅東紅豆湯圓",
-  "address": "宜蘭縣羅東鎮中山里中山路三段180號",
-  "city": "宜蘭縣",
-  "lat": 24.674934,
-  "lng": 121.770255,
-  "category": "甜點・冰品",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1795917755,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@ru03iiii/post/DhP4MgrE3B7"
-  ]
- },
- {
   "id": "7310756624522249028",
   "cid": "7310756624522249028",
   "place_id": "ChIJH0l-433mZzQRRIP7e2oGdWU",
@@ -25852,6 +26018,47 @@
   "sources": [
    "https://www.threads.com/@qaz90004/post/DgSxC9DkyGP",
    "https://www.threads.com/@rururooooo/post/DgSvGJKIw__"
+  ]
+ },
+ {
+  "id": "1056947165967198235",
+  "cid": "1056947165967198235",
+  "place_id": "ChIJE9NMj_AVaTQRG6jU9dgHqw4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1056947165967198235",
+  "name": "羅林小館",
+  "address": "臺中市西屯區福聯里福科路845-1號",
+  "city": "台中市",
+  "lat": 24.187164,
+  "lng": 120.607775,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1796521807,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "sources": [
+   "https://www.threads.com/@asha0.ov/post/Dglng6qiAVG"
   ]
  },
  {
@@ -25933,6 +26140,41 @@
   ]
  },
  {
+  "id": "16820619527092764037",
+  "cid": "16820619527092764037",
+  "place_id": "ChIJYSCzVSs9aTQRhf1cJlfYbuk",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=16820619527092764037",
+  "name": "美賣早餐",
+  "address": "臺中市北屯區平安里青島路四段45號",
+  "city": "台中市",
+  "lat": 24.168284,
+  "lng": 120.687162,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@maison.dugout/post/DhUzsbbI0yI"
+  ]
+ },
+ {
   "id": "2531298878824731700",
   "cid": "2531298878824731700",
   "place_id": "ChIJMdY_HrepQjQRNFSxPOv6ICM",
@@ -26003,49 +26245,6 @@
   ]
  },
  {
-  "id": "99213283320540273",
-  "cid": "99213283320540273",
-  "place_id": "ChIJGczs11upQjQRcSxSnfR5YAE",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=99213283320540273",
-  "name": "老主顧紅蟳薑母鴨總店",
-  "address": "臺北市中山區新福里民權東路二段67號",
-  "city": "台北市",
-  "lat": 25.062739,
-  "lng": 121.531203,
-  "category": "燒烤・鍋物",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [
-    "薑母鴨"
-   ],
-   "dishes": [
-    {
-     "name": "薑母鴨",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@will.i.am_dly/post/DgNNCsfGNFM"
-  ]
- },
- {
   "id": "12009484062583534486",
   "cid": "12009484062583534486",
   "place_id": "ChIJExJGLRSpQjQRlrMBPiBCqqY",
@@ -26078,47 +26277,6 @@
   },
   "sources": [
    "https://www.threads.com/@dou_bleburger/post/DgLEn8Mn2yT"
-  ]
- },
- {
-  "id": "15857288467300926540",
-  "cid": "15857288467300926540",
-  "place_id": "ChIJMQsLjdwXaTQRTMRecthnENw",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=15857288467300926540",
-  "name": "老向的店",
-  "address": "臺中市北屯區平德里北平路三段173號",
-  "city": "台中市",
-  "lat": 24.17098,
-  "lng": 120.684535,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1796522690,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -26314,7 +26472,7 @@
    "recommendations": 1,
    "recommenders": 1,
    "author_reaction": "unknown",
-   "asked_by_author": false,
+   "asked_by_author": true,
    "negative": 0,
    "items": [],
    "dishes": []
@@ -26529,61 +26687,6 @@
   },
   "sources": [
    "https://www.threads.com/@luffa.6667/post/Dgpi5q3EUKR"
-  ]
- },
- {
-  "id": "2980129407961066773",
-  "cid": "2980129407961066773",
-  "place_id": "ChIJ-f-RbwA9aTQRFe02OuiLWyk",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=2980129407961066773",
-  "name": "肉料理·福",
-  "address": "臺中市西區中興里向上北路145號",
-  "city": "台中市",
-  "lat": 24.147722,
-  "lng": 120.662778,
-  "category": "異國料理",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "炒牛心",
-    "炒飯",
-    "涼拌豬耳朵"
-   ],
-   "dishes": [
-    {
-     "name": "炒牛心",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "炒飯",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "涼拌豬耳朵",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg"
   ]
  },
  {
@@ -26934,8 +27037,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -27025,41 +27127,6 @@
   ]
  },
  {
-  "id": "11219697177408808504",
-  "cid": "11219697177408808504",
-  "place_id": "ChIJZW9OvqQ9aTQROKbnaiNftJs",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=11219697177408808504",
-  "name": "若柳一筋",
-  "address": "臺中市西區大忠里大忠南街49號",
-  "city": "台中市",
-  "lat": 24.140825,
-  "lng": 120.655836,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@edward9218/post/Dgkg6QZxiUE"
-  ]
- },
- {
   "id": "amap:B0JUKH4CII",
   "cid": null,
   "place_id": null,
@@ -27134,8 +27201,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -27559,41 +27625,6 @@
   ]
  },
  {
-  "id": "11637145566034713233",
-  "cid": "11637145566034713233",
-  "place_id": "ChIJP39tNmk9aTQRkdoCbzxyf6E",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=11637145566034713233",
-  "name": "蘇記健康滷味 一中店",
-  "address": "臺中市北區新興里太平路89號",
-  "city": "台中市",
-  "lat": 24.148098,
-  "lng": 120.6837,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "4394400544409740448",
   "cid": "4394400544409740448",
   "place_id": "ChIJ3yRwh96rQjQRoGRTOgMM_Dw",
@@ -27944,7 +27975,7 @@
    "dishes": [
     {
      "name": "香腸",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     }
    ]
@@ -27959,8 +27990,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV"
   ]
  },
  {
@@ -28165,8 +28195,16 @@
    "author_reaction": "unknown",
    "asked_by_author": false,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "雞白湯拉麵"
+   ],
+   "dishes": [
+    {
+     "name": "雞白湯拉麵",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -28200,8 +28238,16 @@
    "author_reaction": "unknown",
    "asked_by_author": true,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "豚骨"
+   ],
+   "dishes": [
+    {
+     "name": "豚骨",
+     "opinion": "mention",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
@@ -28215,42 +28261,6 @@
   "sources": [
    "https://www.threads.com/@1a6uehcno1u/post/DgLHUsAEsxF",
    "https://www.threads.com/@hyyyy_0422/post/DgkmV7xmnBh"
-  ]
- },
- {
-  "id": "9331326085708719071",
-  "cid": "9331326085708719071",
-  "place_id": "ChIJO46uGryrQjQR3yMBrqKHf4E",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=9331326085708719071",
-  "name": "象廚泰式料理",
-  "address": "臺北市信義區興雅里基隆路一段147巷9號",
-  "city": "台北市",
-  "lat": 25.042471,
-  "lng": 121.566225,
-  "category": "異國料理",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@pig88877/post/De6osuik3yZ",
-   "https://www.threads.com/@zs_0423/post/DhMLiL8CI8Q"
   ]
  },
  {
@@ -28447,8 +28457,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@___ypyp___/post/DhUb5Uukj74"
   ]
  },
  {
@@ -28678,50 +28687,6 @@
   ]
  },
  {
-  "id": "62975391059977107",
-  "cid": "62975391059977107",
-  "place_id": "ChIJR0kESliXbjQRk6O41ci73wA",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=62975391059977107",
-  "name": "這一家火雞肉飯",
-  "address": "嘉義市西區自由路上近友愛路口",
-  "city": "嘉義市",
-  "lat": 23.489007,
-  "lng": 120.435584,
-  "category": "台式小吃・飯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "雞肉飯"
-   ],
-   "dishes": [
-    {
-     "name": "雞肉飯",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@table_for_duo/post/DhUeiA4mQaV",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
-  ]
- },
- {
   "id": "4719351663621850073",
   "cid": "4719351663621850073",
   "place_id": "ChIJP97_CCipQjQR2UNUeFWBfkE",
@@ -28755,49 +28720,6 @@
   "sources": [
    "https://www.threads.com/@lovely_yuyu_0115/post/De7Hh0vI4zM",
    "https://www.threads.com/@zeke_6973/post/De65jiTjxbi"
-  ]
- },
- {
-  "id": "5331220869084651985",
-  "cid": "5331220869084651985",
-  "place_id": "ChIJkVRDEyEWaTQR0aHwaCJN_Ek",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=5331220869084651985",
-  "name": "逢甲燒餅豆漿",
-  "address": "臺中市西屯區西平里福星路315號",
-  "city": "台中市",
-  "lat": 24.181405,
-  "lng": 120.645118,
-  "category": "早午餐・漢堡・麵包",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "起司蛋餅"
-   ],
-   "dishes": [
-    {
-     "name": "起司蛋餅",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg"
   ]
  },
  {
@@ -29860,41 +29782,6 @@
   ]
  },
  {
-  "id": "17467504731278022094",
-  "cid": "17467504731278022094",
-  "place_id": "ChIJy52TyhI9aTQRzhVInAELafI",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=17467504731278022094",
-  "name": "阿棋 三代福州意麵老店",
-  "address": "臺中市中區三民路二段7號第二市場內1",
-  "city": "台中市",
-  "lat": 24.142604,
-  "lng": 120.678762,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@edward9218/post/Dgkg6QZxiUE"
-  ]
- },
- {
   "id": "18325724533050985749",
   "cid": "18325724533050985749",
   "place_id": "ChIJpb7OwTCUbjQRFU0qdF4NUv4",
@@ -29934,8 +29821,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@qqiechup/post/DhUsBano-Y8"
   ]
  },
  {
@@ -30012,41 +29898,6 @@
   ]
  },
  {
-  "id": "10258479867669223776",
-  "cid": "10258479867669223776",
-  "place_id": "ChIJaafa_G89aTQRYJnrfxZxXY4",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=10258479867669223776",
-  "name": "阿源麻油雞",
-  "address": "臺中市北區五常里五權路341號",
-  "city": "台中市",
-  "lat": 24.152442,
-  "lng": 120.680023,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
-  ]
- },
- {
   "id": "2130148944644219788",
   "cid": "2130148944644219788",
   "place_id": "ChIJjQ90PiSUbjQRjCMx3C3Pjx0",
@@ -30066,11 +29917,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "半熟蛋"
+    "雞肉飯"
    ],
    "dishes": [
     {
-     "name": "半熟蛋",
+     "name": "雞肉飯",
      "opinion": "recommend",
      "n": 1
     }
@@ -30086,8 +29937,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@y.ty.00/post/DhUfFDCGSvL",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@y.ty.00/post/DhUfFDCGSvL"
   ]
  },
  {
@@ -30130,8 +29980,7 @@
    "lists": []
   },
   "sources": [
-   "https://www.threads.com/@y.ty.00/post/DhUfFDCGSvL",
-   "https://www.threads.com/@zeke_6973/post/DhUW4RhIDRi"
+   "https://www.threads.com/@y.ty.00/post/DhUfFDCGSvL"
   ]
  },
  {
@@ -30489,6 +30338,41 @@
   ]
  },
  {
+  "id": "6105160090729632693",
+  "cid": "6105160090729632693",
+  "place_id": "ChIJUVjWly2UbjQRtdPUiMHiuVQ",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=6105160090729632693",
+  "name": "阿進土產牛肉湯",
+  "address": "嘉義市西區國華里民生北路344號",
+  "city": "嘉義市",
+  "lat": 23.482854,
+  "lng": 120.445978,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@47talk_2020/post/DhVFpWnmDBy"
+  ]
+ },
+ {
   "id": "11629441033409262570",
   "cid": "11629441033409262570",
   "place_id": "ChIJVekOQBkWaTQR6vO1JAETZKE",
@@ -30648,49 +30532,6 @@
   },
   "sources": [
    "https://www.threads.com/@kululu.yy/post/DfWowSlmbcu"
-  ]
- },
- {
-  "id": "10201368994509125185",
-  "cid": "10201368994509125185",
-  "place_id": "ChIJXSP5VoPkZzQRQXZmJA2Lko0",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=10201368994509125185",
-  "name": "陳茂庚員山魚丸米粉",
-  "address": "宜蘭縣員山鄉員山村員山路一段269號",
-  "city": "宜蘭縣",
-  "lat": 24.744346,
-  "lng": 121.725165,
-  "category": "麵食・水餃",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "魚丸米粉"
-   ],
-   "dishes": [
-    {
-     "name": "魚丸米粉",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@9ylcn/post/DgTwOggmOXu"
   ]
  },
  {
@@ -31582,7 +31423,7 @@
   "amap_id": null,
   "maps_url": "https://maps.google.com/?cid=16168762208124192245",
   "name": "順口香麥仔煎",
-  "address": "台中市南区信义南街民意街 第三市場A54號",
+  "address": "臺中市南區信義南街民意街 第三市場A54號",
   "city": "台中市",
   "lat": 24.131631,
   "lng": 120.683087,
@@ -31595,17 +31436,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "麥仔煎",
     "高麗菜",
     "花生芝麻",
-    "紅豆"
+    "紅豆口味"
    ],
    "dishes": [
-    {
-     "name": "麥仔煎",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "高麗菜",
      "opinion": "recommend",
@@ -31613,11 +31448,11 @@
     },
     {
      "name": "花生芝麻",
-     "opinion": "recommend",
+     "opinion": "mention",
      "n": 1
     },
     {
-     "name": "紅豆",
+     "name": "紅豆口味",
      "opinion": "mention",
      "n": 1
     }
@@ -31809,6 +31644,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@dear.little_cravings/post/Dgkkk2rk8cg",
    "https://www.threads.com/@meiyi_tablenote/post/Dgkn-e-ozKF"
   ]
  },
@@ -31972,6 +31808,49 @@
   },
   "sources": [
    "https://www.threads.com/@be1ng_binggg/post/DfqLdS2nzW7"
+  ]
+ },
+ {
+  "id": "10023533971105427033",
+  "cid": "10023533971105427033",
+  "place_id": "ChIJ2SrpSUiUbjQRWa7MLQq_Gos",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=10023533971105427033",
+  "name": "體育館海鮮碳烤",
+  "address": "嘉義市東區朝陽里垂楊路34號",
+  "city": "嘉義市",
+  "lat": 23.475022,
+  "lng": 120.46029,
+  "category": "其他美食",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": true,
+   "negative": 0,
+   "items": [
+    "雞片飯"
+   ],
+   "dishes": [
+    {
+     "name": "雞片飯",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@47talk_2020/post/DhVFpWnmDBy"
   ]
  },
  {
@@ -32235,42 +32114,6 @@
   ]
  },
  {
-  "id": "358545939478982801",
-  "cid": "358545939478982801",
-  "place_id": "ChIJk_dUSW09aTQRkbBN3qHP-QQ",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=358545939478982801",
-  "name": "魯肉邱",
-  "address": "臺中市中區大墩里台灣大道一段403巷1號5 號 No",
-  "city": "台中市",
-  "lat": 24.142708,
-  "lng": 120.678557,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@edward9218/post/Dgkg6QZxiUE",
-   "https://www.threads.com/@mwang123/post/DgpjYUikRxx"
-  ]
- },
- {
   "id": "13775006765735546827",
   "cid": "13775006765735546827",
   "place_id": "ChIJRRC3nKDlZzQRyw9FmqunKr8",
@@ -32311,41 +32154,6 @@
   },
   "sources": [
    "https://www.threads.com/@gitseng/post/DgStOb_gQ6g"
-  ]
- },
- {
-  "id": "6069787237350656047",
-  "cid": "6069787237350656047",
-  "place_id": "ChIJySG9V249aTQRL0h8UFU3PFQ",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=6069787237350656047",
-  "name": "鮮道口福牛肉麵",
-  "address": "臺中市南屯區田心里向心路99號",
-  "city": "台中市",
-  "lat": 24.140996,
-  "lng": 120.645226,
-  "category": "牛肉麵・牛肉湯",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": false,
-   "saved_at": null,
-   "saved_note": null,
-   "lists": []
-  },
-  "sources": [
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG"
   ]
  },
  {
@@ -32522,75 +32330,6 @@
   },
   "sources": [
    "https://www.threads.com/@hongyu._0326/post/DgS59xokzZk"
-  ]
- },
- {
-  "id": "14431212973797834017",
-  "cid": "14431212973797834017",
-  "place_id": "ChIJq6q60oA9aTQRIX06Zb33Rcg",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=14431212973797834017",
-  "name": "鵝媽媽鵝肉",
-  "address": "臺中市西屯區何德里西屯路二段62號",
-  "city": "台中市",
-  "lat": 24.164965,
-  "lng": 120.65815,
-  "category": "其他美食",
-  "brand": null,
-  "community": {
-   "recommendations": 1,
-   "recommenders": 1,
-   "author_reaction": "unknown",
-   "asked_by_author": true,
-   "negative": 0,
-   "items": [
-    "脆腸",
-    "下水",
-    "鵝肉",
-    "鴨肉"
-   ],
-   "dishes": [
-    {
-     "name": "脆腸",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "下水",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "鵝肉",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "鴨肉",
-     "opinion": "recommend",
-     "n": 1
-    }
-   ]
-  },
-  "author": {
-   "visited": false,
-   "recommends": null,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1796522381,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "sources": [
-   "https://www.threads.com/@wz.406/post/Dgkg-94GAJG",
-   "https://www.threads.com/@yukix60/post/DgnBgkToAqK",
-   "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4"
   ]
  },
  {
@@ -33034,6 +32773,7 @@
    "lists": []
   },
   "sources": [
+   "https://www.threads.com/@01ivia2020/post/DhV1R-yGKqd",
    "https://www.threads.com/@strawman_shield/post/DdafpHrlPQM"
   ]
  },
@@ -33091,8 +32831,16 @@
    "author_reaction": "unknown",
    "asked_by_author": false,
    "negative": 0,
-   "items": [],
-   "dishes": []
+   "items": [
+    "拉麵"
+   ],
+   "dishes": [
+    {
+     "name": "拉麵",
+     "opinion": "recommend",
+     "n": 1
+    }
+   ]
   },
   "author": {
    "visited": false,
