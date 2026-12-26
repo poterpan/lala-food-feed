@@ -1903,6 +1903,13 @@ window.LALA_POSTS = {
    "text": "对，我去的a13店"
   }
  ],
+ "1976702762319013495": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG",
+   "date": "2026-12-23",
+   "text": "18冠军，药膳味汤底，我不太爱"
+  }
+ ],
  "15314875807022343279": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgaK1epIPHQ",
@@ -2009,13 +2016,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhCjF--oOyI",
    "date": "2026-12-17",
    "text": "冒雨抱着一盒鸡蛋糕去上课\n觉得自己超级像一只鸡妈妈"
-  }
- ],
- "1976702762319013495": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG",
-   "date": "2026-12-23",
-   "text": "18冠军，药膳味汤底，我不太爱"
   }
  ],
  "11924104110035498762": [
