@@ -81,6 +81,18 @@ window.LALA_POSTS = {
    "text": "下港吔羊肉專賣店。羊肉串非常非常小份，就一口的量，别点羊肉串"
   }
  ],
+ "16088604315061373736": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgSn2MYE3ac",
+   "date": "2026-11-28",
+   "text": "那边我去过三次\n暖男炸鸡不错吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhN8YcjIO2g",
+   "date": "2026-12-21",
+   "text": "放心，吃过了"
+  }
+ ],
  "10636327050471126616": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DhA0QoGoISm",
@@ -705,11 +717,6 @@ window.LALA_POSTS = {
  ],
  "16120519526898833584": [
   {
-   "url": "https://www.threads.com/@zeke_6973/post/DgluzIZoLns",
-   "date": "2026-12-06",
-   "text": "感谢，笔记了！"
-  },
-  {
    "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
    "date": "2026-12-08",
    "text": "1️⃣猪肉汤包和皮蛋干面都超好吃，牛肉起司的反而一般般，原味的更好吃。皮韧、肉鲜、汤多。干面一看就知道美味。\n2️⃣饭店步行5分钟就到了的包子店，汤包最好吃，蛋饼平平无奇，一定要手动加辣椒酱！包子皮是发面的，有咬劲，皮不薄不厚刚刚好，很有味。\n3️⃣这家鸡排类型很独特，肉质松散，没有很多汁水，比较干香的类型。（我还是喜欢昌平那家的无骨腿排）\n4️⃣红油馄饨面应该比较好吃，点的另一个馄饨汤意面，面泡的烂烂的。馄饨是好吃的，肉馅很鲜，价格便宜。但是说是红油，其实更像红汤。要等待比较久，人非常多。\n5️⃣猪肉起司胡椒饼。也是要等要预约，个人感觉皮有点厚了，更喜欢饶河夜市那家。但是人家只卖50块一个，还要什么自行车？\n6️⃣全家买的韩国玉米须茶，真好喝啊！这辈子喝过最好喝的瓶装玉米须茶。我决定把超商的贵价瓶装茶全部喝一遍，因为感觉每个都不错喝。"
@@ -920,11 +927,6 @@ window.LALA_POSTS = {
   }
  ],
  "14431212973797834017": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgluvulIE8K",
-   "date": "2026-12-06",
-   "text": "感谢，笔记了"
-  },
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4",
    "date": "2026-12-06",
@@ -1301,13 +1303,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgSqvAxgdFN",
    "date": "2026-11-28",
    "text": "吃过"
-  }
- ],
- "16088604315061373736": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgSn2MYE3ac",
-   "date": "2026-11-28",
-   "text": "那边我去过三次\n暖男炸鸡不错吃"
   }
  ],
  "12673933957849692846": [
