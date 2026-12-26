@@ -2436,6 +2436,18 @@ window.LALA_POSTS = {
    "text": "加分"
   }
  ],
+ "11496230489420672286": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DdfpclmoLoh",
+   "date": "2026-09-20",
+   "text": "我一定要吃😋"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgLF8VOgUYS",
+   "date": "2026-11-25",
+   "text": "早上实在起不来"
+  }
+ ],
  "3482488932888708341": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfnDnkpAW5D",
@@ -2453,18 +2465,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgCvmp2IBKp",
    "date": "2026-11-22",
    "text": "（笔记）"
-  }
- ],
- "11496230489420672286": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdfpclmoLoh",
-   "date": "2026-09-20",
-   "text": "我一定要吃😋"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgLF8VOgUYS",
-   "date": "2026-11-25",
-   "text": "早上实在起不来"
   }
  ],
  "16990795618530835403": [
