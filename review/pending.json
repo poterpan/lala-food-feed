@@ -948,6 +948,22 @@
   }
  },
  {
+  "key": "taiwan|鵝媽媽||圖書館巷子",
+  "query": "鵝媽媽 圖書館巷子",
+  "reasons": [
+   "decision_target_changed"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鵝媽媽鵝肉",
+   "address": "407臺中市西屯區何德里西屯路二段62號",
+   "cid": "14431212973797834017",
+   "place_id": "ChIJq6q60oA9aTQRIX06Zb33Rcg",
+   "maps": "https://maps.google.com/?cid=14431212973797834017"
+  }
+ },
+ {
   "key": "taiwan|咖哩88||世新大學",
   "query": "咖哩88 世新大学",
   "reasons": [
@@ -2969,6 +2985,22 @@
    "cid": "12430949779945117360",
    "place_id": "ChIJHx6VfI-VbjQRsFZZfvaag6w",
    "maps": "https://maps.google.com/?cid=12430949779945117360"
+  }
+ },
+ {
+  "key": "taiwan|鼎泰豐||四平街",
+  "query": "鼎泰豐 四平街 松江南京",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鼎泰豐 南西店",
+   "address": "104臺北市中山區民安里南京西路12號B2",
+   "cid": "16094901985538208302",
+   "place_id": "ChIJbbvUtW6pQjQRLvK71hSUXN8",
+   "maps": "https://maps.google.com/?cid=16094901985538208302"
   }
  },
  {
