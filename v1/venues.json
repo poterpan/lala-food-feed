@@ -128,11 +128,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "雞腿肉",
     "羊肉",
     "檸檬",
+    "牛肉",
     "牛小排",
-    "牛肉"
+    "雞腿肉"
    ],
    "dishes": [
     {
@@ -141,17 +141,17 @@
      "n": 2
     },
     {
-     "name": "雞腿肉",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
      "name": "羊肉",
      "opinion": "recommend",
      "n": 1
     },
     {
      "name": "牛小排",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "雞腿肉",
      "opinion": "recommend",
      "n": 1
     },
@@ -307,17 +307,17 @@
    "asked_by_author": true,
    "negative": 4,
    "items": [
-    "腿庫",
-    "腿扣"
+    "腿扣",
+    "腿庫"
    ],
    "dishes": [
     {
-     "name": "腿庫",
+     "name": "腿扣",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "腿扣",
+     "name": "腿庫",
      "opinion": "recommend",
      "n": 1
     }
@@ -426,8 +426,8 @@
     "腿庫",
     "油豆腐",
     "筍絲",
-    "豬腳",
-    "帶骨豬腳"
+    "帶骨豬腳",
+    "豬腳"
    ],
    "dishes": [
     {
@@ -456,12 +456,12 @@
      "n": 1
     },
     {
-     "name": "豬腳",
+     "name": "帶骨豬腳",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "帶骨豬腳",
+     "name": "豬腳",
      "opinion": "recommend",
      "n": 1
     }
@@ -706,8 +706,8 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
-    "滷肉飯",
     "蝦仁羹",
+    "滷肉飯",
     "煎餃",
     "排骨",
     "白飯"
@@ -850,8 +850,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "糟粕醋",
-    "豬腦"
+    "豬腦",
+    "糟粕醋"
    ],
    "dishes": [
     {
@@ -1656,17 +1656,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "酒釀",
-    "酒釀湯圓"
+    "酒釀湯圓",
+    "酒釀"
    ],
    "dishes": [
     {
-     "name": "酒釀",
+     "name": "酒釀湯圓",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "酒釀湯圓",
+     "name": "酒釀",
      "opinion": "recommend",
      "n": 1
     }
@@ -1771,17 +1771,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "粉粿",
-    "雞排"
+    "雞排",
+    "粉粿"
    ],
    "dishes": [
     {
-     "name": "粉粿",
+     "name": "雞排",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "雞排",
+     "name": "粉粿",
      "opinion": "recommend",
      "n": 1
     }
@@ -2353,12 +2353,12 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "芋頭西米露",
     "芋泥球",
-    "咖喱餅",
-    "這個",
     "雪露",
+    "咖喱餅",
+    "芋頭西米露",
     "起司球",
+    "這個",
     "西米露"
    ],
    "dishes": [
@@ -2368,7 +2368,7 @@
      "n": 4
     },
     {
-     "name": "芋頭西米露",
+     "name": "雪露",
      "opinion": "recommend",
      "n": 1
     },
@@ -2378,7 +2378,7 @@
      "n": 1
     },
     {
-     "name": "雪露",
+     "name": "芋頭西米露",
      "opinion": "recommend",
      "n": 1
     },
@@ -2695,18 +2695,13 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "餡餅",
     "豬腳",
     "涼麵",
     "豬肉",
-    "牛肉"
+    "牛肉",
+    "餡餅"
    ],
    "dishes": [
-    {
-     "name": "餡餅",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "豬腳",
      "opinion": "recommend",
@@ -2714,6 +2709,11 @@
     },
     {
      "name": "豬肉",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "餡餅",
      "opinion": "recommend",
      "n": 1
     },
@@ -3170,14 +3170,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "麵包",
+    "起司乳酪狀元餅",
     "奶凍捲",
-    "拔絲奶黃",
-    "大菠蘿",
-    "蒜蒜包",
-    "乳酪狀元餅",
+    "拔絲奶皇",
+    "麵包",
+    "奶凍卷",
     "切達乳酪餅",
-    "玉露狀元餅"
+    "玉露狀元餅",
+    "牛奶核果麵包"
    ],
    "dishes": [
     {
@@ -3191,22 +3191,17 @@
      "n": 2
     },
     {
-     "name": "拔絲奶黃",
+     "name": "起司乳酪狀元餅",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "大菠蘿",
+     "name": "拔絲奶皇",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "蒜蒜包",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "乳酪狀元餅",
+     "name": "奶凍卷",
      "opinion": "recommend",
      "n": 1
     },
@@ -3216,7 +3211,12 @@
      "n": 1
     },
     {
-     "name": "起司乳酪狀元餅",
+     "name": "牛奶核果麵包",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "大蒜乳酪包",
      "opinion": "recommend",
      "n": 1
     }
@@ -3636,8 +3636,8 @@
    "negative": 0,
    "items": [
     "煎豬肝",
-    "炒豬肝",
     "豬肝",
+    "炒豬肝",
     "檸檬紅茶"
    ],
    "dishes": [
@@ -3647,12 +3647,12 @@
      "n": 1
     },
     {
-     "name": "炒豬肝",
+     "name": "豬肝",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "豬肝",
+     "name": "炒豬肝",
      "opinion": "recommend",
      "n": 1
     },
@@ -4222,8 +4222,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "滷肉飯",
-    "荷包蛋"
+    "荷包蛋",
+    "滷肉飯"
    ],
    "dishes": [
     {
@@ -4563,17 +4563,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "滷大腸",
-    "鴨腿湯"
+    "鴨腿湯",
+    "滷大腸"
    ],
    "dishes": [
     {
-     "name": "滷大腸",
+     "name": "鴨腿湯",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "鴨腿湯",
+     "name": "滷大腸",
      "opinion": "recommend",
      "n": 1
     }
@@ -4770,11 +4770,16 @@
    "asked_by_author": false,
    "negative": 1,
    "items": [
+    "年糕片",
     "海苔粉",
-    "梅粉",
-    "年糕片"
+    "梅粉"
    ],
    "dishes": [
+    {
+     "name": "年糕片",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "海苔粉",
      "opinion": "recommend",
@@ -4782,11 +4787,6 @@
     },
     {
      "name": "梅粉",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "年糕片",
      "opinion": "recommend",
      "n": 1
     }
@@ -5701,19 +5701,19 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "芋圓刀削冰",
     "芋圓",
     "刀削冰",
-    "蜜地瓜",
-    "芋圓刀削冰"
+    "蜜地瓜"
    ],
    "dishes": [
     {
-     "name": "芋圓",
+     "name": "芋圓刀削冰",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "芋圓刀削冰",
+     "name": "芋圓",
      "opinion": "recommend",
      "n": 1
     },
@@ -5945,25 +5945,15 @@
    "negative": 0,
    "items": [
     "菜燕春青",
-    "春青菊花",
-    "水蜜桃夏青",
     "夏青",
     "琥珀珍珠",
-    "水梨春青"
+    "水梨春青",
+    "春青菊花",
+    "水蜜桃夏青"
    ],
    "dishes": [
     {
      "name": "菜燕春青",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "春青菊花",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "水蜜桃夏青",
      "opinion": "recommend",
      "n": 1
     },
@@ -5979,6 +5969,16 @@
     },
     {
      "name": "水梨春青",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "春青菊花",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "水蜜桃夏青",
      "opinion": "recommend",
      "n": 1
     }
@@ -6943,12 +6943,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "切達起司乳酪餅",
     "菠蘿麵包",
     "麵包",
-    "拿破崙派",
-    "切達起司乳酪餅"
+    "拿破崙派"
    ],
    "dishes": [
+    {
+     "name": "切達起司乳酪餅",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "菠蘿麵包",
      "opinion": "recommend",
@@ -6961,11 +6966,6 @@
     },
     {
      "name": "拿破崙派",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "切達起司乳酪餅",
      "opinion": "recommend",
      "n": 1
     }
@@ -7352,8 +7352,8 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "炸雞漢堡",
-    "漢堡"
+    "漢堡",
+    "炸雞漢堡"
    ],
    "dishes": [
     {
@@ -11514,6 +11514,78 @@
   "tier": "author_visited"
  },
  {
+  "id": "1976702762319013495",
+  "cid": "1976702762319013495",
+  "place_id": "ChIJax3jBzCrQjQRd-aOdrCobhs",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=1976702762319013495",
+  "name": "18冠軍牛肉麵",
+  "address": "臺北市大安區通化街171巷24號",
+  "city": "台北市",
+  "lat": 25.027743,
+  "lng": 121.554669,
+  "category": "牛肉麵・牛肉湯",
+  "brand": null,
+  "author": {
+   "visited": true,
+   "recommends": false,
+   "planned": false,
+   "saved": true,
+   "saved_at": 1792474677,
+   "saved_note": null,
+   "lists": [
+    {
+     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
+     "title": "喜愛的地點",
+     "meaning": "saved"
+    }
+   ]
+  },
+  "basis": [
+   "threads",
+   "saved_list"
+  ],
+  "names_in_threads": {
+   "18冠军": 1,
+   "18冠軍牛肉麵": 1
+  },
+  "stance": {
+   "author:negative": 1,
+   "other_user:recommend": 1
+  },
+  "items": [],
+  "dishes": [],
+  "quotes": [
+   {
+    "text": "18冠军，药膳味汤底，我不太爱",
+    "stance": "negative",
+    "url": "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG",
+    "date": "2026-12-23"
+   }
+  ],
+  "post_urls": [],
+  "related_post_urls": [
+   "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG",
+   "https://www.threads.com/@zeke_6973/post/DhaPC8vIBBX"
+  ],
+  "first_seen": "2026-12-23T14:18:48Z",
+  "last_seen": "2026-12-26T14:32:50Z",
+  "sources": [
+   "https://www.threads.com/@ethan_0204/post/Dhak1gUEvTU",
+   "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG"
+  ],
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "visited",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "tier": "author_visited"
+ },
+ {
   "id": "11924104110035498762",
   "cid": "11924104110035498762",
   "place_id": "ChIJQVnN2LurQjQRCvdw74LteqU",
@@ -13511,74 +13583,6 @@
    "recommendations": 1,
    "recommenders": 1,
    "author_reaction": "unknown",
-   "asked_by_author": false,
-   "negative": 0,
-   "items": [],
-   "dishes": []
-  },
-  "tier": "author_visited"
- },
- {
-  "id": "1976702762319013495",
-  "cid": "1976702762319013495",
-  "place_id": "ChIJax3jBzCrQjQRd-aOdrCobhs",
-  "amap_id": null,
-  "maps_url": "https://maps.google.com/?cid=1976702762319013495",
-  "name": "18冠軍牛肉麵",
-  "address": "臺北市大安區通化街171巷24號",
-  "city": "台北市",
-  "lat": 25.027743,
-  "lng": 121.554669,
-  "category": "牛肉麵・牛肉湯",
-  "brand": null,
-  "author": {
-   "visited": true,
-   "recommends": false,
-   "planned": false,
-   "saved": true,
-   "saved_at": 1792474677,
-   "saved_note": null,
-   "lists": [
-    {
-     "id": "zx9JfvSi_pqYNQ6jvVv_ExkUjHRkgQ",
-     "title": "喜愛的地點",
-     "meaning": "saved"
-    }
-   ]
-  },
-  "basis": [
-   "threads",
-   "saved_list"
-  ],
-  "names_in_threads": {
-   "18冠军": 1
-  },
-  "stance": {
-   "author:negative": 1
-  },
-  "items": [],
-  "dishes": [],
-  "quotes": [
-   {
-    "text": "18冠军，药膳味汤底，我不太爱",
-    "stance": "negative",
-    "url": "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG",
-    "date": "2026-12-23"
-   }
-  ],
-  "post_urls": [],
-  "related_post_urls": [
-   "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG"
-  ],
-  "first_seen": "2026-12-23T14:18:48Z",
-  "last_seen": "2026-12-23T14:18:48Z",
-  "sources": [
-   "https://www.threads.com/@zeke_6973/post/DhS02HuoEgG"
-  ],
-  "community": {
-   "recommendations": 0,
-   "recommenders": 0,
-   "author_reaction": "visited",
    "asked_by_author": false,
    "negative": 0,
    "items": [],
@@ -16129,17 +16133,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "柴魚",
-    "肉鬆"
+    "肉鬆",
+    "柴魚"
    ],
    "dishes": [
     {
-     "name": "柴魚",
+     "name": "肉鬆",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "肉鬆",
+     "name": "柴魚",
      "opinion": "recommend",
      "n": 1
     }
@@ -17790,9 +17794,9 @@
     "飲料機",
     "冰品",
     "台式牛排",
+    "生菜沙拉",
     "生菜",
-    "起司牛排",
-    "生菜沙拉"
+    "起司牛排"
    ],
    "dishes": [
     {
@@ -18335,17 +18339,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "卡士達雞蛋糕",
-    "雞蛋糕"
+    "雞蛋糕",
+    "卡士達雞蛋糕"
    ],
    "dishes": [
     {
-     "name": "卡士達雞蛋糕",
+     "name": "雞蛋糕",
      "opinion": "recommend",
      "n": 2
     },
     {
-     "name": "雞蛋糕",
+     "name": "卡士達雞蛋糕",
      "opinion": "recommend",
      "n": 2
     }
@@ -19260,8 +19264,8 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
-    "奶凍捲",
-    "芋泥的"
+    "芋泥的",
+    "奶凍捲"
    ],
    "dishes": [
     {
@@ -19409,16 +19413,11 @@
    "asked_by_author": true,
    "negative": 1,
    "items": [
-    "起酥堡臭豆腐",
     "脆皮臭豆腐",
-    "起酥堡"
+    "起酥堡",
+    "起酥堡臭豆腐"
    ],
    "dishes": [
-    {
-     "name": "起酥堡臭豆腐",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "脆皮臭豆腐",
      "opinion": "recommend",
@@ -19426,6 +19425,11 @@
     },
     {
      "name": "起酥堡",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "起酥堡臭豆腐",
      "opinion": "recommend",
      "n": 1
     }
@@ -19872,16 +19876,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "pizza",
     "辣楓糖培根",
-    "魯本辣牛"
+    "魯本辣牛",
+    "pizza"
    ],
    "dishes": [
-    {
-     "name": "pizza",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -19889,6 +19888,11 @@
     },
     {
      "name": "魯本辣牛",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
@@ -20349,17 +20353,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "叉燒",
-    "龍蝦清湯拉麵"
+    "龍蝦清湯拉麵",
+    "叉燒"
    ],
    "dishes": [
     {
-     "name": "叉燒",
+     "name": "龍蝦清湯拉麵",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "龍蝦清湯拉麵",
+     "name": "叉燒",
      "opinion": "recommend",
      "n": 1
     }
@@ -20957,17 +20961,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "冷的小湯圓",
-    "仙草"
+    "仙草",
+    "冷的小湯圓"
    ],
    "dishes": [
     {
-     "name": "冷的小湯圓",
+     "name": "仙草",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "仙草",
+     "name": "冷的小湯圓",
      "opinion": "recommend",
      "n": 1
     }
@@ -21270,9 +21274,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "綠豆沙餅",
+    "綠豆碰",
     "鳳梨酥",
-    "綠豆碰"
+    "綠豆沙餅"
    ],
    "dishes": [
     {
@@ -22496,17 +22500,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "薯條",
-    "炸地瓜"
+    "炸地瓜",
+    "薯條"
    ],
    "dishes": [
     {
-     "name": "薯條",
+     "name": "炸地瓜",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "炸地瓜",
+     "name": "薯條",
      "opinion": "recommend",
      "n": 1
     }
@@ -22992,11 +22996,16 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "港式便當",
     "鴨腿",
-    "梅子醬",
-    "港式便當"
+    "梅子醬"
    ],
    "dishes": [
+    {
+     "name": "港式便當",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "鴨腿",
      "opinion": "recommend",
@@ -23004,11 +23013,6 @@
     },
     {
      "name": "梅子醬",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "港式便當",
      "opinion": "recommend",
      "n": 1
     }
@@ -24813,12 +24817,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "雞白湯",
     "雞白湯拉麵",
     "燒肉飯",
-    "布丁",
-    "雞白湯"
+    "布丁"
    ],
    "dishes": [
+    {
+     "name": "雞白湯",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "燒肉飯",
      "opinion": "recommend",
@@ -24826,11 +24835,6 @@
     },
     {
      "name": "布丁",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "雞白湯",
      "opinion": "recommend",
      "n": 1
     },
@@ -28042,9 +28046,9 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "土鳳梨酥",
     "蘋果酥",
-    "鳳梨酥"
+    "鳳梨酥",
+    "土鳳梨酥"
    ],
    "dishes": [
     {
@@ -38414,6 +38418,60 @@
    "recommenders": 1,
    "author_reaction": "unknown",
    "asked_by_author": true,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "tier": "community_recommended"
+ },
+ {
+  "id": "18079171395518400126",
+  "cid": "18079171395518400126",
+  "place_id": "ChIJXbZWulSrQjQRfgZHv5ge5vo",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=18079171395518400126",
+  "name": "凹客雞排饒河店 Out&Back Fried Chicken",
+  "address": "臺北市松山區慈祐里饒河街95號",
+  "city": "台北市",
+  "lat": 25.050473,
+  "lng": 121.573629,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "basis": [
+   "threads"
+  ],
+  "names_in_threads": {
+   "凹客雞排": 1
+  },
+  "stance": {
+   "other_user:recommend": 1
+  },
+  "items": [],
+  "dishes": [],
+  "quotes": [],
+  "post_urls": [],
+  "related_post_urls": [
+   "https://www.threads.com/@zeke_6973/post/DhapQHQoEQj"
+  ],
+  "first_seen": "2026-12-26T15:28:30Z",
+  "last_seen": "2026-12-26T15:28:30Z",
+  "sources": [
+   "https://www.threads.com/@hsieh.kristy/post/DharNK0GKNP"
+  ],
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
    "negative": 0,
    "items": [],
    "dishes": []
@@ -82103,6 +82161,60 @@
   "last_seen": "2026-12-06T14:05:21Z",
   "sources": [
    "https://www.threads.com/@__larsee/post/DgnByqXBgbO"
+  ],
+  "community": {
+   "recommendations": 0,
+   "recommenders": 0,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "tier": "mentioned"
+ },
+ {
+  "id": "4535225911108997508",
+  "cid": "4535225911108997508",
+  "place_id": "ChIJr6rqgZmrQjQRhJHM_-9b8D4",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=4535225911108997508",
+  "name": "東發號 油飯・麵線",
+  "address": "臺北市松山區慈祐里饒河街143號",
+  "city": "台北市",
+  "lat": 25.050479,
+  "lng": 121.574855,
+  "category": "台式小吃・飯",
+  "brand": null,
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "basis": [
+   "threads"
+  ],
+  "names_in_threads": {
+   "東發號": 1
+  },
+  "stance": {
+   "other_user:mention": 1
+  },
+  "items": [],
+  "dishes": [],
+  "quotes": [],
+  "post_urls": [],
+  "related_post_urls": [
+   "https://www.threads.com/@zeke_6973/post/DhapQHQoEQj"
+  ],
+  "first_seen": "2026-12-26T16:22:28Z",
+  "last_seen": "2026-12-26T16:22:28Z",
+  "sources": [
+   "https://www.threads.com/@maria_shen/post/DhaxYfSmHme"
   ],
   "community": {
    "recommendations": 0,
