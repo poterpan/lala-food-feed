@@ -316,38 +316,6 @@ window.LALA_POSTS = {
    "text": "我只吃过那间，笑死"
   }
  ],
- "16924871813805623339": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
-   "date": "2026-09-16",
-   "text": "嚴肅記下"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
-   "date": "2026-09-16",
-   "text": "碼住"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
-   "date": "2026-09-18",
-   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
-   "date": "2026-10-01",
-   "text": "已排已吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
-   "date": "2026-11-26",
-   "text": "这个不行，本来就超排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
-   "date": "2026-12-18",
-   "text": "不错，花枝丸也蛮好吃的，但是太排了"
-  }
- ],
  "12575342447086573956": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgKQXy8IFkq",

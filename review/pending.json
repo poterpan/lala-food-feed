@@ -2472,8 +2472,8 @@
   }
  },
  {
-  "key": "taiwan|協力香雞排||台北",
-  "query": "協力香雞排 台北 忠孝敦化",
+  "key": "taiwan|協力香雞排|忠孝敦化或復興附近|台北",
+  "query": "協力香雞排 忠孝敦化（或復興）附近 台北 忠孝敦化",
   "reasons": [
    "medium_score"
   ],
@@ -2501,22 +2501,6 @@
    "cid": "17677952599716137444",
    "place_id": "ChIJNxwfHNurQjQR5AlGRjq0VPU",
    "maps": "https://maps.google.com/?cid=17677952599716137444"
-  }
- },
- {
-  "key": "taiwan|水源市場鹽酥雞攤|水源市場|水源市場",
-  "query": "水源市场盐酥鸡摊 水源市场 水源市场",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "無名雞蛋糕 （公館夜市 水源市場旁）",
-   "address": "100臺北市中正區水源里羅斯福路四段108巷8-1號",
-   "cid": "1771668516827987220",
-   "place_id": "ChIJaeVvw4qpQjQRFH1GHSE7lhg",
-   "maps": "https://maps.google.com/?cid=1771668516827987220"
   }
  },
  {
@@ -3003,19 +2987,19 @@
   }
  },
  {
-  "key": "taiwan|鼎泰豐||四平街",
-  "query": "鼎泰豐 四平街 松江南京",
+  "key": "taiwan|北迴水晶餃||文化路",
+  "query": "北迴水晶餃 文化路",
   "reasons": [
-   "medium_score"
+   "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "鼎泰豐 南西店",
-   "address": "104臺北市中山區民安里南京西路12號B2",
-   "cid": "16094901985538208302",
-   "place_id": "ChIJbbvUtW6pQjQRLvK71hSUXN8",
-   "maps": "https://maps.google.com/?cid=16094901985538208302"
+   "name": "北回水晶餃",
+   "address": "600嘉義市東區東興里忠孝路166號",
+   "cid": "13793586750832333829",
+   "place_id": "ChIJHfNUFDSUbjQRBVTlfRGqbL8",
+   "maps": "https://maps.google.com/?cid=13793586750832333829"
   }
  },
  {
@@ -3240,22 +3224,6 @@
    "cid": "14668456906811259100",
    "place_id": "ChIJNfnNcompQjQR3DicBdfTkMs",
    "maps": "https://maps.google.com/?cid=14668456906811259100"
-  }
- },
- {
-  "key": "taiwan|施家||大橋頭",
-  "query": "施家 大橋頭 延三夜市",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "施家鮮肉湯圓",
-   "address": "103臺北市大同區隆和里延平北路三段58號1 樓",
-   "cid": "11762106661316106799",
-   "place_id": "ChIJTwEC1D6pQjQRL5oArrBlO6M",
-   "maps": "https://maps.google.com/?cid=11762106661316106799"
   }
  },
  {
