@@ -1912,13 +1912,6 @@ window.LALA_POSTS = {
    "text": "今天桃园一日往返拍作业\n晚上在夜市简简单单吃一点\n感谢 @staf0951 的推荐，一键轻松逛吃了～"
   }
  ],
- "1113275362516539745": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhNyTvooBYy",
-   "date": "2026-12-21",
-   "text": "下港吔羊肉專賣店。羊肉串非常非常小份，就一口的量，别点羊肉串"
-  }
- ],
  "10966147063888458068": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgL11YjgUZ9",
@@ -1978,11 +1971,25 @@ window.LALA_POSTS = {
    "text": "放心，吃过了"
   }
  ],
+ "12744147180190464808": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhdGWLoIDUz",
+   "date": "2026-12-27",
+   "text": "最美味的就是1️⃣了，吃得我整個人都美了！但是每家火雞肉飯味道都不太一樣，可以來嘉義火雞路跑一下～～\n第二就是四味果汁和涼麵也不錯吃呀"
+  }
+ ],
  "8239175376240301640": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfeZZQHINcw",
    "date": "2026-11-08",
    "text": "来打卡观光客店～\n水果和炼乳和刨冰很般配\n但是水果没有特别好吃（除了香蕉）\n台北好像没有这种类型的冰\n来吃个新鲜感啦哈哈哈"
+  }
+ ],
+ "16663649875436227512": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DfCQi0HgZAZ",
+   "date": "2026-10-28",
+   "text": "在台湾看到大排队直接就无脑跟随了\n排到前面才知道是卖牛扎饼干的\n其实我不是很能接受葱的味道\n但是这个香葱牛扎饼超级好吃…\n饼干特别松软但是又脆脆的\n牛扎的部分还是软软的，有点像压实的棉花糖\n感觉应该是甜点师在里面现做的…\n现在唯一的问题是怎么吃完这两大盒饼干\n（我还以为是单封包装）"
   }
  ],
  "9250458014920757701": [
@@ -2035,6 +2042,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/De_ddkgoDNO",
    "date": "2026-10-27",
    "text": "我总感觉muji像充氧了，一进muji整个人特别舒服！这个餐厅餐具环境也很精致，限时90分钟（但是貌似没有很严），超适合坐着发呆打发时间…"
+  }
+ ],
+ "1113275362516539745": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhNyTvooBYy",
+   "date": "2026-12-21",
+   "text": "下港吔羊肉專賣店。羊肉串非常非常小份，就一口的量，别点羊肉串"
   }
  ],
  "6865186108294082278": [
@@ -2129,13 +2143,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhSuEpHERB0",
    "date": "2026-12-23",
    "text": "通化夜市和吳興街是我在台北最爱的两个地方"
-  }
- ],
- "16663649875436227512": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DfCQi0HgZAZ",
-   "date": "2026-10-28",
-   "text": "在台湾看到大排队直接就无脑跟随了\n排到前面才知道是卖牛扎饼干的\n其实我不是很能接受葱的味道\n但是这个香葱牛扎饼超级好吃…\n饼干特别松软但是又脆脆的\n牛扎的部分还是软软的，有点像压实的棉花糖\n感觉应该是甜点师在里面现做的…\n现在唯一的问题是怎么吃完这两大盒饼干\n（我还以为是单封包装）"
   }
  ],
  "12745323496759954582": [
@@ -2462,18 +2469,6 @@ window.LALA_POSTS = {
    "text": "✅"
   }
  ],
- "1031357613368008791": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgC7YDcoEdM",
-   "date": "2026-11-22",
-   "text": "好想吃，下次去基隆"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgCvmp2IBKp",
-   "date": "2026-11-22",
-   "text": "（笔记）"
-  }
- ],
  "16990795618530835403": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfyjijbIIgo",
@@ -2484,6 +2479,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgO5EiyILZR",
    "date": "2026-11-27",
    "text": "哈哈哈还没去呢，我知道这家"
+  }
+ ],
+ "1031357613368008791": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgC7YDcoEdM",
+   "date": "2026-11-22",
+   "text": "好想吃，下次去基隆"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgCvmp2IBKp",
+   "date": "2026-11-22",
+   "text": "（笔记）"
   }
  ],
  "11638034153533815637": [
