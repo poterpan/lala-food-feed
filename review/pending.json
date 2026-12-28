@@ -2617,8 +2617,8 @@
   }
  },
  {
-  "key": "taiwan|協力香雞排|忠孝敦化或復興附近|台北",
-  "query": "協力香雞排 忠孝敦化（或復興）附近 台北 忠孝敦化",
+  "key": "taiwan|協力香雞排||台北",
+  "query": "協力香雞排 台北 忠孝敦化",
   "reasons": [
    "medium_score"
   ],
@@ -2646,6 +2646,22 @@
    "cid": "17677952599716137444",
    "place_id": "ChIJNxwfHNurQjQR5AlGRjq0VPU",
    "maps": "https://maps.google.com/?cid=17677952599716137444"
+  }
+ },
+ {
+  "key": "taiwan|水源市場鹽酥雞攤||水源市場",
+  "query": "水源市场盐酥鸡摊 水源市场",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "水源市場",
+   "address": "100臺北市中正區水源里羅斯福路四段92號",
+   "cid": "798891478315285261",
+   "place_id": "ChIJ_fgu74qpQjQRDbsRG5E7Fgs",
+   "maps": "https://maps.google.com/?cid=798891478315285261"
   }
  },
  {
