@@ -436,6 +436,22 @@
   }
  },
  {
+  "key": "overseas|currylabtokyo||廈門",
+  "query": "curry lab Tokyo",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "THE MATCHA TOKYO(厦门万象城二期店)",
+   "address": "福建省厦门市思明区万象城二期1号门右邻THE MATCHA TOKYO",
+   "cid": null,
+   "place_id": "amap:B0M2C5I7ZW",
+   "maps": "https://uri.amap.com/poidetail?poiid=B0M2C5I7ZW&callnative=1&src=lala-food-feed"
+  }
+ },
+ {
   "key": "taiwan|mylife||學校旁邊",
   "query": "mylife 学校旁边",
   "reasons": [
@@ -802,6 +818,22 @@
    "cid": "11837979892417179352",
    "place_id": "ChIJMdwrXvWpQjQR2C6-6f3zSKQ",
    "maps": "https://maps.google.com/?cid=11837979892417179352"
+  }
+ },
+ {
+  "key": "taiwan|東市場牛雜湯||嘉義",
+  "query": "東市場牛雜湯 嘉義 東市場",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "蕭家春捲 - 東市場",
+   "address": "600嘉義市東區忠孝路東市場",
+   "cid": "15068369554163790996",
+   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
+   "maps": "https://maps.google.com/?cid=15068369554163790996"
   }
  },
  {
@@ -3052,22 +3084,6 @@
   }
  },
  {
-  "key": "taiwan|東市場牛雜湯||嘉義",
-  "query": "東市場牛雜湯 嘉義 東市場",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "蕭家春捲 - 東市場",
-   "address": "600嘉義市東區忠孝路東市場",
-   "cid": "15068369554163790996",
-   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
-   "maps": "https://maps.google.com/?cid=15068369554163790996"
-  }
- },
- {
   "key": "taiwan|北迴水晶餃||文化路",
   "query": "北迴水晶餃 文化路",
   "reasons": [
@@ -3084,26 +3100,10 @@
   }
  },
  {
-  "key": "taiwan|家鄉雞排||饒河夜市",
-  "query": "家鄉雞排 饒河夜市",
+  "key": "taiwan|萬隆碳烤雞排||萬隆",
+  "query": "萬隆碳烤雞排 萬隆",
   "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "維縈家鄉碳烤雞排 撫遠店",
-   "address": "105臺北市松山區新益里撫遠街348號",
-   "cid": "5017664389962460143",
-   "place_id": "ChIJc8shnM-rQjQR7-vWjS1TokU",
-   "maps": "https://maps.google.com/?cid=5017664389962460143"
-  }
- },
- {
-  "key": "taiwan|萬隆碳烤雞排||雙北",
-  "query": "萬隆碳烤雞排 雙北",
-  "reasons": [
-   "medium_score"
+   "weak_name"
   ],
   "mentions": 1,
   "by_author": false,
@@ -3132,19 +3132,19 @@
   }
  },
  {
-  "key": "taiwan|鼎泰豐||嘉義",
-  "query": "鼎泰豐 嘉義",
+  "key": "taiwan|玉映河粉||嘉義",
+  "query": "玉映河粉 嘉義",
   "reasons": [
-   "medium_score"
+   "weak_name"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "鼎記上海湯包",
-   "address": "600嘉義市西區國華里北榮街105號",
-   "cid": "4136826730880925888",
-   "place_id": "ChIJXT5eDt2VbjQRwIB_b_71aDk",
-   "maps": "https://maps.google.com/?cid=4136826730880925888"
+   "name": "玉映麵館",
+   "address": "600嘉義市西區磚磘里大華路45號",
+   "cid": "8792913305358946503",
+   "place_id": "ChIJF06S7HeXbjQRx9C5ehC0Bno",
+   "maps": "https://maps.google.com/?cid=8792913305358946503"
   }
  },
  {
@@ -3164,8 +3164,8 @@
   }
  },
  {
-  "key": "taiwan|真愛手調茶飲||嘉義",
-  "query": "真愛手調茶飲 嘉義",
+  "key": "taiwan|真愛手調茶飲葡萄柚綠茶||嘉義",
+  "query": "真愛手調茶飲-葡萄柚綠茶 嘉義",
   "reasons": [
    "not_food_type"
   ],
@@ -3209,6 +3209,119 @@
    "cid": "15782186115877220432",
    "place_id": "cid:15782186115877220432",
    "maps": "https://maps.google.com/?cid=15782186115877220432"
+  }
+ },
+ {
+  "key": "taiwan|小南牛肉湯||台南",
+  "query": "小南牛肉湯 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "小南人烤肉廚房",
+   "address": "700臺南市中西區南廠里西門路一段755號",
+   "cid": "4006510059978770010",
+   "place_id": "ChIJXx_8Dnt2bjQRWkYQEqz7mTc",
+   "maps": "https://maps.google.com/?cid=4006510059978770010"
+  }
+ },
+ {
+  "key": "taiwan|開元土魠魚||台南",
+  "query": "開元土魠魚 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "開元紅燒𩵚魠魚羹",
+   "address": "704台南市北区开元里開元路307號",
+   "cid": "2416022006512852225",
+   "place_id": "ChIJ5R6mXu92bjQRAZ252zZvhyE",
+   "maps": "https://maps.google.com/?cid=2416022006512852225"
+  }
+ },
+ {
+  "key": "taiwan|六千牛肉湯||台南",
+  "query": "六千牛肉湯 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "六千泓佐土產牛肉",
+   "address": "700臺南市中西區南廠里海安路一段63號",
+   "cid": "11571050089156025403",
+   "place_id": "ChIJuSIMDFR2bjQRO5xlAsCglKA",
+   "maps": "https://maps.google.com/?cid=11571050089156025403"
+  }
+ },
+ {
+  "key": "taiwan|khtoy||嘉義",
+  "query": "KHTOY 嘉義",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "KHTOY絨毛玩偶旗艦館",
+   "address": "621嘉義縣民雄鄉工業一路6-6號",
+   "cid": "10078810181836132650",
+   "place_id": "ChIJqSy75tSXbjQRKtHu5nUg34s",
+   "maps": "https://maps.google.com/?cid=10078810181836132650"
+  }
+ },
+ {
+  "key": "taiwan|七彩冰果室||嘉義",
+  "query": "七彩冰果室 嘉義 噴水",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "嘉義七彩冰果室",
+   "address": "600嘉義市西區國華里中山路329號",
+   "cid": "4232074430597189583",
+   "place_id": "ChIJqc1xjjGUbjQRz0_CqkVZuzo",
+   "maps": "https://maps.google.com/?cid=4232074430597189583"
+  }
+ },
+ {
+  "key": "taiwan|吉羅餅||嘉義",
+  "query": "吉羅餅 嘉義",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "北興街吉鑼餅",
+   "address": "600嘉義市西區北興街453號",
+   "cid": "14716145177398104589",
+   "place_id": "ChIJO3ozaoCWbjQRDVLkwRFAOsw",
+   "maps": "https://maps.google.com/?cid=14716145177398104589"
+  }
+ },
+ {
+  "key": "taiwan|吳記排骨酥||嘉義",
+  "query": "吳記排骨酥 嘉義 民族路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "吳記排骨酥",
+   "address": "600嘉義市西區文化里國華街129號",
+   "cid": "11681583670188219821",
+   "place_id": "ChIJYyjeYzCUbjQRrZ2S03RSHaI",
+   "maps": "https://maps.google.com/?cid=11681583670188219821"
   }
  },
  {

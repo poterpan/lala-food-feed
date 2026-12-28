@@ -788,38 +788,6 @@ window.LALA_POSTS = {
    "text": "吃过了，今天去吃鸡排准备吃店小二"
   }
  ],
- "16924871813805623339": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
-   "date": "2026-09-16",
-   "text": "嚴肅記下"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
-   "date": "2026-09-16",
-   "text": "碼住"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
-   "date": "2026-09-18",
-   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
-   "date": "2026-10-01",
-   "text": "已排已吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
-   "date": "2026-11-26",
-   "text": "这个不行，本来就超排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
-   "date": "2026-12-18",
-   "text": "不错，花枝丸也蛮好吃的，但是太排了"
-  }
- ],
  "330895849987778335": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
@@ -1394,6 +1362,18 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
    "date": "2026-11-30",
    "text": "牛肉面我最喜欢竣师傅的，十一香也不错，但是可能对你有点远。如果想一站式，就去吃鼎泰丰，台湾本地的鼎泰丰真的不一样，而且他们出品标准化程度很高，可以试试排骨蛋炒饭、小笼包（还有芋泥小笼包）。推荐市政府的A13店，排队比较快。\n\n卤肉饭，台湾本地人都要吵三天三夜，每家店风格都不太一样。我推荐三家吧，1基隆天一香2台北富霸王3台南胡须忠，这三家我最喜欢了，3是牛肉卤肉饭很特别。\n\n刨冰，台湾都比较是那种老式的冰，台南的水果冰和九份的芋圆我最喜欢还有汤圆冰。推荣兴水果店的冰（台南）和通化夜市九份芋圆（一定要点刀削冰）还有御品元冰火湯圓也特别好吃！\n\n消夜就去夜市看看吧！现在还来得及，大肠包小肠、地瓜球、盐酥鸡、花生卷冰淇淋…..这些老生常谈就不多说了，看哪家排队跟着上去就对了。\n\n另外，那些夹娃娃机店都很坑，基本都非常难夹！如果你特别想玩的话，推荐去夹娃娃城看看，台北车站附近有一个还不错（但是也要靠技术，或者砸钱）～"
+  }
+ ],
+ "17111533617857531233": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhbxWwUD8mT",
+   "date": "2026-12-27",
+   "text": "看来我一定要喝朵朵"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DheibUxIN6G",
+   "date": "2026-12-28",
+   "text": "真的好喝"
   }
  ],
  "12923090827669382434": [
@@ -2479,6 +2459,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgO5EiyILZR",
    "date": "2026-11-27",
    "text": "哈哈哈还没去呢，我知道这家"
+  }
+ ],
+ "10680760129881883605": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhdJko4oP1y",
+   "date": "2026-12-27",
+   "text": "好贴心，笔记"
   }
  ],
  "1031357613368008791": [
