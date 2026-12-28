@@ -1,5 +1,49 @@
 [
  {
+  "url": "https://www.threads.com/@zeke_6973/post/DhfrsdzoHP2",
+  "type": "reply",
+  "date": "2026-12-28",
+  "text": "好远好远，笑死\n叫阿凤\n但是我一点海鲜都不吃只能看着，我也不知道好不好吃",
+  "thread_url": "https://www.threads.com/@zeke_6973/post/DhfmRjIIPoU",
+  "reply_to": {
+   "handle": "_lanjun",
+   "text": "為什麼我台南人不知道最後一張蚵仔煎在哪⋯看起來好好吃耶！",
+   "url": "https://www.threads.com/@_lanjun/post/DhfqcD6I6HC"
+  },
+  "venue_ids": [
+   "4072406428810489815"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "4072406428810489815",
+    "relation": "mention"
+   }
+  ]
+ },
+ {
+  "url": "https://www.threads.com/@zeke_6973/post/Dhfr77boOVW",
+  "type": "reply",
+  "date": "2026-12-28",
+  "text": "吃阿財牛肉湯就好，其他的都可以在除了台南的地方吃到差不多的味道，但是阿財是真的很獨家",
+  "thread_url": "https://www.threads.com/@zeke_6973/post/DhfmRjIIPoU",
+  "reply_to": {
+   "handle": "l.826yy_",
+   "text": "請問拉拉熊這是台南的哪些店！！",
+   "url": "https://www.threads.com/@l.826yy_/post/DhfqpzmHc8P"
+  },
+  "venue_ids": [
+   "14531624740468646438"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "14531624740468646438",
+    "relation": "mention"
+   }
+  ]
+ },
+ {
   "url": "https://www.threads.com/@zeke_6973/post/DhfmRjIIPoU",
   "type": "post",
   "date": "2026-12-28",
@@ -7,13 +51,64 @@
   "thread_url": null,
   "reply_to": null,
   "venue_ids": [
-   "2310169020662655024"
+   "2310169020662655024",
+   "287846743374522015"
   ],
-  "about_venue_ids": [],
+  "about_venue_ids": [
+   "287846743374522015"
+  ],
   "venues": [
    {
     "id": "2310169020662655024",
     "relation": "thread"
+   },
+   {
+    "id": "287846743374522015",
+    "relation": "about"
+   }
+  ]
+ },
+ {
+  "url": "https://www.threads.com/@zeke_6973/post/DhelyyxIIwc",
+  "type": "reply",
+  "date": "2026-12-28",
+  "text": "笔记",
+  "thread_url": "https://www.threads.com/@zeke_6973/post/Dhekn_AIOJY",
+  "reply_to": {
+   "handle": "chastity.sloth.lee",
+   "text": "葡吉麵包（隨便買）",
+   "url": "https://www.threads.com/@chastity.sloth.lee/post/Dhek4Ejnxx6"
+  },
+  "venue_ids": [
+   "287846743374522015"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "287846743374522015",
+    "relation": "mention"
+   }
+  ]
+ },
+ {
+  "url": "https://www.threads.com/@zeke_6973/post/DhelyCJoLhy",
+  "type": "reply",
+  "date": "2026-12-28",
+  "text": "笔记，我有印象这家",
+  "thread_url": "https://www.threads.com/@zeke_6973/post/Dhekn_AIOJY",
+  "reply_to": {
+   "handle": "ggyyshe84111",
+   "text": "黑工號嫩仙草",
+   "url": "https://www.threads.com/@ggyyshe84111/post/DhelSBCn7Z8"
+  },
+  "venue_ids": [
+   "13629882859533300503"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "13629882859533300503",
+    "relation": "mention"
    }
   ]
  },
@@ -33,6 +128,7 @@
    "11687744145264118131",
    "11787861772799542663",
    "11975405666685345724",
+   "13629882859533300503",
    "13800730756466351517",
    "13920114651500073137",
    "14484458271212578294",
@@ -43,6 +139,7 @@
    "15996965275840418909",
    "16552059745007819293",
    "16605764814022224215",
+   "17253077583729000409",
    "17657071307169540542",
    "18077843156926511908",
    "18445839239403699003",
@@ -51,6 +148,7 @@
    "2567266874933248332",
    "26674024088403158",
    "2734682962622339755",
+   "287846743374522015",
    "3570436785317857056",
    "4114412071652295650",
    "5930250329089133765",
@@ -98,6 +196,10 @@
     "relation": "thread"
    },
    {
+    "id": "13629882859533300503",
+    "relation": "thread"
+   },
+   {
     "id": "13800730756466351517",
     "relation": "thread"
    },
@@ -138,6 +240,10 @@
     "relation": "thread"
    },
    {
+    "id": "17253077583729000409",
+    "relation": "thread"
+   },
+   {
     "id": "17657071307169540542",
     "relation": "thread"
    },
@@ -167,6 +273,10 @@
    },
    {
     "id": "2734682962622339755",
+    "relation": "thread"
+   },
+   {
+    "id": "287846743374522015",
     "relation": "thread"
    },
    {
@@ -212,28 +322,6 @@
    {
     "id": "9788828051699201162",
     "relation": "thread"
-   }
-  ]
- },
- {
-  "url": "https://www.threads.com/@zeke_6973/post/DheibUxIN6G",
-  "type": "reply",
-  "date": "2026-12-28",
-  "text": "真的好喝",
-  "thread_url": "https://www.threads.com/@zeke_6973/post/Dheh8uRICIw",
-  "reply_to": {
-   "handle": "jingg23_",
-   "text": "朵朵很好喝！！",
-   "url": "https://www.threads.com/@jingg23_/post/DheiBvdGP1H"
-  },
-  "venue_ids": [
-   "17111533617857531233"
-  ],
-  "about_venue_ids": [],
-  "venues": [
-   {
-    "id": "17111533617857531233",
-    "relation": "mention"
    }
   ]
  },
@@ -656,17 +744,12 @@
   "thread_url": null,
   "reply_to": null,
   "venue_ids": [
-   "11283850247032744433",
    "16213733224484544158",
    "18385611059229419032",
    "7294456140752511044"
   ],
   "about_venue_ids": [],
   "venues": [
-   {
-    "id": "11283850247032744433",
-    "relation": "thread"
-   },
    {
     "id": "16213733224484544158",
     "relation": "thread"
@@ -2439,6 +2522,7 @@
   "reply_to": null,
   "venue_ids": [
    "10626642490968463401",
+   "11432354196742184079",
    "11904477155611042757",
    "12575342447086573956",
    "12913962327631982128",
@@ -2454,13 +2538,13 @@
    "16924871813805623339",
    "16934795007009403231",
    "16956535334067313727",
-   "16966481202680708936",
    "17133885839000533005",
    "2916149344103561888",
    "330895849987778335",
    "3707319209116102881",
    "4471733103496006465",
    "4998209870326665094",
+   "551849317567703260",
    "5700624396403299929",
    "6512197991823537934",
    "7010543542202060853",
@@ -2474,6 +2558,10 @@
   "venues": [
    {
     "id": "10626642490968463401",
+    "relation": "thread"
+   },
+   {
+    "id": "11432354196742184079",
     "relation": "thread"
    },
    {
@@ -2537,10 +2625,6 @@
     "relation": "thread"
    },
    {
-    "id": "16966481202680708936",
-    "relation": "thread"
-   },
-   {
     "id": "17133885839000533005",
     "relation": "thread"
    },
@@ -2562,6 +2646,10 @@
    },
    {
     "id": "4998209870326665094",
+    "relation": "thread"
+   },
+   {
+    "id": "551849317567703260",
     "relation": "thread"
    },
    {
@@ -3420,6 +3508,24 @@
    {
     "id": "8369438642297747883",
     "relation": "mention"
+   }
+  ]
+ },
+ {
+  "url": "https://www.threads.com/@zeke_6973/post/Dg7PGgqIErP",
+  "type": "post",
+  "date": "2026-12-14",
+  "text": "好想玩那种要用牙齿捏的脆皮捏捏",
+  "thread_url": null,
+  "reply_to": null,
+  "venue_ids": [
+   "287846743374522015"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "287846743374522015",
+    "relation": "thread"
    }
   ]
  },
@@ -5112,7 +5218,6 @@
    "5773017558126719390",
    "6069787237350656047",
    "6244431893629031933",
-   "6246432047174033308",
    "689394135824660385",
    "7031644330897475730",
    "7080971623970321899",
@@ -5455,10 +5560,6 @@
    },
    {
     "id": "6244431893629031933",
-    "relation": "thread"
-   },
-   {
-    "id": "6246432047174033308",
     "relation": "thread"
    },
    {
@@ -14903,6 +15004,24 @@
    {
     "id": "amap:B0L661MIXO",
     "relation": "mention"
+   }
+  ]
+ },
+ {
+  "url": "https://www.threads.com/@zeke_6973/post/DfFDf5RAYGA",
+  "type": "post",
+  "date": "2026-10-29",
+  "text": "台湾的鲜芋仙好吃吗",
+  "thread_url": null,
+  "reply_to": null,
+  "venue_ids": [
+   "13629882859533300503"
+  ],
+  "about_venue_ids": [],
+  "venues": [
+   {
+    "id": "13629882859533300503",
+    "relation": "thread"
    }
   ]
  },
