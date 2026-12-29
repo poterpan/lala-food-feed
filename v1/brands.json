@@ -4073,6 +4073,58 @@
   "branches": []
  },
  {
+  "brand": "李记清真馆",
+  "names_in_threads": {
+   "李记清真馆": 2
+  },
+  "stance": {
+   "other_user:recommend": 1,
+   "author:recommend": 1
+  },
+  "experience": "visited",
+  "author_recommends": true,
+  "items": [
+   "锅贴"
+  ],
+  "dishes": [
+   {
+    "name": "锅贴",
+    "opinion": "recommend",
+    "n": 1
+   }
+  ],
+  "comment": "这个锅贴好好吃",
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-18T03:53:30Z",
+  "last_seen": "2026-11-19T01:25:43Z",
+  "mentions": 2,
+  "sources": [
+   "https://www.threads.com/@001010_lyy/post/Df3ldnogRR7",
+   "https://www.threads.com/@zeke_6973/post/Df55WLZAVHF"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "amap:B0M2H59P5B",
+    "cid": null,
+    "name": "李记清真馆(总统府店)",
+    "address": "江苏省南京市玄武区长江后街8号(南京1912街区10号楼10-101)",
+    "lat": 32.04804402464697,
+    "lng": 118.79142357802732,
+    "maps_url": "https://uri.amap.com/poidetail?poiid=B0M2H59P5B&callnative=1&src=lala-food-feed"
+   },
+   {
+    "id": "amap:B001906WDQ",
+    "cid": null,
+    "name": "李记清真馆(打钉巷店)(南京)",
+    "address": "江苏省南京市秦淮区朝天宫街道评事街打钉巷1号",
+    "lat": 32.031292969335595,
+    "lng": 118.77457145358792,
+    "maps_url": "https://uri.amap.com/poidetail?poiid=B001906WDQ&callnative=1&src=lala-food-feed"
+   }
+  ]
+ },
+ {
   "brand": "茶之魔手",
   "names_in_threads": {
    "茶之魔手": 2
@@ -8910,7 +8962,7 @@
   "sources": [
    "https://www.threads.com/@zeke_6973/post/DgVX5YnD76a"
   ],
-  "branch_count": 9,
+  "branch_count": 10,
   "branches": []
  },
  {
