@@ -1029,6 +1029,22 @@
   }
  },
  {
+  "key": "taiwan|西八碼頭||三沙灣",
+  "query": "西八碼頭 三沙灣",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "西八碼頭炸雞-北寧店",
+   "address": "202基隆市中正区碧砂里北寧路252巷6-11號",
+   "cid": "12789045262202430479",
+   "place_id": "ChIJ48HKFDJPXTQRD-T3HejQe7E",
+   "maps": "https://maps.google.com/?cid=12789045262202430479"
+  }
+ },
+ {
   "key": "taiwan|廟口碳烤三明治||基隆",
   "query": "廟口碳烤三明治 基隆 基隆廟口",
   "reasons": [
@@ -3194,6 +3210,22 @@
    "cid": "1382865160241815573",
    "place_id": "ChIJRyEcwTI9aDQRFSB6WInsMBM",
    "maps": "https://maps.google.com/?cid=1382865160241815573"
+  }
+ },
+ {
+  "key": "taiwan|我們家蛋糕||台中",
+  "query": "我們家蛋糕 台中",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "來我家吧 Homie",
+   "address": "406臺中市北屯區平心里瀋陽路三段97號",
+   "cid": "8325929014278723645",
+   "place_id": "ChIJP1jOpsIXaTQRPZgzaVOki3M",
+   "maps": "https://maps.google.com/?cid=8325929014278723645"
   }
  },
  {
