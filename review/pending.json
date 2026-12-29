@@ -677,6 +677,22 @@
   }
  },
  {
+  "key": "taiwan|福記肉圓||台南",
+  "query": "福記肉圓 台南 中西區",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 3,
+  "by_author": false,
+  "candidate": {
+   "name": "福記肉圓",
+   "address": "700臺南市中西區南門里府前路一段299號",
+   "cid": "11067418944147306980",
+   "place_id": "ChIJOT9Han12bjQR5DlUWuRel5k",
+   "maps": "https://maps.google.com/?cid=11067418944147306980"
+  }
+ },
+ {
   "key": "taiwan|十巷咖哩||大安",
   "query": "十巷咖哩 大安",
   "reasons": [
@@ -821,38 +837,6 @@
   }
  },
  {
-  "key": "taiwan|東市場牛雜湯||嘉義",
-  "query": "東市場牛雜湯 嘉義 東市場",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "蕭家春捲 - 東市場",
-   "address": "600嘉義市東區忠孝路東市場",
-   "cid": "15068369554163790996",
-   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
-   "maps": "https://maps.google.com/?cid=15068369554163790996"
-  }
- },
- {
-  "key": "taiwan|體育館碳烤||嘉義",
-  "query": "體育館碳烤 嘉義 文化路",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "體育館海鮮碳烤",
-   "address": "600嘉義市東區朝陽里垂楊路34號",
-   "cid": "10023533971105427033",
-   "place_id": "ChIJ2SrpSUiUbjQRWa7MLQq_Gos",
-   "maps": "https://maps.google.com/?cid=10023533971105427033"
-  }
- },
- {
   "key": "taiwan|小南牛肉湯||台南",
   "query": "小南牛肉湯 台南",
   "reasons": [
@@ -866,6 +850,54 @@
    "cid": "4006510059978770010",
    "place_id": "ChIJXx_8Dnt2bjQRWkYQEqz7mTc",
    "maps": "https://maps.google.com/?cid=4006510059978770010"
+  }
+ },
+ {
+  "key": "taiwan|開元土魠魚||台南",
+  "query": "開元土魠魚 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "開元紅燒𩵚魠魚羹",
+   "address": "704台南市北区开元里開元路307號",
+   "cid": "2416022006512852225",
+   "place_id": "ChIJ5R6mXu92bjQRAZ252zZvhyE",
+   "maps": "https://maps.google.com/?cid=2416022006512852225"
+  }
+ },
+ {
+  "key": "taiwan|六千牛肉湯||台南",
+  "query": "六千牛肉湯 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "六千泓佐土產牛肉",
+   "address": "700臺南市中西區南廠里海安路一段63號",
+   "cid": "11571050089156025403",
+   "place_id": "ChIJuSIMDFR2bjQRO5xlAsCglKA",
+   "maps": "https://maps.google.com/?cid=11571050089156025403"
+  }
+ },
+ {
+  "key": "taiwan|林家白糖粿||台南",
+  "query": "林家白糖粿 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "林家茂子白糖粿蕃薯椪（原國華街口）",
+   "address": "700臺南市中西區府前里尊王路6號",
+   "cid": "1507294016269729219",
+   "place_id": "ChIJKXUaM3t2bjQRwz3U--v76hQ",
+   "maps": "https://maps.google.com/?cid=1507294016269729219"
   }
  },
  {
@@ -3261,6 +3293,22 @@
   }
  },
  {
+  "key": "taiwan|東市場牛雜湯||嘉義",
+  "query": "東市場牛雜湯 嘉義 東市場",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "蕭家春捲 - 東市場",
+   "address": "600嘉義市東區忠孝路東市場",
+   "cid": "15068369554163790996",
+   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
+   "maps": "https://maps.google.com/?cid=15068369554163790996"
+  }
+ },
+ {
   "key": "taiwan|北迴水晶餃||文化路",
   "query": "北迴水晶餃 文化路",
   "reasons": [
@@ -3274,22 +3322,6 @@
    "cid": "13793586750832333829",
    "place_id": "ChIJHfNUFDSUbjQRBVTlfRGqbL8",
    "maps": "https://maps.google.com/?cid=13793586750832333829"
-  }
- },
- {
-  "key": "taiwan|麵包店||a4",
-  "query": "麵包店 A4 鼎泰豐門口",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "台南葡吉麵包店",
-   "address": "704臺南市北區赤嵌里成功路200號",
-   "cid": "287846743374522015",
-   "place_id": "cid:287846743374522015",
-   "maps": "https://maps.google.com/?cid=287846743374522015"
   }
  },
  {
@@ -3341,6 +3373,22 @@
   }
  },
  {
+  "key": "taiwan|鼎泰豐||嘉義",
+  "query": "鼎泰豐 嘉義",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "鼎記上海湯包",
+   "address": "600嘉義市西區國華里北榮街105號",
+   "cid": "4136826730880925888",
+   "place_id": "ChIJXT5eDt2VbjQRwIB_b_71aDk",
+   "maps": "https://maps.google.com/?cid=4136826730880925888"
+  }
+ },
+ {
   "key": "taiwan|御香屋||嘉義",
   "query": "御香屋 嘉義",
   "reasons": [
@@ -3357,8 +3405,8 @@
   }
  },
  {
-  "key": "taiwan|真愛手調茶飲葡萄柚綠茶||嘉義",
-  "query": "真愛手調茶飲-葡萄柚綠茶 嘉義",
+  "key": "taiwan|真愛手調茶飲||嘉義",
+  "query": "真愛手調茶飲 嘉義",
   "reasons": [
    "not_food_type"
   ],
@@ -3373,51 +3421,83 @@
   }
  },
  {
-  "key": "taiwan|冷凍芋||嘉義",
-  "query": "冷凍芋 嘉義 文化公園",
+  "key": "taiwan|新港鴨肉羹||嘉義",
+  "query": "新港鴨肉羹 嘉義 廟前面",
   "reasons": [
    "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "阿斗伯冷凍芋",
-   "address": "400臺中市中區成功路356號",
-   "cid": "15782186115877220432",
-   "place_id": "cid:15782186115877220432",
-   "maps": "https://maps.google.com/?cid=15782186115877220432"
+   "name": "新港鴨肉羹",
+   "address": "616嘉义县新港乡中山路奉天大廈17號",
+   "cid": "10605298486864939633",
+   "place_id": "ChIJnZnL9FO9bjQRcYqS1siWLZM",
+   "maps": "https://maps.google.com/?cid=10605298486864939633"
   }
  },
  {
-  "key": "taiwan|開元土魠魚||台南",
-  "query": "開元土魠魚 台南",
+  "key": "taiwan|bresenkkcurry||台南",
+  "query": "bresen_kkcurry 台南",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "開元紅燒𩵚魠魚羹",
-   "address": "704台南市北区开元里開元路307號",
-   "cid": "2416022006512852225",
-   "place_id": "ChIJ5R6mXu92bjQRAZ252zZvhyE",
-   "maps": "https://maps.google.com/?cid=2416022006512852225"
+   "name": "Bresen｜黑心咖哩｜クロココロ",
+   "address": "700臺南市中西區藥王里民族路三段85號",
+   "cid": "9957228025225144413",
+   "place_id": "ChIJ6YgJbHd1bjQRXegbHyIuL4o",
+   "maps": "https://maps.google.com/?cid=9957228025225144413"
   }
  },
  {
-  "key": "taiwan|六千牛肉湯||台南",
-  "query": "六千牛肉湯 台南",
+  "key": "taiwan|birdeyeinsta||台南",
+  "query": "birdeye_insta 台南",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "六千泓佐土產牛肉",
-   "address": "700臺南市中西區南廠里海安路一段63號",
-   "cid": "11571050089156025403",
-   "place_id": "ChIJuSIMDFR2bjQRO5xlAsCglKA",
-   "maps": "https://maps.google.com/?cid=11571050089156025403"
+   "name": "Barista Ray Coffee",
+   "address": "700臺南市中西區南美里友愛街22號",
+   "cid": "1365543049034844600",
+   "place_id": "ChIJ_zaS0WR2bjQRuMk5Cyti8xI",
+   "maps": "https://maps.google.com/?cid=1365543049034844600"
+  }
+ },
+ {
+  "key": "taiwan|東市場牛雜湯||東市場",
+  "query": "東市場牛雜湯 東市場 嘉義",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "蕭家春捲 - 東市場",
+   "address": "600嘉義市東區忠孝路東市場",
+   "cid": "15068369554163790996",
+   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
+   "maps": "https://maps.google.com/?cid=15068369554163790996"
+  }
+ },
+ {
+  "key": "taiwan|桔吉力早餐||國華街",
+  "query": "桔吉力早餐 國華街 嘉義",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "桔吉力早餐",
+   "address": "600嘉義市西區培元里仁愛路344號",
+   "cid": "8113263844778189480",
+   "place_id": "ChIJ0yHQFSSUbjQRqCIGHXsamHA",
+   "maps": "https://maps.google.com/?cid=8113263844778189480"
   }
  },
  {

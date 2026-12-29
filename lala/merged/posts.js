@@ -129,6 +129,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg-aWpLoJh9",
    "date": "2026-12-15",
    "text": "去吃鬍鬚忠就好了，两家一个类型的"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiGiZhE_mX",
+   "date": "2026-12-29",
+   "text": "✅"
   }
  ],
  "16259321547352114051": [
@@ -173,6 +178,11 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg-OhUToHOW",
    "date": "2026-12-15",
    "text": "会不会真的吃太少了，建议多吃一顿清珍鴨肉焿和鬍鬚忠牛肉湯"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiGiZhE_mX",
+   "date": "2026-12-29",
+   "text": "✅"
   }
  ],
  "4212111225969059386": [
@@ -1148,6 +1158,18 @@ window.LALA_POSTS = {
    "text": "只好再去吃一次了"
   }
  ],
+ "287846743374522015": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhelyyxIIwc",
+   "date": "2026-12-28",
+   "text": "笔记"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhfmRjIIPoU",
+   "date": "2026-12-28",
+   "text": "感觉每次和别人一起出行都不如solo吃得多"
+  }
+ ],
  "1020636055160489226": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dg44sj2IFuF",
@@ -1488,18 +1510,6 @@ window.LALA_POSTS = {
    "text": "1️⃣古猗園灌湯包\n皮蛋面超級好吃，必點。\n豬肉原味的湯包好吃，必點。\n我吃了另外一家湯包覺得這家好吃多了（個人口味），價格也便宜一點點。\n2️⃣天津苟不理湯包\n點湯包+豆漿隨便一個就行\n其他的品類和其他早餐店大差不差\n3️⃣陳明統爌肉飯\n好吃好吃不解釋，可以兩個人吃一份多加一塊肉的嘗嘗。是那種肉汁很多但是不粘嘴不咸的口味！\n4️⃣昌平炸雞王 昌平路總店\n比胖老爹還好吃，有機會可以吃看看\n5️⃣好小子擔仔麵\n豬肝好吃，其他的熱炒好像也不錯，可以試試\n6️⃣阿斗伯冷凍芋\n好喝的不行，真的要去一下\n7️⃣黃記鵝肉\n好吃的不行，和上一家一起去\n8️⃣手工臭豆腐\n這個在一中街，旁邊還有一個豐仁冰。但是我個人感覺一中街沒有很多很多好吃的，如果恰好去了，可以這兩家一起吃。"
   }
  ],
- "287846743374522015": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhelyyxIIwc",
-   "date": "2026-12-28",
-   "text": "笔记"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhfmRjIIPoU",
-   "date": "2026-12-28",
-   "text": "感觉每次和别人一起出行都不如solo吃得多"
-  }
- ],
  "13510832879522260347": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
@@ -1548,6 +1558,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Df1xHLDIHYU",
    "date": "2026-11-17",
    "text": "一路吃到北投了~~\n陈季的甜不辣和鱿鱼都好好吃，很有咬劲\n鸡腿更是很香很嫩啊！\n旁边的红茶店大杯的真的巨大一杯…\n感觉只有这种大杯符合我大杯的标准哈哈哈"
+  }
+ ],
+ "5042009290089969204": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiIanAkW6H",
+   "date": "2026-12-29",
+   "text": "1️⃣我最愛的牛肉鹵肉飯，昨天的阿某榮登我最愛的牛肉炒飯\n2️⃣我最愛的台南鴨肉飯（但是同伴說鴨毛味略重，我自己吃不出來，感覺好香…）\n3️⃣原來魚松飯沒有很重的魚味，魚松鹵肉飯超級好吃，就是吃太多真的很困…\n4️⃣每一位都很有鮮味，沒想到我最喜歡的居然是蘿蔔！沾老闆提供的醬（帶一點點黃芥末，不是很刺激）超級好吃\n5️⃣菜粽好吃的，肉粽賣完了，吃得很有飽腹感，我可能會更喜歡肉粽（雖然沒吃到，普通好吃）\n6️⃣草莓乳霜冰，加了多多的煉乳，幸福的美味~方塊冰個人感覺一般般，沒有什麼很特別的\n7️⃣芭樂、蓮霧好好吃呀，後面又買了一袋芭樂\n8️⃣好吃好吃，但是略微有點油了\n9️⃣他們的茶酒好喝，有時間的可以買回家喝\n🔟是8號對面的，東山鴨頭中規中矩，鴨肉類的選項好吃。芭樂有很多口味可選，當小零食解膩還不錯吃\n1️⃣1️⃣土撥鼠太可愛了"
   }
  ],
  "11985476481880983213": [
@@ -2032,13 +2049,6 @@ window.LALA_POSTS = {
    "text": "冒雨抱着一盒鸡蛋糕去上课\n觉得自己超级像一只鸡妈妈"
   }
  ],
- "5085368528289718255": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhdIaYLoFKu",
-   "date": "2026-12-27",
-   "text": "1️⃣最好吃，但是得早点去"
-  }
- ],
  "11924104110035498762": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/De_cYaJoB9T",
@@ -2278,13 +2288,6 @@ window.LALA_POSTS = {
    "text": "今天来吃北车旁边的劉山東牛肉面\n个人觉得是我吃的除了鼎泰丰最好吃的牛肉面了\n牛肉的部分很入味也很软烂，汤里加入酸菜之后还能获得不一样的口味，真的不错吃😋"
   }
  ],
- "14531624740468646438": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dhfr77boOVW",
-   "date": "2026-12-28",
-   "text": "吃阿財牛肉湯就好，其他的都可以在除了台南的地方吃到差不多的味道，但是阿財是真的很獨家"
-  }
- ],
  "18079000147990731133": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DdYDZ8LIId9",
@@ -2419,6 +2422,13 @@ window.LALA_POSTS = {
    "text": "飯糰霸、上順興香Q飯團，试试这两家的"
   }
  ],
+ "14531624740468646438": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/Dhfr77boOVW",
+   "date": "2026-12-28",
+   "text": "吃阿財牛肉湯就好，其他的都可以在除了台南的地方吃到差不多的味道，但是阿財是真的很獨家"
+  }
+ ],
  "1530406546831378402": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DgnMCSJoNWK",
@@ -2490,6 +2500,13 @@ window.LALA_POSTS = {
    "text": "好早关门呀这间，我刚刚下课哈哈哈"
   }
  ],
+ "9489112925034402420": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhdIH76oDH8",
+   "date": "2026-12-27",
+   "text": "✅"
+  }
+ ],
  "3482488932888708341": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfnDnkpAW5D",
@@ -2507,13 +2524,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgO5EiyILZR",
    "date": "2026-11-27",
    "text": "哈哈哈还没去呢，我知道这家"
-  }
- ],
- "10680760129881883605": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhdJko4oP1y",
-   "date": "2026-12-27",
-   "text": "好贴心，笔记"
   }
  ],
  "1031357613368008791": [
@@ -2606,6 +2616,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgnCLRWIPh4",
    "date": "2026-12-06",
    "text": "鹅妈妈今天不是没开门吗"
+  }
+ ],
+ "13629882859533300503": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhelyCJoLhy",
+   "date": "2026-12-28",
+   "text": "笔记，我有印象这家"
   }
  ],
  "7747765916332952201": [
@@ -2732,6 +2749,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dg2rhH_IDX0",
    "date": "2026-12-12",
    "text": "印度美味餐廳 SWADISHT INDIAN RESTAURANT\n听说这家好吃，我还没去吃过"
+  }
+ ],
+ "4072406428810489815": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhfrsdzoHP2",
+   "date": "2026-12-28",
+   "text": "好远好远，笑死\n叫阿凤\n但是我一点海鲜都不吃只能看着，我也不知道好不好吃"
   }
  ],
  "1478576240692833592": [
