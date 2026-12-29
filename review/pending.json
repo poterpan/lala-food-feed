@@ -292,22 +292,6 @@
   }
  },
  {
-  "key": "taiwan|自自和甜手心||台北",
-  "query": "自自和甜手心 台北",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "自自（全預約制）",
-   "address": "108臺北市萬華區福音里和平西路三段61號",
-   "cid": "164761559647255750",
-   "place_id": "ChIJK0pRzISpQjQRxvxp-8NZSQI",
-   "maps": "https://maps.google.com/?cid=164761559647255750"
-  }
- },
- {
   "key": "taiwan|老虎堂||台中",
   "query": "老虎堂 台中",
   "reasons": [
@@ -353,22 +337,6 @@
    "cid": "16424110932620839634",
    "place_id": "ChIJnT3wB8CrQjQR0op54t8p7uM",
    "maps": "https://maps.google.com/?cid=16424110932620839634"
-  }
- },
- {
-  "key": "taiwan|派克雞排|士林捷運站|士林捷運站",
-  "query": "派克 士林捷运站 士林捷运站",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": true,
-  "candidate": {
-   "name": "2派克脆皮雞排 士林店",
-   "address": "111臺北市士林區福德里文林路404巷21號",
-   "cid": "1942936087814841507",
-   "place_id": "ChIJVa845BKvQjQRo6R95xOy9ho",
-   "maps": "https://maps.google.com/?cid=1942936087814841507"
   }
  },
  {
@@ -549,22 +517,6 @@
   }
  },
  {
-  "key": "taiwan|惡魔雞排||江子翠",
-  "query": "惡魔雞排 江子翠",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "惡魔雞排 南雅店-新北板橋必吃雞排｜熱門人氣雞排｜高CP值雞排推薦｜熱門炸物推薦｜下午茶、宵夜雞排推薦｜鹹酥雞推薦",
-   "address": "220新北市板橋區廣德里忠孝路138號",
-   "cid": "9107481326529022394",
-   "place_id": "ChIJ2XeM6KgCaDQRuglEUgNGZH4",
-   "maps": "https://maps.google.com/?cid=9107481326529022394"
-  }
- },
- {
   "key": "taiwan|義美專賣店||學校旁邊",
   "query": "義美专卖店 学校旁边",
   "reasons": [
@@ -610,6 +562,22 @@
    "cid": "5017664389962460143",
    "place_id": "ChIJc8shnM-rQjQR7-vWjS1TokU",
    "maps": "https://maps.google.com/?cid=5017664389962460143"
+  }
+ },
+ {
+  "key": "taiwan|阿龍肉燥飯||台南",
+  "query": "阿龍肉燥飯 台南",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": true,
+  "candidate": {
+   "name": "阿龍意麵",
+   "address": "700臺南市中西區開山里府前路一段60號",
+   "cid": "2564536906876613807",
+   "place_id": "ChIJzRi9GIZ2bjQRr3TCs7oQlyM",
+   "maps": "https://maps.google.com/?cid=2564536906876613807"
   }
  },
  {
@@ -821,19 +789,19 @@
   }
  },
  {
-  "key": "taiwan|泰順水果行||泰順街",
-  "query": "泰順水果行 泰順街",
+  "key": "taiwan|甜先生||龍山寺站",
+  "query": "甜先生 龍山寺站",
   "reasons": [
    "not_food_type"
   ],
   "mentions": 2,
   "by_author": false,
   "candidate": {
-   "name": "泰順水果行",
-   "address": "106臺北市大安區龍坡里泰順街9之1號",
-   "cid": "11837979892417179352",
-   "place_id": "ChIJMdwrXvWpQjQR2C6-6f3zSKQ",
-   "maps": "https://maps.google.com/?cid=11837979892417179352"
+   "name": "甜先生",
+   "address": "108臺北市萬華區富民里和平西路三段109巷9號",
+   "cid": "18201911495117352705",
+   "place_id": "ChIJ3R-aLa-pQjQRAa-RIxEumvw",
+   "maps": "https://maps.google.com/?cid=18201911495117352705"
   }
  },
  {
@@ -1485,11 +1453,11 @@
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "21風味館 八德門市",
-   "address": "105臺北市松山區敦化里八德路三段12巷5弄14號1樓",
-   "cid": "17711865879420217421",
-   "place_id": "ChIJwyGqJtqrQjQRTSg0BC0wzfU",
-   "maps": "https://maps.google.com/?cid=17711865879420217421"
+   "name": "21Plus 21風味館 京站門市",
+   "address": "103臺北市大同區建明里承德路一段1號B2",
+   "cid": "4012866266658678791",
+   "place_id": "ChIJPYvcwG2pQjQRB6hWw5uQsDc",
+   "maps": "https://maps.google.com/?cid=4012866266658678791"
   }
  },
  {
@@ -1990,6 +1958,38 @@
   }
  },
  {
+  "key": "taiwan|咖啡黑潮||台北",
+  "query": "咖啡黑潮 台北 中山",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "咖啡黑潮",
+   "address": "106臺北市大安區龍安里和平東路一段141巷9-1號",
+   "cid": "17940509255336580539",
+   "place_id": "ChIJjVY3GISpQjQRu9XxZR1--fg",
+   "maps": "https://maps.google.com/?cid=17940509255336580539"
+  }
+ },
+ {
+  "key": "taiwan|太郎製菓||台北",
+  "query": "太郎製菓 台北 中山",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "太郎製菓",
+   "address": "106台北市大安区大学里罗斯福路三段283巷38號1樓",
+   "cid": "18015723243541336034",
+   "place_id": "ChIJd6LzWdGpQjQR4o8Hr9a0BPo",
+   "maps": "https://maps.google.com/?cid=18015723243541336034"
+  }
+ },
+ {
   "key": "taiwan|阿芬||基隆",
   "query": "阿芬 基隆 廟口",
   "reasons": [
@@ -2456,6 +2456,22 @@
   }
  },
  {
+  "key": "taiwan|家鄉一百分||台北",
+  "query": "家鄉一百分 台北 台中",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "老舅的家鄉味",
+   "address": "105臺北市松山區民有里復興北路307號",
+   "cid": "14704905313339664923",
+   "place_id": "ChIJc8FrPOSrQjQRG2pd-XhREsw",
+   "maps": "https://maps.google.com/?cid=14704905313339664923"
+  }
+ },
+ {
   "key": "taiwan|派克雞排|士林|士林",
   "query": "派克 士林 士林",
   "reasons": [
@@ -2472,8 +2488,24 @@
   }
  },
  {
-  "key": "taiwan|士林派克||士林",
-  "query": "士林派克 士林",
+  "key": "taiwan|家鄉炭烤雞排||士林夜市",
+  "query": "家乡炭烤鸡排 士林夜市",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "家鄉碳烤香雞排 士林店",
+   "address": "111臺北市士林區義信里基河路1號",
+   "cid": "11432354196742184079",
+   "place_id": "ChIJTaZqFbCuQjQRj5xDG5Lhp54",
+   "maps": "https://maps.google.com/?cid=11432354196742184079"
+  }
+ },
+ {
+  "key": "taiwan|派克雞排|士林捷運站的|士林捷運站",
+  "query": "派克 士林捷运站的 士林捷运站",
   "reasons": [
    "medium_score"
   ],
@@ -2488,35 +2520,35 @@
   }
  },
  {
-  "key": "taiwan|家鄉炭烤雞排|士林夜市門口|士林夜市",
-  "query": "家乡炭烤鸡排 士林夜市门口 士林夜市",
+  "key": "taiwan|統大雞排|斗六夜市|斗六夜市",
+  "query": "統大雞排 斗六夜市 斗六夜市",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "家鄉碳烤香雞排 士林店",
-   "address": "111臺北市士林區義信里基河路1號",
-   "cid": "11432354196742184079",
-   "place_id": "ChIJTaZqFbCuQjQRj5xDG5Lhp54",
-   "maps": "https://maps.google.com/?cid=11432354196742184079"
+   "name": "巧食雞碳烤雞排",
+   "address": "640雲林縣斗六市武昌路163號",
+   "cid": "5305739152185712148",
+   "place_id": "ChIJ9bCZkzDIbjQRFF7p3KXFoUk",
+   "maps": "https://maps.google.com/?cid=5305739152185712148"
   }
  },
  {
-  "key": "taiwan|統大雞排||斗六夜市",
-  "query": "統大雞排 斗六夜市",
+  "key": "taiwan|景美張媽媽||台北",
+  "query": "景美張媽媽 台北 台中",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "統大碳烤雞排",
-   "address": "704臺南市北區",
-   "cid": "3938243202823250717",
-   "place_id": "ChIJgwmCVgB3bjQRHWNgx1NzpzY",
-   "maps": "https://maps.google.com/?cid=3938243202823250717"
+   "name": "張媽媽香大雞排",
+   "address": "83號, No. 83景後街景行里文山區臺北市116",
+   "cid": "16924871813805623339",
+   "place_id": "ChIJ8ayyNgGqQjQRK8jnKj454eo",
+   "maps": "https://maps.google.com/?cid=16924871813805623339"
   }
  },
  {
@@ -2536,22 +2568,6 @@
   }
  },
  {
-  "key": "taiwan|3q好吃||台北",
-  "query": "3Q好吃 台北 台中",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "3Q脆皮雞排",
-   "address": "407臺中市西屯區西平里文華134號",
-   "cid": "4033841480075909910",
-   "place_id": "ChIJUSQZYyEWaTQRFhspNHQV-zc",
-   "maps": "https://maps.google.com/?cid=4033841480075909910"
-  }
- },
- {
   "key": "taiwan|哲哲的雞排||台北",
   "query": "哲哲的雞排 台北 台中",
   "reasons": [
@@ -2565,22 +2581,6 @@
    "cid": "16285137600123912506",
    "place_id": "ChIJf7jwk0o9aTQROkG-bV1uAOI",
    "maps": "https://maps.google.com/?cid=16285137600123912506"
-  }
- },
- {
-  "key": "taiwan|艋舺雞排||艋舺",
-  "query": "艋舺雞排 艋舺",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "艋舺雞排 台北寧夏店",
-   "address": "103臺北市大同區雙連里民生西路207號",
-   "cid": "12730970211199122323",
-   "place_id": "ChIJ9aTm1pepQjQRk3uanPR9rbA",
-   "maps": "https://maps.google.com/?cid=12730970211199122323"
   }
  },
  {
@@ -2665,22 +2665,6 @@
   }
  },
  {
-  "key": "taiwan|協力香雞排||台北",
-  "query": "協力香雞排 台北 忠孝敦化",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "協力香雞排",
-   "address": "106臺北市大安區黎孝里安居街46巷1號",
-   "cid": "534154384873006838",
-   "place_id": "ChIJBQOdLDeqQjQR9qaSPZWyaQc",
-   "maps": "https://maps.google.com/?cid=534154384873006838"
-  }
- },
- {
   "key": "taiwan|六出雪花||台北",
   "query": "六出雪花 台北 忠孝敦化",
   "reasons": [
@@ -2694,22 +2678,6 @@
    "cid": "17677952599716137444",
    "place_id": "ChIJNxwfHNurQjQR5AlGRjq0VPU",
    "maps": "https://maps.google.com/?cid=17677952599716137444"
-  }
- },
- {
-  "key": "taiwan|水源市場鹽酥雞攤||水源市場",
-  "query": "水源市场盐酥鸡摊 水源市场",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "水源市場",
-   "address": "100臺北市中正區水源里羅斯福路四段92號",
-   "cid": "798891478315285261",
-   "place_id": "ChIJ_fgu74qpQjQRDbsRG5E7Fgs",
-   "maps": "https://maps.google.com/?cid=798891478315285261"
   }
  },
  {
@@ -2955,24 +2923,24 @@
   }
  },
  {
-  "key": "taiwan|甜先生||龍山寺站旁",
-  "query": "甜先生 龍山寺站旁",
+  "key": "taiwan|泰順水果行||台北市",
+  "query": "泰順水果行 臺北市 泰順街",
   "reasons": [
    "not_food_type"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "甜先生",
-   "address": "108臺北市萬華區富民里和平西路三段109巷9號",
-   "cid": "18201911495117352705",
-   "place_id": "ChIJ3R-aLa-pQjQRAa-RIxEumvw",
-   "maps": "https://maps.google.com/?cid=18201911495117352705"
+   "name": "泰順水果行",
+   "address": "106臺北市大安區龍坡里泰順街9之1號",
+   "cid": "11837979892417179352",
+   "place_id": "ChIJMdwrXvWpQjQR2C6-6f3zSKQ",
+   "maps": "https://maps.google.com/?cid=11837979892417179352"
   }
  },
  {
-  "key": "taiwan|明池豆花||政大旁邊",
-  "query": "明池豆花 政大旁邊",
+  "key": "taiwan|明池豆花||政大",
+  "query": "明池豆花 政大",
   "reasons": [
    "not_food_type"
   ],
@@ -2984,6 +2952,22 @@
    "cid": "5564311924094664121",
    "place_id": "ChIJgz6Z7s6rQjQRuf0hxzZoOE0",
    "maps": "https://maps.google.com/?cid=5564311924094664121"
+  }
+ },
+ {
+  "key": "taiwan|雪花冰墊檔||景美夜市",
+  "query": "雪花冰墊檔 景美夜市 景美街",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "景美自助雪花冰舖",
+   "address": "116臺北市文山區景行里景美街117號",
+   "cid": "9206621740087266451",
+   "place_id": "ChIJf6e0ogCqQjQRk0xKn7F9xH8",
+   "maps": "https://maps.google.com/?cid=9206621740087266451"
   }
  },
  {
@@ -3051,35 +3035,19 @@
   }
  },
  {
-  "key": "overseas|無印良品||宜蘭",
-  "query": "無印良品 宜蘭",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "無印良品 宜蘭門市",
-   "address": "260宜蘭縣宜蘭市南門里民權路二段38巷6號1樓",
-   "cid": "2317892626755187093",
-   "place_id": "ChIJSzKXf8PkZzQRlXE9NRDPKiA",
-   "maps": "https://maps.google.com/?cid=2317892626755187093"
-  }
- },
- {
-  "key": "taiwan|義美小泡芙||宜蘭",
-  "query": "義美小泡芙 宜蘭",
+  "key": "taiwan|阿仁蛋黃餅||北部",
+  "query": "阿仁蛋黃餅 北部",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "義美食品 宜蘭門市",
-   "address": "260宜蘭縣宜蘭市南門里中山路三段81號1樓",
-   "cid": "4021184829552858816",
-   "place_id": "ChIJh3ooI8XkZzQRwBawHUwezjc",
-   "maps": "https://maps.google.com/?cid=4021184829552858816"
+   "name": "阿仁牛軋餅 西門漢口店",
+   "address": "108臺北市萬華區萬壽里漢口街二段54-37號",
+   "cid": "5736461473155521180",
+   "place_id": "ChIJEzXZfrupQjQRnBomF1EBnE8",
+   "maps": "https://maps.google.com/?cid=5736461473155521180"
   }
  },
  {
@@ -3099,7 +3067,7 @@
   }
  },
  {
-  "key": "taiwan|小潘||宜蘭",
+  "key": "taiwan|小潘蛋糕坊||宜蘭",
   "query": "小潘 宜蘭",
   "reasons": [
    "medium_score",
@@ -3193,22 +3161,6 @@
    "cid": "17423788297780110091",
    "place_id": "ChIJW6BvSReVbjQRC6PKQiS7zfE",
    "maps": "https://maps.google.com/?cid=17423788297780110091"
-  }
- },
- {
-  "key": "taiwan|阿美婆婆||嘉義",
-  "query": "阿美婆婆 嘉義",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "新塭阿美紅蟳",
-   "address": "625嘉義縣布袋鎮復興里新塭段499號製冰廠後面",
-   "cid": "16441758570063338010",
-   "place_id": "ChIJwUWJeQcqbDQRGhpcq07cLOQ",
-   "maps": "https://maps.google.com/?cid=16441758570063338010"
   }
  },
  {
@@ -3630,22 +3582,6 @@
   }
  },
  {
-  "key": "taiwan|花鳥川||板橋高鐵",
-  "query": "花鳥川 板橋高鐵",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "花鳥川水果千層 板橋高鐵店",
-   "address": "220新北市板橋區新民里縣民大道二段7號捷運板南線3A出口B1F",
-   "cid": "7446116071502659495",
-   "place_id": "ChIJTY-QcQCpQjQRpz8-ph3rVWc",
-   "maps": "https://maps.google.com/?cid=7446116071502659495"
-  }
- },
- {
   "key": "taiwan|法朋||",
   "query": "法朋",
   "reasons": [
@@ -3774,19 +3710,19 @@
   }
  },
  {
-  "key": "taiwan|甜先生||龍山寺站",
-  "query": "甜先生 龍山寺站",
+  "key": "taiwan|泰順水果行||泰順街",
+  "query": "泰順水果行 泰順街",
   "reasons": [
    "not_food_type"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "甜先生",
-   "address": "108臺北市萬華區富民里和平西路三段109巷9號",
-   "cid": "18201911495117352705",
-   "place_id": "ChIJ3R-aLa-pQjQRAa-RIxEumvw",
-   "maps": "https://maps.google.com/?cid=18201911495117352705"
+   "name": "泰順水果行",
+   "address": "106臺北市大安區龍坡里泰順街9之1號",
+   "cid": "11837979892417179352",
+   "place_id": "ChIJMdwrXvWpQjQR2C6-6f3zSKQ",
+   "maps": "https://maps.google.com/?cid=11837979892417179352"
   }
  },
  {
