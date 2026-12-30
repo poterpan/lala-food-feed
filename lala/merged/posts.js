@@ -820,38 +820,6 @@ window.LALA_POSTS = {
    "text": "这三家真的必吃"
   }
  ],
- "16924871813805623339": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWfO0igd6A",
-   "date": "2026-09-16",
-   "text": "嚴肅記下"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdWkEFJgV-R",
-   "date": "2026-09-16",
-   "text": "碼住"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
-   "date": "2026-09-18",
-   "text": "【重要通知】‼️\n我于今日6:54分终于排队吃上張媽媽雞排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/Dd9G6Z7gXcK",
-   "date": "2026-10-01",
-   "text": "已排已吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgNirWlgbr5",
-   "date": "2026-11-26",
-   "text": "这个不行，本来就超排"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhFjn0PEUBu",
-   "date": "2026-12-18",
-   "text": "不错，花枝丸也蛮好吃的，但是太排了"
-  }
- ],
  "330895849987778335": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/Dgpj28doGsV",
@@ -1294,6 +1262,13 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgsBHVgIJVz",
    "date": "2026-12-08",
    "text": "1️⃣猪肉汤包和皮蛋干面都超好吃，牛肉起司的反而一般般，原味的更好吃。皮韧、肉鲜、汤多。干面一看就知道美味。\n2️⃣饭店步行5分钟就到了的包子店，汤包最好吃，蛋饼平平无奇，一定要手动加辣椒酱！包子皮是发面的，有咬劲，皮不薄不厚刚刚好，很有味。\n3️⃣这家鸡排类型很独特，肉质松散，没有很多汁水，比较干香的类型。（我还是喜欢昌平那家的无骨腿排）\n4️⃣红油馄饨面应该比较好吃，点的另一个馄饨汤意面，面泡的烂烂的。馄饨是好吃的，肉馅很鲜，价格便宜。但是说是红油，其实更像红汤。要等待比较久，人非常多。\n5️⃣猪肉起司胡椒饼。也是要等要预约，个人感觉皮有点厚了，更喜欢饶河夜市那家。但是人家只卖50块一个，还要什么自行车？\n6️⃣全家买的韩国玉米须茶，真好喝啊！这辈子喝过最好喝的瓶装玉米须茶。我决定把超商的贵价瓶装茶全部喝一遍，因为感觉每个都不错喝。"
+  }
+ ],
+ "17253077583729000409": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhiJvG-E_vK",
+   "date": "2026-12-29",
+   "text": "我也觉得，我觉得好好吃啊"
   }
  ],
  "7658981771169583428": [
@@ -2297,13 +2272,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/Dfm9dErAa6B",
    "date": "2026-11-11",
    "text": "分享一下台南今天的好天气\nstill summer in Tainan！"
-  }
- ],
- "1507294016269729219": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhiHMgFkUwP",
-   "date": "2026-12-29",
-   "text": "好吃好吃"
   }
  ],
  "12093444966777838082": [

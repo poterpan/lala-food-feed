@@ -565,22 +565,6 @@
   }
  },
  {
-  "key": "taiwan|阿龍肉燥飯||台南",
-  "query": "阿龍肉燥飯 台南",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": true,
-  "candidate": {
-   "name": "阿龍意麵",
-   "address": "700臺南市中西區開山里府前路一段60號",
-   "cid": "2564536906876613807",
-   "place_id": "ChIJzRi9GIZ2bjQRr3TCs7oQlyM",
-   "maps": "https://maps.google.com/?cid=2564536906876613807"
-  }
- },
- {
   "key": "taiwan|勺海八豆花||板橋車站",
   "query": "勺海八豆花 板橋車站",
   "reasons": [
@@ -642,22 +626,6 @@
    "cid": "1020636055160489226",
    "place_id": "cid:1020636055160489226",
    "maps": "https://maps.google.com/?cid=1020636055160489226"
-  }
- },
- {
-  "key": "taiwan|福記肉圓||台南",
-  "query": "福記肉圓 台南 中西區",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 3,
-  "by_author": false,
-  "candidate": {
-   "name": "福記肉圓",
-   "address": "700臺南市中西區南門里府前路一段299號",
-   "cid": "11067418944147306980",
-   "place_id": "ChIJOT9Han12bjQR5DlUWuRel5k",
-   "maps": "https://maps.google.com/?cid=11067418944147306980"
   }
  },
  {
@@ -1154,6 +1122,22 @@
    "cid": "14431212973797834017",
    "place_id": "ChIJq6q60oA9aTQRIX06Zb33Rcg",
    "maps": "https://maps.google.com/?cid=14431212973797834017"
+  }
+ },
+ {
+  "key": "taiwan|北投早餐||景美",
+  "query": "北投早餐 景美",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "晨堡早餐 景美店",
+   "address": "116臺北市文山區景仁里溪口街48號",
+   "cid": "1157099710771193766",
+   "place_id": "ChIJ6yE0KgKqQjQRpmc5bg7YDhA",
+   "maps": "https://maps.google.com/?cid=1157099710771193766"
   }
  },
  {
@@ -3277,6 +3261,22 @@
   }
  },
  {
+  "key": "taiwan|跟著小熊吃||",
+  "query": "跟著小熊吃",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "小熊吃早餐",
+   "address": "220新北市板橋區華福里華興街54號",
+   "cid": "3550725333245069736",
+   "place_id": "ChIJf3FOmVgDaDQRqIkNx-C1RjE",
+   "maps": "https://maps.google.com/?cid=3550725333245069736"
+  }
+ },
+ {
   "key": "taiwan|萬隆碳烤雞排||萬隆",
   "query": "萬隆碳烤雞排 萬隆",
   "reasons": [
@@ -3389,35 +3389,19 @@
   }
  },
  {
-  "key": "taiwan|bresenkkcurry||台南",
-  "query": "bresen_kkcurry 台南",
+  "key": "taiwan|福記肉圓||台南市",
+  "query": "福記肉圓 台南市 中西區",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "Bresen｜黑心咖哩｜クロココロ",
-   "address": "700臺南市中西區藥王里民族路三段85號",
-   "cid": "9957228025225144413",
-   "place_id": "ChIJ6YgJbHd1bjQRXegbHyIuL4o",
-   "maps": "https://maps.google.com/?cid=9957228025225144413"
-  }
- },
- {
-  "key": "taiwan|birdeyeinsta||台南",
-  "query": "birdeye_insta 台南",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "Barista Ray Coffee",
-   "address": "700臺南市中西區南美里友愛街22號",
-   "cid": "1365543049034844600",
-   "place_id": "ChIJ_zaS0WR2bjQRuMk5Cyti8xI",
-   "maps": "https://maps.google.com/?cid=1365543049034844600"
+   "name": "福記肉圓",
+   "address": "700臺南市中西區南門里府前路一段299號",
+   "cid": "11067418944147306980",
+   "place_id": "ChIJOT9Han12bjQR5DlUWuRel5k",
+   "maps": "https://maps.google.com/?cid=11067418944147306980"
   }
  },
  {
@@ -3499,6 +3483,22 @@
    "cid": "11681583670188219821",
    "place_id": "ChIJYyjeYzCUbjQRrZ2S03RSHaI",
    "maps": "https://maps.google.com/?cid=11681583670188219821"
+  }
+ },
+ {
+  "key": "taiwan|birdeyeinsta||台南",
+  "query": "birdeye_insta 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "Barista Ray Coffee",
+   "address": "700臺南市中西區南美里友愛街22號",
+   "cid": "1365543049034844600",
+   "place_id": "ChIJ_zaS0WR2bjQRuMk5Cyti8xI",
+   "maps": "https://maps.google.com/?cid=1365543049034844600"
   }
  },
  {
@@ -3755,6 +3755,54 @@
    "cid": "13078429289685368818",
    "place_id": "ChIJdzzG5pSrQjQR8r_CfyXqf7U",
    "maps": "https://maps.google.com/?cid=13078429289685368818"
+  }
+ },
+ {
+  "key": "taiwan|福記肉圓||台南",
+  "query": "福記肉圓 台南 中西區",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "福記肉圓",
+   "address": "700臺南市中西區南門里府前路一段299號",
+   "cid": "11067418944147306980",
+   "place_id": "ChIJOT9Han12bjQR5DlUWuRel5k",
+   "maps": "https://maps.google.com/?cid=11067418944147306980"
+  }
+ },
+ {
+  "key": "taiwan|阿輝炒鱔魚||台南",
+  "query": "阿輝炒鱔魚 台南 中西區",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "阿輝炒鱔魚",
+   "address": "700臺南市中西區西門路二段352號",
+   "cid": "13926895116005986026",
+   "place_id": "ChIJr52tQGF2bjQR6s6o9VFFRsE",
+   "maps": "https://maps.google.com/?cid=13926895116005986026"
+  }
+ },
+ {
+  "key": "taiwan|葉家小卷米粉||台南",
+  "query": "葉家小卷米粉 台南 中西區",
+  "reasons": [
+   "not_author_verified"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "葉家小卷米粉",
+   "address": "700臺南市中西區府前里國華街二段142號",
+   "cid": "9590103266872809101",
+   "place_id": "ChIJZ1Zt6WR2bjQRjVZEVRzkFoU",
+   "maps": "https://maps.google.com/?cid=9590103266872809101"
   }
  }
 ]
