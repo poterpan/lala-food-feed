@@ -805,22 +805,6 @@
   }
  },
  {
-  "key": "taiwan|林家白糖粿||台南",
-  "query": "林家白糖粿 台南",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "林家茂子白糖粿蕃薯椪（原國華街口）",
-   "address": "700臺南市中西區府前里尊王路6號",
-   "cid": "1507294016269729219",
-   "place_id": "ChIJKXUaM3t2bjQRwz3U--v76hQ",
-   "maps": "https://maps.google.com/?cid=1507294016269729219"
-  }
- },
- {
   "key": "taiwan|大碗公牛肉麵||台北",
   "query": "大碗公牛肉麵 台北 中山站",
   "reasons": [
@@ -3502,6 +3486,22 @@
   }
  },
  {
+  "key": "taiwan|林家白糖粿||台南",
+  "query": "林家白糖粿 台南",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "林家茂子白糖粿蕃薯椪（原國華街口）",
+   "address": "700臺南市中西區府前里尊王路6號",
+   "cid": "1507294016269729219",
+   "place_id": "ChIJKXUaM3t2bjQRwz3U--v76hQ",
+   "maps": "https://maps.google.com/?cid=1507294016269729219"
+  }
+ },
+ {
   "key": "taiwan|birdeyeinsta||台南",
   "query": "birdeye_insta 台南",
   "reasons": [
@@ -3852,6 +3852,22 @@
    "cid": "9590103266872809101",
    "place_id": "ChIJZ1Zt6WR2bjQRjVZEVRzkFoU",
    "maps": "https://maps.google.com/?cid=9590103266872809101"
+  }
+ },
+ {
+  "key": "taiwan|阿龍肉燥飯||台南",
+  "query": "阿龍肉燥飯 台南",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "阿龍意麵",
+   "address": "700臺南市中西區開山里府前路一段60號",
+   "cid": "2564536906876613807",
+   "place_id": "ChIJzRi9GIZ2bjQRr3TCs7oQlyM",
+   "maps": "https://maps.google.com/?cid=2564536906876613807"
   }
  }
 ]
