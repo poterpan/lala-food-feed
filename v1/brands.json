@@ -295,12 +295,12 @@
  {
   "brand": "鼎泰豐",
   "names_in_threads": {
-   "鼎泰豐": 37,
+   "鼎泰豐": 36,
    "鼎泰丰": 10
   },
   "stance": {
    "author:recommend": 5,
-   "other_user:mention": 17,
+   "other_user:mention": 16,
    "author:mention": 3,
    "other_user:question": 3,
    "other_user:recommend": 17,
@@ -341,7 +341,7 @@
   "saved_branch_cids": [],
   "first_seen": "2026-09-13T04:27:08Z",
   "last_seen": "2026-12-27T15:21:01Z",
-  "mentions": 47,
+  "mentions": 46,
   "sources": [
    "https://www.threads.com/@308__joker_chang/post/DgMYA2lkzaA",
    "https://www.threads.com/@77o_o49/post/DgMUhT7mMaS",
@@ -374,7 +374,6 @@
    "https://www.threads.com/@peter20050310/post/Dg7vVrSkzES",
    "https://www.threads.com/@pin_pin_hc/post/Dhcj5KSGGNl",
    "https://www.threads.com/@rainfox2k3/post/Dg7szTNCe3P",
-   "https://www.threads.com/@s912005s/post/DgkmK4GkueG",
    "https://www.threads.com/@spamsjnw/post/DhZwl-ShTVD",
    "https://www.threads.com/@unicaa.6122553/post/DhZ2Jugnxrk",
    "https://www.threads.com/@valion/post/Dg8__emE0Kv",
@@ -1550,6 +1549,41 @@
    "https://www.threads.com/@zeke_6973/post/DgOyoNvgc5z"
   ],
   "branch_count": 13,
+  "branches": []
+ },
+ {
+  "brand": "品都",
+  "names_in_threads": {
+   "品都": 11
+  },
+  "stance": {
+   "other_user:question": 1,
+   "other_user:mention": 8,
+   "other_user:negative": 1,
+   "other_user:recommend": 1
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-11-25T18:03:34Z",
+  "last_seen": "2026-12-30T16:41:34Z",
+  "mentions": 11,
+  "sources": [
+   "https://www.threads.com/@11lazyjustice11/post/Dhk2pwWI7CZ",
+   "https://www.threads.com/@1nuo.jpg/post/Dhk3KugoHH7",
+   "https://www.threads.com/@__jiabao/post/Dhk1NAqo4Y1",
+   "https://www.threads.com/@_genehsu/post/DhlGv71EyJ7",
+   "https://www.threads.com/@_zxhsandy/post/Dhk8raqk0pi",
+   "https://www.threads.com/@cch._.0205/post/DhlCAFXmJhg",
+   "https://www.threads.com/@hsuan__0729/post/DgLIT4dE78f",
+   "https://www.threads.com/@lin____nil/post/Dhk0xRdEb37",
+   "https://www.threads.com/@wistarias_diary/post/Dhk1XzQEyu-",
+   "https://www.threads.com/@yo_yo_checkitout/post/Dhk699zj-Z0",
+   "https://www.threads.com/@zeke_6973/post/Dhk0pkCILOy"
+  ],
+  "branch_count": 11,
   "branches": []
  },
  {
@@ -3013,7 +3047,8 @@
    "霧都": 3
   },
   "stance": {
-   "other_user:recommend": 3
+   "other_user:recommend": 2,
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -3372,7 +3407,8 @@
    "湯棧": 3
   },
   "stance": {
-   "other_user:recommend": 3
+   "other_user:mention": 1,
+   "other_user:recommend": 2
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -5037,8 +5073,50 @@
    "https://www.threads.com/@corgi__/post/DgkzpcxkTzz",
    "https://www.threads.com/@pandora_ynk/post/DgnDdx9Ewel"
   ],
-  "branch_count": 16,
+  "branch_count": 15,
   "branches": []
+ },
+ {
+  "brand": "吳家莊牛肉麵",
+  "names_in_threads": {
+   "吳家莊牛肉麵": 2
+  },
+  "stance": {
+   "other_user:recommend": 2
+  },
+  "experience": "unknown",
+  "author_recommends": false,
+  "items": [],
+  "dishes": [],
+  "saved_branch_cids": [],
+  "first_seen": "2026-12-05T17:23:16Z",
+  "last_seen": "2026-12-06T15:59:58Z",
+  "mentions": 2,
+  "sources": [
+   "https://www.threads.com/@corgi__/post/DgkzpcxkTzz",
+   "https://www.threads.com/@xxkkaiixx/post/DgnO6P6gSAV"
+  ],
+  "branch_count": 2,
+  "branches": [
+   {
+    "id": "7923317449656545225",
+    "cid": "7923317449656545225",
+    "name": "吳家莊頂級牛肉麵",
+    "address": "404臺中市北區頂厝里永興街234號",
+    "lat": 24.1648563,
+    "lng": 120.68246200000002,
+    "maps_url": "https://maps.google.com/?cid=7923317449656545225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+   },
+   {
+    "id": "12243545475020125602",
+    "cid": "12243545475020125602",
+    "name": "大莊牛肉麵",
+    "address": "114臺北市內湖區港墘路84號1樓",
+    "lat": 25.0807114,
+    "lng": 121.57759829999999,
+    "maps_url": "https://maps.google.com/?cid=12243545475020125602"
+   }
+  ]
  },
  {
   "brand": "品燒",
@@ -7553,28 +7631,6 @@
   "branches": []
  },
  {
-  "brand": "品都",
-  "names_in_threads": {
-   "品都": 1
-  },
-  "stance": {
-   "other_user:question": 1
-  },
-  "experience": "unknown",
-  "author_recommends": false,
-  "items": [],
-  "dishes": [],
-  "saved_branch_cids": [],
-  "first_seen": "2026-11-25T18:03:34Z",
-  "last_seen": "2026-11-25T18:03:34Z",
-  "mentions": 1,
-  "sources": [
-   "https://www.threads.com/@hsuan__0729/post/DgLIT4dE78f"
-  ],
-  "branch_count": 11,
-  "branches": []
- },
- {
   "brand": "佳佳豆花",
   "names_in_threads": {
    "佳佳豆花": 1
@@ -9125,7 +9181,7 @@
    "Voyage酒徒": 1
   },
   "stance": {
-   "other_user:recommend": 1
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -9166,7 +9222,7 @@
    "富鼎旺": 1
   },
   "stance": {
-   "other_user:recommend": 1
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -9207,7 +9263,7 @@
    "Phase Coffee Roasters": 1
   },
   "stance": {
-   "other_user:recommend": 1
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -9257,7 +9313,7 @@
    "哈頓先生": 1
   },
   "stance": {
-   "other_user:recommend": 1
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
@@ -9298,7 +9354,7 @@
    "嘉良冰鎮": 1
   },
   "stance": {
-   "other_user:recommend": 1
+   "other_user:mention": 1
   },
   "experience": "unknown",
   "author_recommends": false,
