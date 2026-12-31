@@ -438,6 +438,11 @@ window.LALA_POSTS = {
    "text": "1️⃣古猗園灌湯包\n皮蛋面超級好吃，必點。\n豬肉原味的湯包好吃，必點。\n我吃了另外一家湯包覺得這家好吃多了（個人口味），價格也便宜一點點。\n2️⃣天津苟不理湯包\n點湯包+豆漿隨便一個就行\n其他的品類和其他早餐店大差不差\n3️⃣陳明統爌肉飯\n好吃好吃不解釋，可以兩個人吃一份多加一塊肉的嘗嘗。是那種肉汁很多但是不粘嘴不咸的口味！\n4️⃣昌平炸雞王 昌平路總店\n比胖老爹還好吃，有機會可以吃看看\n5️⃣好小子擔仔麵\n豬肝好吃，其他的熱炒好像也不錯，可以試試\n6️⃣阿斗伯冷凍芋\n好喝的不行，真的要去一下\n7️⃣黃記鵝肉\n好吃的不行，和上一家一起去\n8️⃣手工臭豆腐\n這個在一中街，旁邊還有一個豐仁冰。但是我個人感覺一中街沒有很多很多好吃的，如果恰好去了，可以這兩家一起吃。"
   },
   {
+   "url": "https://www.threads.com/@zeke_6973/post/DhDv3f2Eof6",
+   "date": "2026-12-17",
+   "text": "超级超级好吃"
+  },
+  {
    "url": "https://www.threads.com/@zeke_6973/post/DhDvJvpkgSM",
    "date": "2026-12-17",
    "text": "我目前觉得最好吃的1️⃣台北天使鸡排2️⃣台中昌平炸鸡王无骨腿排3️⃣派克鸡排4️⃣士林夜市炭烤鸡排"
@@ -446,6 +451,28 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DhFjvuNEdH8",
    "date": "2026-12-18",
    "text": "我只吃过那间，笑死"
+  }
+ ],
+ "12575342447086573956": [
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgKQXy8IFkq",
+   "date": "2026-11-25",
+   "text": "笔记"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgKeQKFIF6A",
+   "date": "2026-11-25",
+   "text": "巨大一碗冰+鸡排只要不到200块\n这个地瓜煮的超级软糯甜甜的超好吃"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DgKh8LMIK0T",
+   "date": "2026-11-25",
+   "text": "我刚刚去吃句弱屋，笑死\n没想到它那么大一份！"
+  },
+  {
+   "url": "https://www.threads.com/@zeke_6973/post/DhDvvPWktsy",
+   "date": "2026-12-17",
+   "text": "这个确实还不错"
   }
  ],
  "15718881600920456155": [
@@ -1872,23 +1899,6 @@ window.LALA_POSTS = {
    "url": "https://www.threads.com/@zeke_6973/post/DgKkZT9IDXt",
    "date": "2026-11-25",
    "text": "笑死，还好我今天吃饱了打算下次再吃\n路过阿华热炒倒是有开门欸"
-  }
- ],
- "12575342447086573956": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgKQXy8IFkq",
-   "date": "2026-11-25",
-   "text": "笔记"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgKeQKFIF6A",
-   "date": "2026-11-25",
-   "text": "巨大一碗冰+鸡排只要不到200块\n这个地瓜煮的超级软糯甜甜的超好吃"
-  },
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DgKh8LMIK0T",
-   "date": "2026-11-25",
-   "text": "我刚刚去吃句弱屋，笑死\n没想到它那么大一份！"
   }
  ],
  "7555986921261684919": [
