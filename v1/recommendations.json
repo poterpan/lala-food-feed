@@ -140,11 +140,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "豆腐",
     "半熟蛋",
-    "半熟荷包蛋",
-    "雞肉飯",
     "半熟鴨蛋",
-    "豆腐"
+    "半熟荷包蛋",
+    "雞肉飯"
    ],
    "dishes": [
     {
@@ -158,7 +158,7 @@
      "n": 2
     },
     {
-     "name": "半熟荷包蛋",
+     "name": "豆腐",
      "opinion": "recommend",
      "n": 1
     },
@@ -168,7 +168,7 @@
      "n": 1
     },
     {
-     "name": "豆腐",
+     "name": "半熟荷包蛋",
      "opinion": "recommend",
      "n": 1
     }
@@ -263,14 +263,19 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "生菜",
-    "起司牛排",
     "飲料機",
     "冰品",
-    "生菜沙拉",
-    "台式牛排"
+    "生菜",
+    "起司牛排",
+    "台式牛排",
+    "生菜沙拉"
    ],
    "dishes": [
+    {
+     "name": "冰品",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "生菜",
      "opinion": "recommend",
@@ -278,11 +283,6 @@
     },
     {
      "name": "起司牛排",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "冰品",
      "opinion": "recommend",
      "n": 1
     },
@@ -585,8 +585,8 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "蘋果青茶",
-    "蘋果青"
+    "蘋果青",
+    "蘋果青茶"
    ],
    "dishes": [
     {
@@ -748,11 +748,11 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "豆花",
+    "豆漿冰淇淋",
     "豆漿豆花",
     "豆漿冰沙",
     "芋圓",
-    "豆花",
-    "豆漿冰淇淋",
     "冰沙豆漿豆花"
    ],
    "dishes": [
@@ -760,6 +760,11 @@
      "name": "豆漿冰淇淋",
      "opinion": "recommend",
      "n": 2
+    },
+    {
+     "name": "豆花",
+     "opinion": "recommend",
+     "n": 1
     },
     {
      "name": "豆漿豆花",
@@ -773,11 +778,6 @@
     },
     {
      "name": "芋圓",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "豆花",
      "opinion": "recommend",
      "n": 1
     },
@@ -830,11 +830,16 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "涼拌河粉",
     "河粉",
-    "炒粿條",
-    "涼拌河粉"
+    "炒粿條"
    ],
    "dishes": [
+    {
+     "name": "涼拌河粉",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "河粉",
      "opinion": "recommend",
@@ -842,11 +847,6 @@
     },
     {
      "name": "炒粿條",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "涼拌河粉",
      "opinion": "recommend",
      "n": 1
     }
@@ -942,17 +942,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "總匯拼盤",
-    "法國吐司"
+    "法國吐司",
+    "總匯拼盤"
    ],
    "dishes": [
     {
-     "name": "總匯拼盤",
+     "name": "法國吐司",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "法國吐司",
+     "name": "總匯拼盤",
      "opinion": "recommend",
      "n": 1
     }
@@ -994,17 +994,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "雞蛋糕",
-    "卡士達雞蛋糕"
+    "卡士達雞蛋糕",
+    "雞蛋糕"
    ],
    "dishes": [
     {
-     "name": "雞蛋糕",
+     "name": "卡士達雞蛋糕",
      "opinion": "recommend",
      "n": 2
     },
     {
-     "name": "卡士達雞蛋糕",
+     "name": "雞蛋糕",
      "opinion": "recommend",
      "n": 2
     }
@@ -1239,19 +1239,14 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "墨西哥起司球",
     "炸雞胗",
     "洋蔥圈",
     "高麗菜沙拉",
     "紅茶",
-    "奶茶"
+    "奶茶",
+    "墨西哥起司球"
    ],
    "dishes": [
-    {
-     "name": "墨西哥起司球",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "炸雞胗",
      "opinion": "recommend",
@@ -1274,6 +1269,11 @@
     },
     {
      "name": "奶茶",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "墨西哥起司球",
      "opinion": "recommend",
      "n": 1
     }
@@ -1468,9 +1468,9 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
+    "綠豆碰",
     "鳳梨酥",
-    "綠豆沙餅",
-    "綠豆碰"
+    "綠豆沙餅"
    ],
    "dishes": [
     {
@@ -1525,8 +1525,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "煎蝦餅",
-    "頭頓煎蝦餅"
+    "頭頓煎蝦餅",
+    "煎蝦餅"
    ],
    "dishes": [
     {
@@ -1628,18 +1628,18 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "燒冷冰",
     "酒釀湯圓",
-    "綜合湯圓",
-    "燒冷冰"
+    "綜合湯圓"
    ],
    "dishes": [
     {
-     "name": "酒釀湯圓",
+     "name": "燒冷冰",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "燒冷冰",
+     "name": "酒釀湯圓",
      "opinion": "recommend",
      "n": 1
     },
@@ -2174,8 +2174,8 @@
    "negative": 0,
    "items": [
     "雞油飯",
-    "雞片飯",
-    "招牌油雞飯"
+    "招牌油雞飯",
+    "雞片飯"
    ],
    "dishes": [
     {
@@ -2184,12 +2184,12 @@
      "n": 1
     },
     {
-     "name": "雞片飯",
+     "name": "招牌油雞飯",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "招牌油雞飯",
+     "name": "雞片飯",
      "opinion": "recommend",
      "n": 1
     }
@@ -2230,8 +2230,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "臭豆腐",
-    "麵線羹"
+    "麵線羹",
+    "臭豆腐"
    ],
    "dishes": [
     {
@@ -2485,17 +2485,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "台式炸雞",
-    "呱呱包"
+    "呱呱包",
+    "台式炸雞"
    ],
    "dishes": [
     {
-     "name": "台式炸雞",
+     "name": "呱呱包",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "呱呱包",
+     "name": "台式炸雞",
      "opinion": "recommend",
      "n": 1
     }
@@ -2660,10 +2660,10 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "蝦仁羹",
-    "豬腳肉",
     "滷肉飯",
-    "蹄髈肉"
+    "蹄髈肉",
+    "蝦仁羹",
+    "豬腳肉"
    ],
    "dishes": [
     {
@@ -3026,11 +3026,16 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "pizza",
     "辣楓糖培根",
-    "魯本辣牛",
-    "pizza"
+    "魯本辣牛"
    ],
    "dishes": [
+    {
+     "name": "pizza",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "辣楓糖培根",
      "opinion": "recommend",
@@ -3038,11 +3043,6 @@
     },
     {
      "name": "魯本辣牛",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "pizza",
      "opinion": "recommend",
      "n": 1
     }
@@ -3083,22 +3083,12 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
-    "麻醬麵",
-    "綜合湯（餛飩+貢丸）",
     "餛飩湯",
-    "雙醬麵"
+    "雙醬麵",
+    "麻醬麵",
+    "綜合湯（餛飩+貢丸）"
    ],
    "dishes": [
-    {
-     "name": "麻醬麵",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "綜合湯（餛飩+貢丸）",
-     "opinion": "recommend",
-     "n": 1
-    },
     {
      "name": "餛飩湯",
      "opinion": "recommend",
@@ -3106,6 +3096,16 @@
     },
     {
      "name": "雙醬麵",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "麻醬麵",
+     "opinion": "recommend",
+     "n": 1
+    },
+    {
+     "name": "綜合湯（餛飩+貢丸）",
      "opinion": "recommend",
      "n": 1
     }
@@ -3792,17 +3792,17 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "叉燒",
-    "龍蝦清湯拉麵"
+    "龍蝦清湯拉麵",
+    "叉燒"
    ],
    "dishes": [
     {
-     "name": "叉燒",
+     "name": "龍蝦清湯拉麵",
      "opinion": "recommend",
      "n": 1
     },
     {
-     "name": "龍蝦清湯拉麵",
+     "name": "叉燒",
      "opinion": "recommend",
      "n": 1
     }
@@ -5939,12 +5939,17 @@
    "asked_by_author": true,
    "negative": 0,
    "items": [
+    "煎餃",
     "鍋貼",
     "白干絲",
-    "牛肉蛋花湯",
-    "煎餃"
+    "牛肉蛋花湯"
    ],
    "dishes": [
+    {
+     "name": "煎餃",
+     "opinion": "recommend",
+     "n": 1
+    },
     {
      "name": "鍋貼",
      "opinion": "recommend",
@@ -5957,11 +5962,6 @@
     },
     {
      "name": "牛肉蛋花湯",
-     "opinion": "recommend",
-     "n": 1
-    },
-    {
-     "name": "煎餃",
      "opinion": "recommend",
      "n": 1
     }
@@ -8778,8 +8778,8 @@
    "asked_by_author": false,
    "negative": 0,
    "items": [
-    "中瘋2.0",
-    "滷肉飯"
+    "滷肉飯",
+    "中瘋2.0"
    ],
    "dishes": [
     {
@@ -14218,6 +14218,41 @@
   },
   "sources": [
    "https://www.threads.com/@tsungyennn/post/DfCZ9EmEhnq"
+  ]
+ },
+ {
+  "id": "12729025435564869679",
+  "cid": "12729025435564869679",
+  "place_id": "ChIJDzc6jnuqQjQRL4jBPzGVprA",
+  "amap_id": null,
+  "maps_url": "https://maps.google.com/?cid=12729025435564869679",
+  "name": "古早味蛋餅飯糰",
+  "address": "臺北市文山區萬興里萬壽路14號",
+  "city": "台北市",
+  "lat": 24.988198,
+  "lng": 121.576317,
+  "category": "早午餐・漢堡・麵包",
+  "brand": null,
+  "community": {
+   "recommendations": 1,
+   "recommenders": 1,
+   "author_reaction": "unknown",
+   "asked_by_author": false,
+   "negative": 0,
+   "items": [],
+   "dishes": []
+  },
+  "author": {
+   "visited": false,
+   "recommends": null,
+   "planned": false,
+   "saved": false,
+   "saved_at": null,
+   "saved_note": null,
+   "lists": []
+  },
+  "sources": [
+   "https://www.threads.com/@mandogroguandma/post/DhjjA3rGa36"
   ]
  },
  {
