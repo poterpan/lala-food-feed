@@ -757,6 +757,22 @@
   }
  },
  {
+  "key": "taiwan|東市場牛雜湯||嘉義",
+  "query": "東市場牛雜湯 嘉義 東市場",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "蕭家春捲 - 東市場",
+   "address": "600嘉義市東區忠孝路東市場",
+   "cid": "15068369554163790996",
+   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
+   "maps": "https://maps.google.com/?cid=15068369554163790996"
+  }
+ },
+ {
   "key": "taiwan|小南牛肉湯||台南",
   "query": "小南牛肉湯 台南",
   "reasons": [
@@ -3229,22 +3245,6 @@
   }
  },
  {
-  "key": "taiwan|東市場牛雜湯||嘉義",
-  "query": "東市場牛雜湯 嘉義 東市場",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "蕭家春捲 - 東市場",
-   "address": "600嘉義市東區忠孝路東市場",
-   "cid": "15068369554163790996",
-   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
-   "maps": "https://maps.google.com/?cid=15068369554163790996"
-  }
- },
- {
   "key": "taiwan|北迴水晶餃||文化路",
   "query": "北迴水晶餃 文化路",
   "reasons": [
@@ -3405,40 +3405,40 @@
   }
  },
  {
-  "key": "taiwan|東市場牛雜湯||東市場",
-  "query": "東市場牛雜湯 東市場 嘉義",
+  "key": "taiwan|khtoy||嘉義",
+  "query": "KHTOY 嘉義",
   "reasons": [
-   "weak_name"
+   "not_food_type"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "蕭家春捲 - 東市場",
-   "address": "600嘉義市東區忠孝路東市場",
-   "cid": "15068369554163790996",
-   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
-   "maps": "https://maps.google.com/?cid=15068369554163790996"
+   "name": "KHTOY絨毛玩偶旗艦館",
+   "address": "621嘉義縣民雄鄉工業一路6-6號",
+   "cid": "10078810181836132650",
+   "place_id": "ChIJqSy75tSXbjQRKtHu5nUg34s",
+   "maps": "https://maps.google.com/?cid=10078810181836132650"
   }
  },
  {
-  "key": "taiwan|桔吉力早餐||國華街",
-  "query": "桔吉力早餐 國華街 嘉義",
+  "key": "taiwan|khtoy絨毛玩偶旗艦館|絨毛玩偶旗艦館|嘉義",
+  "query": "KHTOY絨毛玩偶旗艦館 絨毛玩偶旗艦館 嘉義",
   "reasons": [
-   "area_mismatch"
+   "not_food_type"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "桔吉力早餐",
-   "address": "600嘉義市西區培元里仁愛路344號",
-   "cid": "8113263844778189480",
-   "place_id": "ChIJ0yHQFSSUbjQRqCIGHXsamHA",
-   "maps": "https://maps.google.com/?cid=8113263844778189480"
+   "name": "KHTOY絨毛玩偶旗艦館",
+   "address": "621嘉義縣民雄鄉工業一路6-6號",
+   "cid": "10078810181836132650",
+   "place_id": "ChIJqSy75tSXbjQRKtHu5nUg34s",
+   "maps": "https://maps.google.com/?cid=10078810181836132650"
   }
  },
  {
   "key": "taiwan|七彩冰果室||嘉義",
-  "query": "七彩冰果室 嘉義 噴水旁邊",
+  "query": "七彩冰果室 嘉義 噴水",
   "reasons": [
    "medium_score",
    "not_food_type"
@@ -3451,22 +3451,6 @@
    "cid": "4232074430597189583",
    "place_id": "ChIJqc1xjjGUbjQRz0_CqkVZuzo",
    "maps": "https://maps.google.com/?cid=4232074430597189583"
-  }
- },
- {
-  "key": "taiwan|吉羅餅||嘉義",
-  "query": "吉羅餅 嘉義",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "北興街吉鑼餅",
-   "address": "600嘉義市西區北興街453號",
-   "cid": "14716145177398104589",
-   "place_id": "ChIJO3ozaoCWbjQRDVLkwRFAOsw",
-   "maps": "https://maps.google.com/?cid=14716145177398104589"
   }
  },
  {
@@ -3502,19 +3486,36 @@
   }
  },
  {
-  "key": "taiwan|birdeyeinsta||台南",
-  "query": "birdeye_insta 台南",
+  "key": "taiwan|bresenkkcurry||台南",
+  "query": "@bresen_kkcurry 台南",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "Barista Ray Coffee",
-   "address": "700臺南市中西區南美里友愛街22號",
-   "cid": "1365543049034844600",
-   "place_id": "ChIJ_zaS0WR2bjQRuMk5Cyti8xI",
-   "maps": "https://maps.google.com/?cid=1365543049034844600"
+   "name": "Bresen｜黑心咖哩｜クロココロ",
+   "address": "700臺南市中西區藥王里民族路三段85號",
+   "cid": "9957228025225144413",
+   "place_id": "ChIJ6YgJbHd1bjQRXegbHyIuL4o",
+   "maps": "https://maps.google.com/?cid=9957228025225144413"
+  }
+ },
+ {
+  "key": "taiwan|birdeyeinsta||台南",
+  "query": "@birdeye_insta 台南",
+  "reasons": [
+   "medium_score",
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "被愛咖啡小旅館 Birdeye Garden",
+   "address": "2樓, No. 29號長榮路二段24巷東安里東區臺南市701",
+   "cid": "1914471069432420714",
+   "place_id": "ChIJwa-OdgB3bjQRahlIWkuRkRo",
+   "maps": "https://maps.google.com/?cid=1914471069432420714"
   }
  },
  {
