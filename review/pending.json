@@ -1462,7 +1462,7 @@
  },
  {
   "key": "taiwan|重慶路土魠魚羹||重慶路",
-  "query": "重慶路土魠魚羹 重慶路 台中市區",
+  "query": "重慶路土魠魚羹 重慶路",
   "reasons": [
    "medium_score"
   ],
@@ -1478,7 +1478,7 @@
  },
  {
   "key": "taiwan|樂群街蚵仔粥||樂群街",
-  "query": "樂群街蚵仔粥 樂群街 台中市區",
+  "query": "樂群街蚵仔粥 樂群街",
   "reasons": [
    "weak_name"
   ],
@@ -1494,7 +1494,7 @@
  },
  {
   "key": "taiwan|綏遠路蚵仔大腸麵線||綏遠路",
-  "query": "綏遠路蚵仔大腸麵線 綏遠路 台中市區",
+  "query": "綏遠路蚵仔大腸麵線 綏遠路",
   "reasons": [
    "weak_name"
   ],
@@ -1510,7 +1510,7 @@
  },
  {
   "key": "taiwan|一中街炭烤雞排||一中街",
-  "query": "一中街炭烤雞排 一中街 台中",
+  "query": "一中街炭烤雞排 一中街",
   "reasons": [
    "weak_name"
   ],
@@ -1526,7 +1526,7 @@
  },
  {
   "key": "taiwan|多多茶坊||一中街",
-  "query": "多多茶坊 一中街 台中",
+  "query": "多多茶坊 一中街",
   "reasons": [
    "not_food_type"
   ],
@@ -1541,24 +1541,8 @@
   }
  },
  {
-  "key": "taiwan|艾得咖啡||第二市場",
-  "query": "艾得咖啡 第二市場 台中",
-  "reasons": [
-   "not_food_type"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "艾得咖啡三民店",
-   "address": "400臺中市中區大墩里三民路二段79號",
-   "cid": "5382459612640280956",
-   "place_id": "ChIJkQR3yhI9aTQRfIFPDYBWsko",
-   "maps": "https://maps.google.com/?cid=5382459612640280956"
-  }
- },
- {
   "key": "taiwan|發哥現烤||旱溪夜市",
-  "query": "發哥現烤 旱溪夜市 台中",
+  "query": "發哥現烤 旱溪夜市",
   "reasons": [
    "not_food_type"
   ],
@@ -1574,7 +1558,7 @@
  },
  {
   "key": "taiwan|瑪露連||勤美商圈",
-  "query": "瑪露連 勤美商圈 台中",
+  "query": "瑪露連 勤美商圈 向上市場",
   "reasons": [
    "medium_score"
   ],
@@ -1590,7 +1574,7 @@
  },
  {
   "key": "taiwan|鮭の大助拉麵||勤美商圈",
-  "query": "鮭の大助拉麵 勤美商圈 台中",
+  "query": "鮭の大助拉麵 勤美商圈 向上市場",
   "reasons": [
    "medium_score"
   ],
@@ -1621,19 +1605,19 @@
   }
  },
  {
-  "key": "taiwan|阿財||台中",
-  "query": "阿財 台中 海線",
+  "key": "taiwan|阿財||清水",
+  "query": "阿財 清水",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "阿財米糕店",
-   "address": "436臺中市清水區西寧里西寧路105號",
-   "cid": "6246432047174033308",
-   "place_id": "ChIJm19S9H8UaTQRnJ9sFdrIr1Y",
-   "maps": "https://maps.google.com/?cid=6246432047174033308"
+   "name": "阿財麵店",
+   "address": "251新北市淡水區清文里清水街118號",
+   "cid": "4488154931420619691",
+   "place_id": "ChIJd3hlVM6lQjQRq2M-gCEhST4",
+   "maps": "https://maps.google.com/?cid=4488154931420619691"
   }
  },
  {
@@ -2552,19 +2536,19 @@
   }
  },
  {
-  "key": "taiwan|景美張媽媽||台北",
-  "query": "景美張媽媽 台北 台中",
+  "key": "taiwan|士林派克|士林|士林",
+  "query": "士林派克 士林 士林",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "張媽媽香大雞排",
-   "address": "83號, No. 83景後街景行里文山區臺北市116",
-   "cid": "16924871813805623339",
-   "place_id": "ChIJ8ayyNgGqQjQRK8jnKj454eo",
-   "maps": "https://maps.google.com/?cid=16924871813805623339"
+   "name": "2派克脆皮雞排 士林店",
+   "address": "111臺北市士林區福德里文林路404巷21號",
+   "cid": "1942936087814841507",
+   "place_id": "ChIJVa845BKvQjQRo6R95xOy9ho",
+   "maps": "https://maps.google.com/?cid=1942936087814841507"
   }
  },
  {
@@ -2729,19 +2713,35 @@
   }
  },
  {
-  "key": "taiwan|錢都||大坪林捷運站",
-  "query": "錢都 大坪林捷運站",
+  "key": "taiwan|三重路得小火鍋||三重路",
+  "query": "三重路得小火鍋 三重路",
   "reasons": [
    "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "錢都日式涮涮鍋 新店民權店",
-   "address": "231新北市新店區復興里民權路38號",
-   "cid": "10912915634690899141",
-   "place_id": "ChIJ3TwLHvgBaDQRxbyOXfN2cpc",
-   "maps": "https://maps.google.com/?cid=10912915634690899141"
+   "name": "路得小火鍋 新北 三重店午餐 晚餐",
+   "address": "241新北市三重區萬壽里安和路43號",
+   "cid": "6324288798752223553",
+   "place_id": "ChIJRRHF7iSpQjQRQbGbqidjxFc",
+   "maps": "https://maps.google.com/?cid=6324288798752223553"
+  }
+ },
+ {
+  "key": "taiwan|明日屋||世新",
+  "query": "明日屋 世新",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "明新食品-總店",
+   "address": "701臺南市東區大學里東寧路51號",
+   "cid": "6129942254437714976",
+   "place_id": "ChIJpxAlyL12bjQRIMxqqQDuEVU",
+   "maps": "https://maps.google.com/?cid=6129942254437714976"
   }
  },
  {
@@ -3164,6 +3164,22 @@
   }
  },
  {
+  "key": "taiwan|福泰桔子商旅||嘉義",
+  "query": "福泰桔子商旅 嘉義",
+  "reasons": [
+   "not_food_type"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "福泰桔子商旅文化店",
+   "address": "600嘉義市西區國華里文化路169號",
+   "cid": "15933838003334782140",
+   "place_id": "ChIJHejQOjKUbjQRvJxjMT5dIN0",
+   "maps": "https://maps.google.com/?cid=15933838003334782140"
+  }
+ },
+ {
   "key": "taiwan|綠洲早午餐||嘉義",
   "query": "綠洲早午餐 嘉義",
   "reasons": [
@@ -3177,6 +3193,22 @@
    "cid": "17423788297780110091",
    "place_id": "ChIJW6BvSReVbjQRC6PKQiS7zfE",
    "maps": "https://maps.google.com/?cid=17423788297780110091"
+  }
+ },
+ {
+  "key": "taiwan|阿美婆婆||嘉義",
+  "query": "阿美婆婆 嘉義",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "新塭阿美紅蟳",
+   "address": "625嘉義縣布袋鎮復興里新塭段499號製冰廠後面",
+   "cid": "16441758570063338010",
+   "place_id": "ChIJwUWJeQcqbDQRGhpcq07cLOQ",
+   "maps": "https://maps.google.com/?cid=16441758570063338010"
   }
  },
  {
@@ -3261,19 +3293,19 @@
   }
  },
  {
-  "key": "taiwan|北迴水晶餃||文化路",
-  "query": "北迴水晶餃 文化路",
+  "key": "taiwan|錢都||大坪林捷運站",
+  "query": "錢都 大坪林捷運站",
   "reasons": [
-   "area_mismatch"
+   "medium_score"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "北回水晶餃",
-   "address": "600嘉義市東區東興里忠孝路166號",
-   "cid": "13793586750832333829",
-   "place_id": "ChIJHfNUFDSUbjQRBVTlfRGqbL8",
-   "maps": "https://maps.google.com/?cid=13793586750832333829"
+   "name": "錢都日式涮涮鍋 新店民權店",
+   "address": "231新北市新店區復興里民權路38號",
+   "cid": "10912915634690899141",
+   "place_id": "ChIJ3TwLHvgBaDQRxbyOXfN2cpc",
+   "maps": "https://maps.google.com/?cid=10912915634690899141"
   }
  },
  {
@@ -3788,22 +3820,6 @@
    "cid": "11837979892417179352",
    "place_id": "ChIJMdwrXvWpQjQR2C6-6f3zSKQ",
    "maps": "https://maps.google.com/?cid=11837979892417179352"
-  }
- },
- {
-  "key": "taiwan|客家自製湯圓||遼寧街",
-  "query": "客家自製湯圓 遼寧街",
-  "reasons": [
-   "not_author_verified"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "客家自製湯圓",
-   "address": "10491臺北市中山區力行里遼寧街69號對面 遼寧夜市",
-   "cid": "7382085481402998304",
-   "place_id": "ChIJ4yUwm96rQjQRIB6YJKJvcmY",
-   "maps": "https://maps.google.com/?cid=7382085481402998304"
   }
  },
  {
