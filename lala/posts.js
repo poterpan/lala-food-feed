@@ -12,13 +12,6 @@ window.LALA_POSTS = {
    "text": "7.奕順軒鳳凰酥"
   }
  ],
- "17253077583729000409": [
-  {
-   "url": "https://www.threads.com/@zeke_6973/post/DhiJvG-E_vK",
-   "date": "2026-12-29",
-   "text": "我也觉得，我觉得好好吃啊"
-  }
- ],
  "10718240524628687205": [
   {
    "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
