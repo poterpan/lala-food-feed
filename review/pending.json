@@ -789,22 +789,6 @@
   }
  },
  {
-  "key": "taiwan|東市場牛雜湯||嘉義",
-  "query": "東市場牛雜湯 嘉義 東市場",
-  "reasons": [
-   "weak_name"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "蕭家春捲 - 東市場",
-   "address": "600嘉義市東區忠孝路東市場",
-   "cid": "15068369554163790996",
-   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
-   "maps": "https://maps.google.com/?cid=15068369554163790996"
-  }
- },
- {
   "key": "taiwan|小南牛肉湯||台南",
   "query": "小南牛肉湯 台南",
   "reasons": [
@@ -3261,6 +3245,54 @@
   }
  },
  {
+  "key": "taiwan|一口蛋捲||嘉義",
+  "query": "一口蛋捲 嘉義",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "媓手工蛋捲",
+   "address": "606嘉義縣中埔鄉和美村永樂新村265-18號265-15號",
+   "cid": "900545025476045100",
+   "place_id": "ChIJb8Q6VWyUbjQRLKm-6-1gfww",
+   "maps": "https://maps.google.com/?cid=900545025476045100"
+  }
+ },
+ {
+  "key": "taiwan|八谷定食||嘉義",
+  "query": "八谷定食 嘉義",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "八谷 豬排 咖哩 民族店",
+   "address": "600嘉義市西區西榮里民族路621號",
+   "cid": "8468052534040999005",
+   "place_id": "ChIJj3PjZCWUbjQRXTTc_umQhHU",
+   "maps": "https://maps.google.com/?cid=8468052534040999005"
+  }
+ },
+ {
+  "key": "taiwan|卡古早餐店||嘉義",
+  "query": "卡古早餐店 嘉義",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "卡古（カク）早午餐",
+   "address": "600嘉義市東區維新路一號",
+   "cid": "4360892200796503337",
+   "place_id": "ChIJLWHDte6VbjQRKT0_BFoAhTw",
+   "maps": "https://maps.google.com/?cid=4360892200796503337"
+  }
+ },
+ {
   "key": "taiwan|嘉義人||嘉義",
   "query": "嘉義人 嘉義 垂楊路",
   "reasons": [
@@ -3421,22 +3453,6 @@
   }
  },
  {
-  "key": "taiwan|新港鴨肉羹||嘉義",
-  "query": "新港鴨肉羹 嘉義 廟前面",
-  "reasons": [
-   "area_mismatch"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "新港鴨肉羹",
-   "address": "616嘉义县新港乡中山路奉天大廈17號",
-   "cid": "10605298486864939633",
-   "place_id": "ChIJnZnL9FO9bjQRcYqS1siWLZM",
-   "maps": "https://maps.google.com/?cid=10605298486864939633"
-  }
- },
- {
   "key": "taiwan|福記肉圓||台南市",
   "query": "福記肉圓 台南市 中西區",
   "reasons": [
@@ -3466,6 +3482,22 @@
    "cid": "10078810181836132650",
    "place_id": "ChIJqSy75tSXbjQRKtHu5nUg34s",
    "maps": "https://maps.google.com/?cid=10078810181836132650"
+  }
+ },
+ {
+  "key": "taiwan|東市場牛雜湯||嘉義",
+  "query": "東市場牛雜湯 嘉義 東市場",
+  "reasons": [
+   "weak_name"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "蕭家春捲 - 東市場",
+   "address": "600嘉義市東區忠孝路東市場",
+   "cid": "15068369554163790996",
+   "place_id": "ChIJiVLOozaUbjQRlHQ-HEaaHdE",
+   "maps": "https://maps.google.com/?cid=15068369554163790996"
   }
  },
  {
