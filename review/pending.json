@@ -837,6 +837,22 @@
   }
  },
  {
+  "key": "taiwan|bbom||台灣",
+  "query": "BBOM 台灣",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 2,
+  "by_author": false,
+  "candidate": {
+   "name": "cafe BOMBOM",
+   "address": "105臺北市松山區延壽街386號",
+   "cid": "17258657425974758382",
+   "place_id": "ChIJUWioQs6rQjQR7gtiF30Rg-8",
+   "maps": "https://maps.google.com/?cid=17258657425974758382"
+  }
+ },
+ {
   "key": "taiwan|大碗公牛肉麵||台北",
   "query": "大碗公牛肉麵 台北 中山站",
   "reasons": [
@@ -3164,19 +3180,19 @@
   }
  },
  {
-  "key": "taiwan|福泰桔子商旅||嘉義",
-  "query": "福泰桔子商旅 嘉義",
+  "key": "taiwan|北迴水晶餃||文化路",
+  "query": "北迴水晶餃 文化路",
   "reasons": [
-   "not_food_type"
+   "area_mismatch"
   ],
   "mentions": 1,
   "by_author": false,
   "candidate": {
-   "name": "福泰桔子商旅文化店",
-   "address": "600嘉義市西區國華里文化路169號",
-   "cid": "15933838003334782140",
-   "place_id": "ChIJHejQOjKUbjQRvJxjMT5dIN0",
-   "maps": "https://maps.google.com/?cid=15933838003334782140"
+   "name": "北回水晶餃",
+   "address": "600嘉義市東區東興里忠孝路166號",
+   "cid": "13793586750832333829",
+   "place_id": "ChIJHfNUFDSUbjQRBVTlfRGqbL8",
+   "maps": "https://maps.google.com/?cid=13793586750832333829"
   }
  },
  {
@@ -3193,22 +3209,6 @@
    "cid": "17423788297780110091",
    "place_id": "ChIJW6BvSReVbjQRC6PKQiS7zfE",
    "maps": "https://maps.google.com/?cid=17423788297780110091"
-  }
- },
- {
-  "key": "taiwan|阿美婆婆||嘉義",
-  "query": "阿美婆婆 嘉義",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "新塭阿美紅蟳",
-   "address": "625嘉義縣布袋鎮復興里新塭段499號製冰廠後面",
-   "cid": "16441758570063338010",
-   "place_id": "ChIJwUWJeQcqbDQRGhpcq07cLOQ",
-   "maps": "https://maps.google.com/?cid=16441758570063338010"
   }
  },
  {
@@ -3599,22 +3599,6 @@
   }
  },
  {
-  "key": "taiwan|bbom||台灣",
-  "query": "BBOM 台灣",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 1,
-  "by_author": false,
-  "candidate": {
-   "name": "cafe BOMBOM",
-   "address": "105臺北市松山區延壽街386號",
-   "cid": "17258657425974758382",
-   "place_id": "ChIJUWioQs6rQjQR7gtiF30Rg-8",
-   "maps": "https://maps.google.com/?cid=17258657425974758382"
-  }
- },
- {
   "key": "taiwan|激烤串串燒||林森北",
   "query": "激烤串串燒 林森北 西門町",
   "reasons": [
@@ -3628,6 +3612,22 @@
    "cid": "2929718294715016399",
    "place_id": "ChIJ-VwpWaZ3bjQRz6RzSERzqCg",
    "maps": "https://maps.google.com/?cid=2929718294715016399"
+  }
+ },
+ {
+  "key": "taiwan|品都串燒||林森北",
+  "query": "品都串燒 林森北 西門町",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "品都串燒攤 新莊",
+   "address": "242新北市新莊區立德里公園路128號",
+   "cid": "14428750618207895658",
+   "place_id": "ChIJ-3KrCnCpQjQRasD6jj04Pcg",
+   "maps": "https://maps.google.com/?cid=14428750618207895658"
   }
  },
  {
