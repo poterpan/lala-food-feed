@@ -837,22 +837,6 @@
   }
  },
  {
-  "key": "taiwan|bbom||台灣",
-  "query": "BBOM 台灣",
-  "reasons": [
-   "medium_score"
-  ],
-  "mentions": 2,
-  "by_author": false,
-  "candidate": {
-   "name": "cafe BOMBOM",
-   "address": "105臺北市松山區延壽街386號",
-   "cid": "17258657425974758382",
-   "place_id": "ChIJUWioQs6rQjQR7gtiF30Rg-8",
-   "maps": "https://maps.google.com/?cid=17258657425974758382"
-  }
- },
- {
   "key": "taiwan|大碗公牛肉麵||台北",
   "query": "大碗公牛肉麵 台北 中山站",
   "reasons": [
@@ -1602,6 +1586,22 @@
    "cid": "4488154931420619691",
    "place_id": "ChIJd3hlVM6lQjQRq2M-gCEhST4",
    "maps": "https://maps.google.com/?cid=4488154931420619691"
+  }
+ },
+ {
+  "key": "taiwan|法大炸雞||台北許昌店",
+  "query": "法大炸雞 台北許昌店",
+  "reasons": [
+   "area_mismatch"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "法大炸雞 Fukdup Fried Chicken - 大安信義店",
+   "address": "106臺北市大安區和安里信義路三段109-7號",
+   "cid": "865366238529939274",
+   "place_id": "ChIJ_6RnkCGrQjQRSmcxUAJmAgw",
+   "maps": "https://maps.google.com/?cid=865366238529939274"
   }
  },
  {
@@ -3612,6 +3612,22 @@
    "cid": "14428750618207895658",
    "place_id": "ChIJ-3KrCnCpQjQRasD6jj04Pcg",
    "maps": "https://maps.google.com/?cid=14428750618207895658"
+  }
+ },
+ {
+  "key": "taiwan|蔡家製麵所||中和",
+  "query": "蔡家製麵所 中和 秀朗路",
+  "reasons": [
+   "medium_score"
+  ],
+  "mentions": 1,
+  "by_author": false,
+  "candidate": {
+   "name": "蔡家牛肉麵",
+   "address": "235新北市中和區秀景里秀朗路三段153巷16弄12號",
+   "cid": "3586414458383651459",
+   "place_id": "ChIJ6VWF3wcCaDQRg1JIwfKAxTE",
+   "maps": "https://maps.google.com/?cid=3586414458383651459"
   }
  },
  {
